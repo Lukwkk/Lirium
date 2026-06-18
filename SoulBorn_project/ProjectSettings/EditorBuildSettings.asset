@@ -14,6 +14,21 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Menu/NewGame.unity
     guid: 3a2c2c2549347614f90810ee220b6766
+  - enabled: 1
+    path: Assets/Scenes/Menu/Settings.unity
+    guid: c71d9816ff41e154b85debf856b8e113
+  - enabled: 1
+    path: Assets/Scenes/Menu/SettingsOptions/Video.unity
+    guid: ccfc431780ecf3e469e803a5078f0adb
+  - enabled: 1
+    path: Assets/Scenes/Menu/SettingsOptions/Language.unity
+    guid: 379ad4b9ba20ab24bb5a1fba949d0fc6
+  - enabled: 1
+    path: Assets/Scenes/Menu/SettingsOptions/OptionCK.unity
+    guid: 312be37a1bb38904e8c876298b14b1db
+  - enabled: 1
+    path: Assets/Scenes/Menu/SettingsOptions/Control.unity
+    guid: b376b0107690d264399beded7970087d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
