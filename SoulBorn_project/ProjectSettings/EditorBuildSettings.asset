@@ -29,6 +29,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Menu/SettingsOptions/Control.unity
     guid: b376b0107690d264399beded7970087d
+  - enabled: 1
+    path: Assets/Scenes/Menu/SettingsOptions/Audio.unity
+    guid: 959094d9a4a70cd43a864122fdf5aee1
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
