@@ -297,6 +297,7 @@ GameObject:
   - component: {fileID: 162855661}
   - component: {fileID: 162855660}
   - component: {fileID: 162855659}
+  - component: {fileID: 162855662}
   m_Layer: 5
   m_Name: NewGame2
   m_TagString: Untagged
@@ -467,6 +468,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 162855657}
   m_CullTransparentMesh: 1
+--- !u!114 &162855662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 162855657}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdf98643ac9f0ed4abef8e5d4dd31078, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: canvas_newgamebuttons_newgame2
 --- !u!1 &171922146
 GameObject:
   m_ObjectHideFlags: 0
@@ -836,6 +850,7 @@ GameObject:
   - component: {fileID: 448502816}
   - component: {fileID: 448502815}
   - component: {fileID: 448502814}
+  - component: {fileID: 448502817}
   m_Layer: 5
   m_Name: NewGame1
   m_TagString: Untagged
@@ -1006,6 +1021,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 448502812}
   m_CullTransparentMesh: 1
+--- !u!114 &448502817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 448502812}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdf98643ac9f0ed4abef8e5d4dd31078, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: canvas_newgamebuttons_newgame1
 --- !u!1 &477598633
 GameObject:
   m_ObjectHideFlags: 0
@@ -2000,6 +2028,7 @@ GameObject:
   - component: {fileID: 1421508934}
   - component: {fileID: 1421508933}
   - component: {fileID: 1421508932}
+  - component: {fileID: 1421508936}
   m_Layer: 5
   m_Name: VoltarButton
   m_TagString: Untagged
@@ -2196,6 +2225,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1421508930}
   m_CullTransparentMesh: 1
+--- !u!114 &1421508936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1421508930}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdf98643ac9f0ed4abef8e5d4dd31078, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: canvas_voltarbutton
 --- !u!1 &1534307223
 GameObject:
   m_ObjectHideFlags: 0
@@ -2817,6 +2859,7 @@ GameObject:
   - component: {fileID: 2146215317}
   - component: {fileID: 2146215316}
   - component: {fileID: 2146215315}
+  - component: {fileID: 2146215318}
   m_Layer: 5
   m_Name: NewGame3
   m_TagString: Untagged
@@ -2987,6 +3030,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2146215313}
   m_CullTransparentMesh: 1
+--- !u!114 &2146215318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2146215313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdf98643ac9f0ed4abef8e5d4dd31078, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  key: canvas_newgamebuttons_newgame3
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

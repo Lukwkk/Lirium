@@ -70,8 +70,6 @@ AudioMixerGroupController:
   m_GroupID: 5d8368afce2fb024fb1a926f5fd66e8b
   m_Children:
   - {fileID: 7383940945431694868}
-  - {fileID: 5460023323945727539}
-  - {fileID: 3082886570778366208}
   m_Volume: f2b8703195faf6042b248b12d422820f
   m_Pitch: e8bf13c402e93ec488d598e8872a4c3e
   m_Send: 00000000000000000000000000000000
@@ -167,7 +165,9 @@ AudioMixerGroupController:
   m_Name: GeneralAudio
   m_AudioMixer: {fileID: 24100000}
   m_GroupID: 757c2db59e6f00c46a687352a0ae6126
-  m_Children: []
+  m_Children:
+  - {fileID: 5460023323945727539}
+  - {fileID: 3082886570778366208}
   m_Volume: 96f7c5ab3c25e9c4c9ccc9dfed47178a
   m_Pitch: d97bc14eef3544142947588ef038fce6
   m_Send: 00000000000000000000000000000000
