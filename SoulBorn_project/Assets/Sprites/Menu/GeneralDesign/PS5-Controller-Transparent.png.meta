@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0ff370ed429d7d24fa8df41615b0e4c6
+guid: 7f0a506333cbfb34784ae5651952dbf9
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8475304359162461801
-    second: Control_0
+      213: 2335375487686498774
+    second: PS5-Controller-Transparent_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Control_0
+      name: PS5-Controller-Transparent_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1000
-        height: 370
+        x: 3
+        y: 1
+        width: 855
+        height: 573
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 96eb23b19645e9570800000000000000
-      internalID: 8475304359162461801
+      spriteID: 6d955b8f1abe86020800000000000000
+      internalID: 2335375487686498774
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Control_0: 8475304359162461801
+      PS5-Controller-Transparent_0: 2335375487686498774
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

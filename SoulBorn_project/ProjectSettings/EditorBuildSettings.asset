@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/GameplayGeneral.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
+    path: Assets/Scenes/Menu/Startup.unity
+    guid: 9e5bd596a9bacdc4eaeb8f5dda9f981b
+  - enabled: 1
     path: Assets/Scenes/Menu/StartMenu.unity
     guid: 1cfe492bba5f7ce4fa43c8b086c5b584
   - enabled: 1
@@ -32,6 +35,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Menu/SettingsOptions/Audio.unity
     guid: 959094d9a4a70cd43a864122fdf5aee1
+  - enabled: 1
+    path: Assets/Scenes/Menu/SettingsOptions/Keyboard.unity
+    guid: 74e0665b322c62844b499617532b8d71
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
