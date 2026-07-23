@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 104484827}
   - component: {fileID: 104484826}
   - component: {fileID: 104484828}
+  - component: {fileID: 104484829}
   m_Layer: 5
   m_Name: Title
   m_TagString: Untagged
@@ -204,14 +205,14 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 150
+  m_fontSize: 72
   m_fontSizeBase: 150
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -221,7 +222,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -269,7 +270,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf98643ac9f0ed4abef8e5d4dd31078, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
-  key: canvas_title
+  localizationKey: 
+--- !u!114 &104484829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 104484824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55542af2f92115b4c84de6acd50d54db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  localizationKey: settings_title
 --- !u!1 &143170813
 GameObject:
   m_ObjectHideFlags: 0
@@ -421,6 +435,7 @@ GameObject:
   - component: {fileID: 736154384}
   - component: {fileID: 736154387}
   - component: {fileID: 736154388}
+  - component: {fileID: 736154389}
   m_Layer: 5
   m_Name: btnLanguage
   m_TagString: Untagged
@@ -557,7 +572,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -629,7 +644,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf98643ac9f0ed4abef8e5d4dd31078, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
-  key: canvas_btnoptions_btnlanguage
+  localizationKey: 
+--- !u!114 &736154389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 736154382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55542af2f92115b4c84de6acd50d54db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  localizationKey: options.language
 --- !u!1 &796298782
 GameObject:
   m_ObjectHideFlags: 0
@@ -684,6 +712,7 @@ GameObject:
   - component: {fileID: 825320410}
   - component: {fileID: 825320409}
   - component: {fileID: 825320413}
+  - component: {fileID: 825320414}
   m_Layer: 5
   m_Name: btnVideo
   m_TagString: Untagged
@@ -820,7 +849,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -892,7 +921,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf98643ac9f0ed4abef8e5d4dd31078, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
-  key: canvas_btnoptions_btnvideo
+  localizationKey: 
+--- !u!114 &825320414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 825320407}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55542af2f92115b4c84de6acd50d54db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  localizationKey: options.video
 --- !u!1 &1366977502
 GameObject:
   m_ObjectHideFlags: 0
@@ -1122,6 +1164,7 @@ GameObject:
   - component: {fileID: 1475982926}
   - component: {fileID: 1475982925}
   - component: {fileID: 1475982929}
+  - component: {fileID: 1475982930}
   m_Layer: 5
   m_Name: btnBack
   m_TagString: Untagged
@@ -1258,7 +1301,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1330,7 +1373,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf98643ac9f0ed4abef8e5d4dd31078, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
-  key: canvas_btnoptions_btnback
+  localizationKey: 
+--- !u!114 &1475982930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1475982923}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55542af2f92115b4c84de6acd50d54db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  localizationKey: return
 --- !u!1 &1611651805
 GameObject:
   m_ObjectHideFlags: 0
@@ -1345,6 +1401,7 @@ GameObject:
   - component: {fileID: 1611651808}
   - component: {fileID: 1611651807}
   - component: {fileID: 1611651811}
+  - component: {fileID: 1611651812}
   m_Layer: 5
   m_Name: btnControls
   m_TagString: Untagged
@@ -1481,7 +1538,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1491,7 +1548,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -1553,7 +1610,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf98643ac9f0ed4abef8e5d4dd31078, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
-  key: canvas_btnoptions_btncontrols
+  localizationKey: 
+--- !u!114 &1611651812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1611651805}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55542af2f92115b4c84de6acd50d54db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  localizationKey: options.controls
 --- !u!1 &1655273881
 GameObject:
   m_ObjectHideFlags: 0
@@ -1568,6 +1638,7 @@ GameObject:
   - component: {fileID: 1655273884}
   - component: {fileID: 1655273883}
   - component: {fileID: 1655273887}
+  - component: {fileID: 1655273888}
   m_Layer: 5
   m_Name: btnAudio
   m_TagString: Untagged
@@ -1704,7 +1775,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1776,7 +1847,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf98643ac9f0ed4abef8e5d4dd31078, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
-  key: canvas_btnoptions_btnaudio
+  localizationKey: 
+--- !u!114 &1655273888
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1655273881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55542af2f92115b4c84de6acd50d54db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizedText
+  localizationKey: options.audio
 --- !u!1 &1803121311
 GameObject:
   m_ObjectHideFlags: 0

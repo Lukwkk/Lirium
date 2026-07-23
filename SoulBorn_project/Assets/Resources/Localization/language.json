@@ -1,0 +1,258 @@
+{
+  "config": {
+    "idiomaPadrao": "en",
+    "idiomas": ["en", "es", "pt"]
+  },
+
+  "return": {
+    "en": "Return",
+    "es": "Volver",
+    "pt": "Voltar"
+  },
+  "start_menu": {
+    "startgame": {
+      "en": "Start Game",
+      "es": "Iniciar Juego",
+      "pt": "Iniciar Jogo"
+    },
+    "continue": {
+      "en": "New  Game",
+      "es": "Nuevo  Juego",
+      "pt": "Novo  Jogo"
+    },
+    "options": {
+      "en": "Options",
+      "es": "opciones",
+      "pt": "opções"
+    },
+    "credits": {
+      "en": "Credits",
+      "es": "créditos",
+      "pt": "créditos"
+    },
+    "quitgame": {
+      "en": "Quit game",
+      "es": "salir",
+      "pt": "Sair"
+    }
+  },
+
+  "new_game": {
+    "newgame": {
+      "en": "New  Game",
+      "es": "Nuevo Juego",
+      "pt": "Novo Jogo"
+    }
+  },
+   "settings_title": {
+    "en": "Settings",
+    "es": "Configuración",
+    "pt": "Configuração"
+  },
+
+  "options": {
+    "video": {
+      "en": "Video",
+      "es": "Video",
+      "pt": "Video"
+    },
+    "controls": {
+      "en": "Controls",
+      "es": "Controles",
+      "pt": "Controles"
+    },
+    "language": {
+      "en": "Language",
+      "es": "Idioma",
+      "pt": "Idioma"
+    },
+    "audio": {
+      "en": "Audio",
+      "es": "Audio",
+      "pt": "Áudio"
+    }
+  },
+
+  "op_audio": {
+    "general_audio": {
+      "en": "General Audio",
+      "es": "Audio General",
+      "pt": "Áudio Geral"
+    },
+    "music": {
+      "en": "Music",
+      "es": "Música",
+      "pt": "Música"
+    },
+    "effects": {
+      "en": "Effects",
+      "es": "Efectos",
+      "pt": "Efeitos"
+    }
+  },
+
+    "op_controlsmenu": {
+    "control": {
+      "en": "Controls",
+      "es": "Control",
+      "pt": "Controles"
+    },
+    "keyboard": {
+      "en": "Keyboard",
+      "es": "Teclado",
+      "pt": "Teclado"
+    }
+  },
+
+  "op_controls": {
+    "control": {
+      "en": "Controls",
+      "es": "Control",
+      "pt": "Controles"
+    },
+    "run": {
+      "en": "Run",
+      "es": "Correr",
+      "pt": "Correr"
+    },
+    "inventory": {
+      "en": "Inventory",
+      "es": "Inventario",
+      "pt": "Inventário"
+    },
+    "get_itens": {
+      "en": "Get Itens",
+      "es": "agarrar objetos",
+      "pt": "Pegar itens"
+    },
+    "interact": {
+      "en": "Interact",
+      "es": "Interactuar",
+      "pt": "Interagir"
+    },
+    "skip_cutsene": {
+      "en": "Skip cutsene",
+      "es": "Saltarse la escena",
+      "pt": "Pular cena"
+    },
+    "walk1": {
+      "en": "Walk",
+      "es": "Caminar",
+      "pt": "Andar"
+    },
+    "walk2": {
+      "en": "Walk",
+      "es": "Caminar",
+      "pt": "Andar"
+    }
+  },
+
+  "op_keyboard": {
+    "keyboard": {
+      "en": "Keyboard",
+      "es": "Teclado",
+      "pt": "Teclado"
+    },
+    "run": {
+      "en": "Run",
+      "es": "Correr",
+      "pt": "Correr"
+    },
+    "inventory": {
+      "en": "Inventory",
+      "es": "Inventario",
+      "pt": "Inventário"
+    },
+    "get_itens": {
+      "en": "Get Itens",
+      "es": "agarrar objetos",
+      "pt": "Pegar itens"
+    },
+    "interact": {
+      "en": "Interact",
+      "es": "Interactuar",
+      "pt": "Interagir"
+    },
+    "skip_cutsene": {
+      "en": "Skip cutsene",
+      "es": "Saltarse la escena",
+      "pt": "Pular cena"
+    },
+    "up": {
+      "en": "Up",
+      "es": "Arriba",
+      "pt": "Cima"
+    },
+    "down": {
+      "en": "Down",
+      "es": "Abajo",
+      "pt": "Baixo"
+    },
+    "right": {
+      "en": "Right",
+      "es": "Derecha",
+      "pt": "Direita"
+    },
+    "left": {
+      "en": "Left",
+      "es": "Derecha",
+      "pt": "Esquerda"
+    }
+},
+
+  "op_language":  {
+    "english": {
+      "en": "English",
+      "es": "Inglés",
+      "pt": "Inglês"
+    },
+    "portuguese": {
+      "en": "Portuguese",
+      "es": "Portugués",
+      "pt": "Português"
+    },
+    "spanish": {
+      "en": "Spanish",
+      "es": "Español",
+      "pt": "Espanhol"
+    }
+  },
+  
+  "op_video":  {
+    "video_title": {
+      "en": "Video",
+      "es": "Video",
+      "pt": "Video"
+    },
+    "resolution": {
+      "en": "Resolution",
+      "es": "Resolución",
+      "pt": "Resolução"
+    },
+    "screen": {
+      "en": "Screen",
+      "es": "Pantalla",
+      "pt": "Tela"
+    },
+    "fullscreen": {
+      "en": "Fullscreen",
+      "es": "Pantalla completa",
+      "pt": "Tela cheia"
+    },
+     "windowed": {
+      "en": "Windowed",
+      "es": "Modo ventana",
+      "pt": "Janela"
+    },
+     "borderless": {
+      "en": "Borderless",
+      "es": "Ventana sin bordes",
+      "pt": "Janela sem bordas"
+    },
+     "brightness": {
+      "en": "Brightness",
+      "es": "Brillo",
+      "pt": "Brilho"
+    }
+  }
+}
