@@ -2059,7 +2059,7 @@ GameObject:
   - component: {fileID: 1421508936}
   - component: {fileID: 1421508937}
   m_Layer: 5
-  m_Name: VoltarButton
+  m_Name: ReturnButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2174,7 +2174,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Voltar
+  m_text: Return
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8ccdb95c2e0d7664498a3521359e6f20, type: 2}
   m_sharedMaterial: {fileID: 8680753462420215661, guid: 8ccdb95c2e0d7664498a3521359e6f20, type: 2}

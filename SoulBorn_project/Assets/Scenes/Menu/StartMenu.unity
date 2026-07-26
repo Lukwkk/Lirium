@@ -174,10 +174,10 @@ GameObject:
   m_Component:
   - component: {fileID: 155083989}
   - component: {fileID: 155083992}
+  - component: {fileID: 155083994}
   - component: {fileID: 155083991}
   - component: {fileID: 155083990}
   - component: {fileID: 155083993}
-  - component: {fileID: 155083994}
   m_Layer: 5
   m_Name: Quit
   m_TagString: Untagged
@@ -534,11 +534,11 @@ GameObject:
   m_Component:
   - component: {fileID: 594153473}
   - component: {fileID: 594153476}
+  - component: {fileID: 594153479}
   - component: {fileID: 594153475}
   - component: {fileID: 594153474}
   - component: {fileID: 594153477}
   - component: {fileID: 594153478}
-  - component: {fileID: 594153479}
   m_Layer: 5
   m_Name: Options
   m_TagString: Untagged
@@ -1054,7 +1054,7 @@ Transform:
   m_GameObject: {fileID: 902802107}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.17, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1143,12 +1143,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1404028623067837608, guid: 2404a224df48abf40ba710639998f901, type: 3}
+  m_Sprite: {fileID: -4278329091727973002, guid: a1bd7db59b0da0745a9016d152f6fb3c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 8.48, y: 6.61}
+  m_Size: {x: 8.3, y: 7.45}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1345,10 +1345,10 @@ GameObject:
   m_Component:
   - component: {fileID: 1446841650}
   - component: {fileID: 1446841653}
+  - component: {fileID: 1446841655}
   - component: {fileID: 1446841652}
   - component: {fileID: 1446841651}
   - component: {fileID: 1446841654}
-  - component: {fileID: 1446841655}
   m_Layer: 5
   m_Name: Credits
   m_TagString: Untagged
@@ -1625,12 +1625,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 6795467416601567747, guid: 2404a224df48abf40ba710639998f901, type: 3}
+  m_Sprite: {fileID: 2373919453629245834, guid: a1bd7db59b0da0745a9016d152f6fb3c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 10.84, y: 8.12}
+  m_Size: {x: 10.77, y: 7.75}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1645,13 +1645,13 @@ GameObject:
   m_Component:
   - component: {fileID: 1860084019}
   - component: {fileID: 1860084022}
+  - component: {fileID: 1860084025}
   - component: {fileID: 1860084021}
   - component: {fileID: 1860084020}
   - component: {fileID: 1860084023}
   - component: {fileID: 1860084024}
-  - component: {fileID: 1860084025}
   m_Layer: 5
-  m_Name: NewGame
+  m_Name: StartGame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1752,7 +1752,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New  Game
+  m_text: Start game
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8ccdb95c2e0d7664498a3521359e6f20, type: 2}
   m_sharedMaterial: {fileID: 8680753462420215661, guid: 8ccdb95c2e0d7664498a3521359e6f20, type: 2}

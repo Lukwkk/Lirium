@@ -246,7 +246,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.0000019073, y: 397.09}
+  m_AnchoredPosition: {x: 0.0000019073, y: 378}
   m_SizeDelta: {x: 852.67, y: 159.71}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &104484826
@@ -1336,7 +1336,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 44.23, y: -372}
+  m_AnchoredPosition: {x: 33, y: -372}
   m_SizeDelta: {x: 126.32, y: 49.65}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &740018481
@@ -1662,7 +1662,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 44.23, y: 152}
+  m_AnchoredPosition: {x: -495, y: 152}
   m_SizeDelta: {x: 126.32, y: 49.65}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &825320410
@@ -1685,7 +1685,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Control
+  m_text: ControL
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8ccdb95c2e0d7664498a3521359e6f20, type: 2}
   m_sharedMaterial: {fileID: 8680753462420215661, guid: 8ccdb95c2e0d7664498a3521359e6f20, type: 2}
