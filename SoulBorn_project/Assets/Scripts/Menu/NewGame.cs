@@ -1,6 +1,8 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 using System.IO;
+using System.Collections.Generic;
 
 [System.Serializable]
 public class SaveData
@@ -9,6 +11,7 @@ public class SaveData
     public int capitulo = 1;
     public float posX = 0f;
     public float posY = 0f;
+    public List<DialogueProgressEntry> dialogueProgress = new List<DialogueProgressEntry>();
 }
 
 public class NewGame : MonoBehaviour
@@ -26,6 +29,9 @@ public class NewGame : MonoBehaviour
     public GameObject save1Object;
     public GameObject save2Object;
     public GameObject save3Object;
+
+    [Header("Cena de gameplay carregada ao continuar/criar um save")]
+    public string nomeCenaGameplay = "GameplayGeneral";
 
     private string SavePath(int slot) =>
         Application.persistentDataPath + $"/save_slot{slot}.json";
@@ -76,6 +82,10 @@ public class NewGame : MonoBehaviour
         File.WriteAllText(SavePath(slot), json);
         Debug.Log($"Save criado no slot {slot}");
 
+        // A partir daqui esse é o save "ativo" durante o gameplay
+        if (GameSaveManager.Instance != null)
+            GameSaveManager.Instance.SetCurrentSave(slot, novoSave);
+
         AtualizarMenu();
     }
 
@@ -90,4 +100,27 @@ public class NewGame : MonoBehaviour
     }
 
     public bool SlotOcupado(int slot) => File.Exists(SavePath(slot));
+
+    /// <summary>
+    /// Chame isso a partir do botão de "Continuar" de um slot já existente.
+    /// Carrega o save no GameSaveManager e vai para a cena de gameplay.
+    /// </summary>
+    public void ContinuarSave(int slot)
+    {
+        if (!SlotOcupado(slot))
+        {
+            Debug.LogWarning($"Slot {slot} está vazio, não é possível continuar.");
+            return;
+        }
+
+        if (GameSaveManager.Instance != null)
+            GameSaveManager.Instance.LoadSlot(slot);
+        else
+            Debug.LogWarning("GameSaveManager não encontrado na cena — o progresso não será restaurado.");
+
+        if (FadeScene.Instance != null)
+            FadeScene.Instance.CarregarCena(nomeCenaGameplay);
+        else
+            SceneManager.LoadScene(nomeCenaGameplay);
+    }
 }

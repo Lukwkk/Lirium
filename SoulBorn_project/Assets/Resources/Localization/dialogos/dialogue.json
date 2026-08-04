@@ -1,0 +1,421 @@
+
+{
+"dialogue": {
+    "prologo": {
+        "blocodefala1":{
+            "fala01":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "Permita-me esclarecer uma dúvida.",
+                    "en": "May I clear up a doubt.",
+                    "es": "¿Me permites aclarar una duda."
+                }
+            },
+            "fala02":{
+                "speaker": "dym",
+                "portrait": "happy",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "Para onde você está indo?",
+                    "en": "Where are you going?",
+                    "es": "¿Hacia dónde vas?"
+                }
+            },
+
+            "fala03":{
+                "speaker": "alma",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "alma",
+                "text":{
+                    "pt": "Estou voltando ao lugar onde eu preciso estar. ",
+                    "en": "I'm returning to the place where I need to be. ",
+                    "es": "Estoy volviendo al lugar donde necesito estar. "
+                }
+            },
+            "fala04":{
+                "speaker": "alma",
+                "portrait": "confused",
+                "prtnumber": "1",
+                "voice": "alma",
+                "text":{
+                    "pt": "Aliás... não foi esse bixo que trombou-se comigo e tirou me do fluxo? ",
+                    "en": "By the way... wasn't it this creature that bumped into me and pulled me out of the flow? ",
+                    "es": "¿Hacia dónde vas?Por cierto... ¿no fue esta criatura la que chocó conmigo y me sacó del flujo? "
+                }
+            },
+            "fala05":{
+                "speaker": "alma",
+                "portrait": "confused",
+                "prtnumber": "2",
+                "voice": "alma",
+                "text":{
+                    "pt": "Por que ele fez isso?",
+                    "en": "Why did it do that?",
+                    "es": "¿Por qué hizo eso?"
+                }
+            },
+            "fala06":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "Ah sim, fui ela que fizera isso. ",
+                    "en": "Ah yes, it was she who did that. ",
+                    "es": "Ah sí, fue ella quien hizo eso. "
+                    }
+                },
+            "fala07":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "2",
+                "voice": "dym",
+                "text":{
+                    "pt": "Eu almejava saber o que era essa corrente que corta o céu, então pedi a ela que entrasse, e acabou esbarrando-se contigo.",
+                    "en": "I longed to know what that current cutting across the sky was, so I asked her to go in, and she ended up bumping into you.",
+                    "es": "Yo anhelaba saber qué era esa corriente que atraviesa el cielo, así que le pedí que entrara, y terminó chocando contigo."
+                }
+            },
+            "fala08":{
+                "speaker": "dym",
+                "portrait": "happy",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "Ela se chama Agatha, é uma velha amiga minha.",
+                    "en": "Her name is Agatha, an old friend of mine.",
+                    "es": "Se llama Agatha, es una vieja amiga mía."
+                }
+            },
+            "fala09":{
+                "speaker": "dym",
+                "portrait": "confused",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "Em suma, poderia me explicar o que esse fluxo é? De onde você viera e para onde tu vais quando está nela?",
+                    "en": "In short, could you explain to me what this flow is? Where do you come from and where do you go when you're in it?",
+                    "es": "En resumen, ¿podrías explicarme qué es este flujo? ¿De dónde vienes y hacia dónde vas cuando estás en él?"
+                }
+            },
+            "fala10":{
+                "speaker": "dym",
+                "portrait": "happy",
+                "prtnumber": "2",
+                "voice": "dym",
+                "text":{
+                    "pt": "Seria uma grande descoberta para mim, há tempos que cobiço essa resposta.",
+                    "en": "It would be a great discovery for me, I've longed for that answer for a long time.",
+                    "es": "Sería un gran descubrimiento para mí, hace tiempo que ansío esa respuesta."
+                }
+            },
+            "fala11":{
+                "speaker": "alma",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "alma",
+                "text":{
+                    "pt": "Você ainda não percebeu por acaso? Sou uma alma, apenas uma alma ",
+                    "en": "You still haven't noticed, by any chanzce? I'm a soul, just a soul ",
+                    "es": "¿Todavía no te has dado cuenta, por casualidad? Soy un alma, solo un alma "
+                }
+            },
+            "fala12":{
+                "speaker": "alma",
+                "portrait": "confused",
+                "prtnumber": "1",
+                "voice": "alma",
+                "text":{
+                    "pt": "(eu sou uma alma?)",
+                    "en": "(am I a soul?)",
+                    "es": "(¿soy un alma?)"
+                }
+            },
+            "fala13":{
+                "speaker": "alma",
+                "portrait": "default",
+                "prtnumber": "2",
+                "voice": "alma",
+                "text":{
+                    "pt": "E essa corrente é a porta da morte e da vida",
+                    "en": "And that current is the gate of death and life",
+                    "es": "Y esa corriente es la puerta de la muerte y la vida"
+                }
+            },
+            "fala14":{
+                "speaker": "alma",
+                "portrait": "confused",
+                "prtnumber": "2",
+                "voice": "alma",
+                "text":{
+                    "pt": "(como eu sei disso?)",
+                    "en": "(how do I know that?)",
+                    "es": "(¿cómo sé eso?)"
+                }
+            },
+            "fala15":{
+                "speaker": "alma",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "alma",
+                "text":{
+                    "pt": "Quando estamos nela, somos levados para outra vida... bem, é isso que eu sinto... não, é isso mesmo? ",
+                    "en": "When we're in it, we're carried to another life... well, that's what I feel... no, is that right? ",
+                    "es": "Cuando estamos en ella, somos llevados a otra vida... bueno, eso es lo que siento... no, ¿es así? "
+                }
+            },
+            "fala16":{
+                "speaker": "alma",
+                "portrait": "confused",
+                "prtnumber": "1",
+                "voice": "alma",
+                "text":{
+                    "pt": "(era pra ser??)",
+                    "en": "(was it supposed to be??)",
+                    "es": "(¿se suponía que era así??)"
+                }
+            },
+            "fala17":{
+                "speaker": "alma",
+                "portrait": "default",
+                "prtnumber": "2",
+                "voice": "alma",
+                "text":{
+                    "pt": "Sei lá, é que eu não lembro de nada, mas eu sei que aquilo é a corrente da vida",
+                    "en": "I don't know, it's just that I don't remember anything, but I know that's the current of life",
+                    "es": "No sé, es que no recuerdo nada, pero sé que esa es la corriente de la vida"
+                }
+            },
+            "fala18":{
+                "speaker": "alma",
+                "portrait": "confused",
+                "prtnumber": "1",
+                "voice": "alma",
+                "text":{
+                    "pt": "...de alguma forma",
+                    "en": "...somehow",
+                    "es": "...de alguna forma"
+                }
+            },
+            "fala19":{
+                "speaker": "alma",
+                "portrait": "happy",
+                "prtnumber": "2",
+                "voice": "alma",
+                "text":{
+                    "pt": "Então...ehhh... obrigada pela conversa, mas melhor eu ir indo. Adeus, homem e baleia esquisita... (é literalmente uma baleia...)",
+                    "en": "So... uh... thanks for the chat, but I'd better get going. Goodbye, man and weird whale... (it's literally a whale...)",
+                    "es": "Entonces... eh... gracias por la charla, pero mejor me voy yendo. Adiós, hombre y ballena extraña... (es literalmente una ballena...)"
+                }
+            }
+        },
+        "blocodefala2":{
+            "fala01":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "2",
+                "voice": "dym",
+                "text":{
+                    "pt": "Espere um pouco mais, e esta sua cicatriz",
+                    "en": "Wait a little longer, this scar of yours",
+                    "es": "Espera un poco más, y esta cicatriz tuya"
+                }
+            },
+            "fala02":{
+                "speaker": "dym",
+                "portrait": "happy",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "Por que vocês possuem ela?",
+                    "en": "Why do you all have it?",
+                    "es": "¿Por qué la tienen ustedes?"
+                }
+            },
+            "fala03":{
+                "speaker": "alma",
+                "portrait": "confused",
+                "prtnumber": "1",
+                "voice": "alma",
+                "text":{
+                    "pt": "Eu... Eu não sei. Acho que ela aparece quando... Espere...",
+                    "en": "I... I don't know. I think it appears when... Wait...",
+                    "es": "Yo... No lo sé. Creo que aparece cuando... Espera..."
+                }
+            },
+            "fala04":{
+                "speaker": "alma",
+                "portrait": "sad",
+                "prtnumber": "1",
+                "voice": "alma",
+                "text":{
+                    "pt": "Esquece, não sei do que se trata essa fenda em meu peito, mas me leva a crer que seja algo da minha vida passada...eu acho...",
+                    "en": "Forget it, I don't know what this crack in my chest is about, but it makes me believe it's something from my past life... I think...",
+                    "es": "Olvídalo, no sé de qué se trata esta grieta en mi pecho, pero me hace creer que es algo de mi vida pasada... creo..."
+                }
+            },
+            "fala05":{
+                "speaker": "alma",
+                "portrait": "angry",
+                "prtnumber": "2",
+                "voice": "alma",
+                "text":{
+                    "pt": "Ai...Só de pensar no passado já sinto uma pontada no peito.",
+                    "en": "Ouch... Just thinking about the past I already feel a stab in my chest.",
+                    "es": "Ay... Solo de pensar en el pasado ya siento una punzada en el pecho."
+                }
+            },
+            "fala06":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "Ora, vejo que não se lembra de seu passado, e por essa tua expressão,",
+                    "en": "Well, I see you don't remember your past, and by that expression of yours,",
+                    "es": "Vaya, veo que no recuerdas tu pasado, y por esa expresión tuya,"
+                }
+            },
+            "fala07":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "aposto que você quer saber como a sua vida era, além do mais, manter suas lembranças consigo, não é mesmo?",
+                    "en": "I bet you want to know what your life was like, and moreover, keep your memories with you, isn't that right?",
+                    "es": "apuesto a que quieres saber cómo era tu vida, y además, conservar tus recuerdos contigo, ¿no es así?"
+                }
+            },
+            "fala08":{
+                "speaker": "alma",
+                "portrait": "happy",
+                "prtnumber": "2",
+                "voice": "alma",
+                "text":{
+                    "pt": "Sim! Desejo muito isso,",
+                    "en": "Yes! I want that very much,",
+                    "es": "¡Sí! Deseo mucho eso,"
+                }
+            },
+            "fala09":{
+                "speaker": "alma",
+                "portrait": "happy",
+                "prtnumber": "1",
+                "voice": "alma",
+                "text":{
+                    "pt": "e é por esse motivo que vou seguir em frente e voltar para a corrente, não importa o que aconteça!",
+                    "en": "and that's why I'm going to move forward and return to the current, no matter what happens!",
+                    "es": "y es por esa razón que voy a seguir adelante y volver a la corriente, ¡pase lo que pase!"
+                }
+            },
+            "fala10":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "Acho que você não acreditaria se disseste que eu já fui humano uma vez.",
+                    "en": "I don't think you'd believe me if I told you I was once human.",
+                    "es": "Creo que no me creerías si te dijera que una vez fui humano."
+                }
+            },
+            "fala11":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "2",
+                "voice": "dym",
+                "text":{
+                    "pt": "E digo de passagem que a vida não se é um mar de rosas. Sou quase perito em vidas, e tenho certeza que você não irá gostar dela.",
+                    "en": "And you have to know that life is not easy. I'm practically an expert in lives, and I'm sure you won't like it.",
+                    "es": "Y digo de paso que la vida no es fácil. Soy casi un experto en vidas, y estoy seguro de que no te gustará."
+                }
+            },
+            "fala12":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "Sou quase perito em vidas, e tenho certeza que você não irá gostar dela.",
+                    "en": "I'm practically an expert in lives, and I'm sure you won't like it.",
+                    "es": "Soy casi un experto en vidas, y estoy seguro de que no te gustará."
+                }
+            },
+            "fala13":{
+                "speaker": "alma",
+                "portrait": "confused",
+                "prtnumber": "2",
+                "voice": "alma",
+                "text":{
+                    "pt": "(Perito em vidas?? essa carcaça viva???)",
+                    "en": "(An expert in lives?? This dead-looking guy?)",
+                    "es": "(¿Experto en vidas?? ¿Este cadáver andante?)"
+                }
+            },
+            "fala14":{
+                "speaker": "alma",
+                "portrait": "confused",
+                "prtnumber": "1",
+                "voice": "alma",
+                "text":{
+                    "pt": "Como pode dizer que é um profissional em vidas, sendo que não tinha sequer o conhecimento da corrente da vida? Era para você ter passado diversas vezes por ali, não é mesmo?",
+                    "en": "How can you say you're a professional in lives, when you didn't even know about the current of life? You were supposed to have gone through there several times, weren't you?",
+                    "es": "¿Cómo puedes decir que eres un profesional en vidas, si ni siquiera conocías la corriente de la vida? Se suponía que habías pasado por allí varias veces, ¿no?"
+                }
+            },
+            "fala15":{
+                "speaker": "dym",
+                "portrait": "happy",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "Ora, ora, você é bastante esperta para quem não lembra de nada, mas o que acontece é que não pertenco a esse mundo, sabe?",
+                    "en": "Well, well, you're quite sharp for someone who doesn't remember anything, but the thing is, I don't belong to this world, you know?",
+                    "es": "Vaya, vaya, eres bastante astuta para quien no recuerda nada, pero lo que pasa es que no pertenezco a este mundo, ¿sabes?"
+                }
+            },
+            "fala16":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "Sou fruto de outro lugar, e está bem distante daqui. Mas já vivi várias vezes igual a você,",
+                    "en": "I'm from another place, and it's quite far from here. But I've already lived many times just like you,",
+                    "es": "Soy de otro lugar, y está bastante lejos de aquí. Pero ya he vivido muchas veces igual que tú,"
+                }
+            },
+            "fala17":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "mas a diferença entre mim e a senhorita é que me recordo perfeitamente do meu passado! E posso mostrar como é a vida para ti, com uma condição: se você desistir de entrar naquela corrente para ficar comigo aqui na eternidade, conversando e criando coisas fantásticas juntos. O que me diz?",
+                    "en": "but the difference between me and you is that I remember my past perfectly! And I can show you what life is like, on one condition: if you give up entering that current to stay with me here in eternity, talking and creating fantastic things together. Is it good for you?",
+                    "es": "Vaya, vaya, eres bastante astuta para quien no recuerda nada, pero lo que pasa es que no pertenezco a este mundo, ¿sabes? Soy de otro lugar, y está bastante lejos de aquí. Pero ya he vivido muchas veces igual que tú, aunque la diferencia entre tú y yo es que recuerdo perfectamente mi pasado. Y puedo mostrarte cómo es la vida, con una condición: si renuncias a entrar en esa corriente para quedarte conmigo aquí en la eternidad, conversando y creando cosas fantásticas juntos. ¿Qué me dices?"
+                }
+            },
+            "fala18":{
+                "speaker": "dym",
+                "portrait": "default",
+                "prtnumber": "1",
+                "voice": "dym",
+                "text":{
+                    "pt": "E posso mostrar como é a vida para ti, com uma condição: se você desistir de entrar naquela corrente para ficar comigo aqui na eternidade, conversando e criando coisas fantásticas juntos. O que me diz?",
+                    "en": "Well, well, you're quite sharp for someone who doesn't remember anything, but the thing is, I don't belong to this world, you know? I'm from another place, and it's quite far from here. But I've already lived many times just like you, but the difference between me and you is that I remember my past perfectly! And I can show you what life is like, on one condition: if you give up entering that current to stay with me here in eternity, talking and creating fantastic things together. Is it good for you?",
+                    "es": "Vaya, vaya, eres bastante astuta para quien no recuerda nada, pero lo que pasa es que no pertenezco a este mundo, ¿sabes? Soy de otro lugar, y está bastante lejos de aquí. Pero ya he vivido muchas veces igual que tú, aunque la diferencia entre tú y yo es que recuerdo perfectamente mi pasado. Y puedo mostrarte cómo es la vida, con una condición: si renuncias a entrar en esa corriente para quedarte conmigo aquí en la eternidad, conversando y creando cosas fantásticas juntos. ¿Qué me dices?"
+                }
+            }
+
+        }
+
+    }
+}  
+}

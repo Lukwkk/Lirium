@@ -1,0 +1,77 @@
+{
+  "dialogue": {
+
+"npc_dym_teste": {
+    "interacao1": {
+        "fala01": {
+            "speaker": "dym",
+            "portrait": "happy",
+            "prtnumber": "1",
+            "voice": "dym",
+            "text": {
+                "pt": "Olá! Não esperava encontrar alguém por aqui.",
+                "en": "Hello! I wasn't expecting to find anyone around here.",
+                "es": "¡Hola! No esperaba encontrar a nadie por aquí."
+            }
+        },
+        "fala02": {
+            "speaker": "dym",
+            "portrait": "default",
+            "prtnumber": "1",
+            "voice": "dym",
+            "text": {
+                "pt": "Meu nome é Dym, vivo por essas redondezas há um bom tempo.",
+                "en": "My name is Dym, I've lived around here for quite a while.",
+                "es": "Mi nombre es Dym, vivo por estos alrededores desde hace bastante tiempo."
+            }
+        },
+        "fala03": {
+            "speaker": "dym",
+            "portrait": "happy",
+            "prtnumber": "2",
+            "voice": "dym",
+            "text": {
+                "pt": "Se precisar de alguma coisa, é só me chamar. Adoro uma boa conversa.",
+                "en": "If you need anything, just call me. I love a good conversation.",
+                "es": "Si necesitas algo, solo llámame. Me encanta una buena conversación."
+            }
+        }
+    },
+    "interacao2": {
+        "fala01": {
+            "speaker": "dym",
+            "portrait": "confused",
+            "prtnumber": "1",
+            "voice": "dym",
+            "text": {
+                "pt": "De novo por aqui? Talvez isso não seja coincidência.",
+                "en": "Back here again? Maybe this isn't a coincidence.",
+                "es": "¿De nuevo por aquí? Tal vez esto no sea una coincidencia."
+            }
+        },
+        "fala02": {
+            "speaker": "dym",
+            "portrait": "default",
+            "prtnumber": "1",
+            "voice": "dym",
+            "text": {
+                "pt": "Enfim... o que te traz de volta?",
+                "en": "Anyway... what brings you back?",
+                "es": "En fin... ¿qué te trae de vuelta?"
+            }
+        }
+    },
+    "interacao3": {
+        "fala01": {
+            "speaker": "dym",
+            "portrait": "confused",
+            "prtnumber": "2",
+            "voice": "dym",
+            "text": {
+                "pt": "Já conversamos o suficiente por hoje... não quero mais falar.",
+                "en": "We've talked enough for today... I don't want to talk anymore.",
+                "es": "Ya hemos hablado suficiente por hoy... no quiero hablar más."
+            }
+        }
+    }
+}}}

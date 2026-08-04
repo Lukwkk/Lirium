@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+public class PlayerMovement : MonoBehaviour
 {
     private Rigidbody2D _rb;
 
@@ -19,6 +19,13 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
     void Update()
     {
+        // Travado durante um diálogo (mesmo comportamento do Tab, mas para o sistema de diálogo)
+        if (DialogueManager.Instance != null && DialogueManager.Instance.IsDialogueActive)
+        {
+            _moveInput = Vector2.zero;
+            return;
+        }
+
         if (Keyboard.current.tabKey.isPressed)
         {
             _moveInput = Vector2.zero;
@@ -37,7 +44,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
         }
 
         // - TECLADO
-     
+
 
         if (Keyboard.current != null)
         {
@@ -51,7 +58,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
             if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
                 keyboardInput.x -= 1;
-                
+
 
             if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
                 keyboardInput.x += 1;

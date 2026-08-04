@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class PlayerAnimation : MonoBehaviour
@@ -14,6 +14,15 @@ public class PlayerAnimation : MonoBehaviour
 
     void Update()
     {
+        // Travado durante um diálogo: congela a animação (isRunning = false) e não vira o sprite
+        bool dialogueActive = DialogueManager.Instance != null && DialogueManager.Instance.IsDialogueActive;
+
+        if (dialogueActive)
+        {
+            anim.SetBool("isRunning", false);
+            return;
+        }
+
         if (Keyboard.current.tabKey.isPressed == false)
         {
             if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)

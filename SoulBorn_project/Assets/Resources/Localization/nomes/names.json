@@ -1,0 +1,22 @@
+{
+  "characters": {
+    "persPrinc": {
+      "prologo": {
+        "alma": {
+          "en": "Alma",
+          "es": "Alma",
+          "pt": "Alma"
+        }
+      }
+    },
+    "npc": {
+      "prologo": {
+        "dym": {
+          "en": "Dym",
+          "es": "Dym",
+          "pt": "Dym"
+        }
+      }
+    }
+  }
+}
