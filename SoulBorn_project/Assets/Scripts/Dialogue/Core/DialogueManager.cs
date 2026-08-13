@@ -29,6 +29,9 @@ public class DialogueManager : MonoBehaviour
     [Tooltip("Painel usado para NPCs")]
     [SerializeField] private DialoguePanelUI rightPanel;
 
+    [Tooltip("Painel usado para mensagens rápidas do sistema (ex: 'Você pegou: Poção de Vida'). Se deixar em branco, usa o rightPanel.")]
+    [SerializeField] private DialoguePanelUI systemPanel;
+
     [Tooltip("Tecla (teclado) usada para avançar o diálogo (completar página / próxima página / próxima fala)")]
     [SerializeField] private Key advanceKey = Key.E;
 
@@ -57,12 +60,20 @@ public class DialogueManager : MonoBehaviour
     {
         if (leftPanel != null) leftPanel.OnLineFullyFinished += HandleCurrentLineFinished;
         if (rightPanel != null) rightPanel.OnLineFullyFinished += HandleCurrentLineFinished;
+
+        // Só inscreve separado se for um painel realmente diferente dos outros dois
+        // (evita chamar o handler duas vezes se systemPanel apontar pro mesmo objeto do rightPanel).
+        if (systemPanel != null && systemPanel != leftPanel && systemPanel != rightPanel)
+            systemPanel.OnLineFullyFinished += HandleCurrentLineFinished;
     }
 
     private void OnDisable()
     {
         if (leftPanel != null) leftPanel.OnLineFullyFinished -= HandleCurrentLineFinished;
         if (rightPanel != null) rightPanel.OnLineFullyFinished -= HandleCurrentLineFinished;
+
+        if (systemPanel != null && systemPanel != leftPanel && systemPanel != rightPanel)
+            systemPanel.OnLineFullyFinished -= HandleCurrentLineFinished;
     }
 
     private void Update()
@@ -105,6 +116,42 @@ public class DialogueManager : MonoBehaviour
     {
         int dotIndex = blockKey.IndexOf('.');
         return dotIndex >= 0 ? blockKey.Substring(0, dotIndex) : blockKey;
+    }
+
+    /// <summary>
+    /// Mostra uma fala avulsa, sem precisar de um bloco no dialogue.json —
+    /// útil para textos dinâmicos, como "Você pegou: Poção de Vida", onde o
+    /// nome do item muda em tempo real e não dá pra deixar pré-escrito no JSON.
+    /// Usa o mesmo painel/travas do resto do sistema (IsDialogueActive fica
+    /// true, então outros DialogueTrigger não disparam por cima).
+    /// </summary>
+    public void ShowSystemMessage(string text, string displayName = "", float velocidadeDeEscrita = 30f, Action onFinished = null)
+    {
+        if (IsDialogueActive)
+        {
+            // já tem um diálogo rolando, não empilha por cima
+            onFinished?.Invoke();
+            return;
+        }
+
+        DialoguePanelUI panel = systemPanel != null ? systemPanel : rightPanel;
+        if (panel == null)
+        {
+            Debug.LogError("[DialogueManager] Nenhum painel disponível para ShowSystemMessage (configure 'System Panel' ou 'Right Panel').");
+            onFinished?.Invoke();
+            return;
+        }
+
+        currentLines = null; // sinaliza pro AdvanceToNextLine que não é um bloco do database
+        onDialogueFinished = onFinished;
+
+        IsDialogueActive = true;
+        activePanel = panel;
+
+        panel.SetPortrait(null);
+        panel.SetSpeakerName(displayName);
+        panel.PlayOpenAnimation();
+        panel.DisplayLine(text, velocidadeDeEscrita, null);
     }
 
     private List<DialogueLine> ResolveLines(List<DialogueLineData> rawLines, List<DialogueLineOverride> overrides)

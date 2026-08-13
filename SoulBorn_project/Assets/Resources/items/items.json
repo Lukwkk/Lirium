@@ -1,0 +1,19 @@
+{
+  "items":[
+    {
+      "id": "key_rusty",
+      "type": "item",
+      "chapter": 1,
+      "name": "Chave Enferrujada",
+      "description": "Uma chave velha. Parece abrir algo próximo daqui."
+    }
+  ],
+  "documents":[
+    {
+      "id": "doc_diary_page1",
+      "chapter": 1,
+      "name": "Página de Diário",
+      "description": "Uma página rasgada de um diário. A caligrafia é apressada e difícil de ler."
+    }
+  ]
+}
