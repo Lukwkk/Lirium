@@ -3,7 +3,7 @@ using UnityEngine.UI;
 using TMPro;
 
 // Esse script fica na cena de Settings (NÃO precisa de DontDestroyOnLoad)
-// Ele apenas conecta os sliders locais ao AudioManager que já existe globalmente
+// Ele conecta os sliders locais ao AudioManager e salva tudo em config.rpgsave
 public class SettingsUI : MonoBehaviour
 {
     [Header("Sliders desta cena")]
@@ -24,10 +24,11 @@ public class SettingsUI : MonoBehaviour
             return;
         }
 
-        // Pega os valores salvos (mesmos que o AudioManager já carregou)
-        float general = PlayerPrefs.GetFloat("GeneralVolumePref", 1f);
-        float music = PlayerPrefs.GetFloat("MusicVolumePref", 1f);
-        float effects = PlayerPrefs.GetFloat("EffectsVolumePref", 1f);
+        // Pega os valores salvos no config.rpgsave
+        SettingsData data = ConfigFileManager.Current;
+        float general = data.generalVolume;
+        float music = data.musicVolume;
+        float effects = data.effectsVolume;
 
         // Configura o slider de Audio Geral
         if (generalAudioSlider != null)
@@ -38,6 +39,9 @@ public class SettingsUI : MonoBehaviour
             {
                 AudioManager.Instance.SetGeneralVolume(value);
                 UpdateText(generalAudioText, value);
+
+                ConfigFileManager.Current.generalVolume = value;
+                ConfigFileManager.Save();
             });
         }
 
@@ -50,6 +54,9 @@ public class SettingsUI : MonoBehaviour
             {
                 AudioManager.Instance.SetMusicVolume(value);
                 UpdateText(musicText, value);
+
+                ConfigFileManager.Current.musicVolume = value;
+                ConfigFileManager.Save();
             });
         }
 
@@ -62,6 +69,9 @@ public class SettingsUI : MonoBehaviour
             {
                 AudioManager.Instance.SetEffectsVolume(value);
                 UpdateText(effectsText, value);
+
+                ConfigFileManager.Current.effectsVolume = value;
+                ConfigFileManager.Save();
             });
         }
 

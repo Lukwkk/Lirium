@@ -27,12 +27,18 @@ public class OptionsManager : MonoBehaviour
 
     void Start()
     {
-        resIndex = PlayerPrefs.GetInt("Cfg_Res", 1);
-        screenIndex = PlayerPrefs.GetInt("Cfg_Screen", 2);
-        brightIndex = PlayerPrefs.GetInt("Cfg_Bright", 4);
+        // Carrega do config.rpgsave em vez de PlayerPrefs
+        SettingsData data = ConfigFileManager.Current;
+        resIndex = data.resIndex;
+        screenIndex = data.screenIndex;
+        brightIndex = data.brightIndex;
 
         RefreshTexts();
         RefreshBrightness();
+
+        // Aplica de fato a resolução/tela salva
+        var parts = resolutionOptions[resIndex].Split('x');
+        Screen.SetResolution(int.Parse(parts[0]), int.Parse(parts[1]), screenOptions[screenIndex].mode);
     }
 
     public void ResolutionNext() => ChangeRes(+1);
@@ -48,8 +54,9 @@ public class OptionsManager : MonoBehaviour
         ResolutionActual.text = resolutionOptions[resIndex];
         var parts = resolutionOptions[resIndex].Split('x');
         Screen.SetResolution(int.Parse(parts[0]), int.Parse(parts[1]), screenOptions[screenIndex].mode);
-        PlayerPrefs.SetInt("Cfg_Res", resIndex);
-        PlayerPrefs.Save();
+
+        ConfigFileManager.Current.resIndex = resIndex;
+        ConfigFileManager.Save();
     }
 
     void ChangeScreen(int dir)
@@ -57,8 +64,9 @@ public class OptionsManager : MonoBehaviour
         screenIndex = (screenIndex + dir + screenOptions.Length) % screenOptions.Length;
         ScreenActual.text = screenOptions[screenIndex].label;
         Screen.fullScreenMode = screenOptions[screenIndex].mode;
-        PlayerPrefs.SetInt("Cfg_Screen", screenIndex);
-        PlayerPrefs.Save();
+
+        ConfigFileManager.Current.screenIndex = screenIndex;
+        ConfigFileManager.Save();
     }
 
     void ChangeBright(int dir)
@@ -66,8 +74,9 @@ public class OptionsManager : MonoBehaviour
         brightIndex = (brightIndex + dir + brightnessOptions.Length) % brightnessOptions.Length;
         BrightActual.text = brightnessOptions[brightIndex];
         RefreshBrightness();
-        PlayerPrefs.SetInt("Cfg_Bright", brightIndex);
-        PlayerPrefs.Save();
+
+        ConfigFileManager.Current.brightIndex = brightIndex;
+        ConfigFileManager.Save();
     }
 
     void RefreshBrightness()
