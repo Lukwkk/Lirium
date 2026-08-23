@@ -1,0 +1,11 @@
+{
+  "chapters": [
+    {
+      "id": "prologo",
+      "nameKey": "chapters.prologo.name",
+      "characterId": "protagonista_prologo",
+      "characterIconPath": "Chapters/Icons/prologo_icon",
+      "backgroundPath": "Chapters/Backgrounds/prologo_bg"
+    }
+  ]
+}

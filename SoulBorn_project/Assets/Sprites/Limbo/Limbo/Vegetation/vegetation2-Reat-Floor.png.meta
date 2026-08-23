@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: 2e555922a2a65564f8b2dce9159b5820
+guid: f8b401af1446d5442812f7ac8c596a7f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1911416456995212886
-    second: trashClose_0
-  - first:
-      213: -1424263882290732289
-    second: trashClose_1
+      213: -3548693665783860038
+    second: vegetation2-Reat-Floor_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -129,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: trashClose_0
+      name: vegetation2-Reat-Floor_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 256
-        width: 1024
-        height: 1335
+        x: 104
+        y: 40
+        width: 201
+        height: 252
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -144,30 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 65e0909f327b68a10800000000000000
-      internalID: 1911416456995212886
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: trashClose_1
-      rect:
-        serializedVersion: 2
-        x: 917
-        y: 23
-        width: 7
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ff264ad8b8ffb3ce0800000000000000
-      internalID: -1424263882290732289
+      spriteID: ab4364aa9e180cec0800000000000000
+      internalID: -3548693665783860038
       vertices: []
       indices: 
       edges: []
@@ -186,8 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      trashClose_0: 1911416456995212886
-      trashClose_1: -1424263882290732289
+      vegetation2-Reat-Floor_0: -3548693665783860038
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

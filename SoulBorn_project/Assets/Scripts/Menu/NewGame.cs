@@ -8,9 +8,34 @@ using System.Collections.Generic;
 public class SaveData
 {
     public string playerName;
-    public int capitulo = 1;
+
+    // Id de texto do capítulo atual, precisa bater com um "id" do
+    // chapters.json (ex: "prologo", "cap1_sub2"). Usado pelo ChapterDatabase
+    // pra achar nome, ícone do personagem e fundo do menu de saves.
+    public string chapterId = "prologo";
+
+    // Opcional: id do subcapítulo, se vocês quiserem controlar separado do
+    // chapterId (ex: chapterId = "cap1", subChapterId = "sub2"). Pode deixar
+    // vazio se cada subcapítulo já virar um chapterId próprio no JSON.
+    public string subChapterId = "";
+
+    // Id do personagem jogável atual (informativo; o ícone exibido no menu
+    // vem do ChapterDatabase a partir do chapterId, não direto daqui).
+    public string characterId = "";
+
+    // Id do último checkpoint/ponto de save (automático ou manual). Usado
+    // pra reposicionar o player ao continuar o save.
+    public string checkpointId = "";
+
     public float posX = 0f;
     public float posY = 0f;
+
+    // Tempo total jogado nesse save, em segundos.
+    public float playTimeSeconds = 0f;
+
+    // Timestamp (ISO 8601) do último salvamento, útil pra exibir/ordenar.
+    public string lastSavedAt = "";
+
     public List<DialogueProgressEntry> dialogueProgress = new List<DialogueProgressEntry>();
 }
 
@@ -29,6 +54,11 @@ public class NewGame : MonoBehaviour
     public GameObject save1Object;
     public GameObject save2Object;
     public GameObject save3Object;
+
+    [Header("UI de cada Save (nome do capítulo, tempo, ícone, fundo)")]
+    public SaveSlotUI save1UI;
+    public SaveSlotUI save2UI;
+    public SaveSlotUI save3UI;
 
     [Header("Cena de gameplay carregada ao continuar/criar um save")]
     public string nomeCenaGameplay = "GameplayGeneral";
@@ -59,6 +89,20 @@ public class NewGame : MonoBehaviour
         if (botaoNewGame1 != null) botaoNewGame1.gameObject.SetActive(!SlotOcupado(1));
         if (botaoNewGame2 != null) botaoNewGame2.gameObject.SetActive(!SlotOcupado(2));
         if (botaoNewGame3 != null) botaoNewGame3.gameObject.SetActive(!SlotOcupado(3));
+
+        AtualizarSlotUI(save1UI, 1);
+        AtualizarSlotUI(save2UI, 2);
+        AtualizarSlotUI(save3UI, 3);
+    }
+
+    private void AtualizarSlotUI(SaveSlotUI slotUI, int slot)
+    {
+        if (slotUI == null) return;
+
+        if (SlotOcupado(slot))
+            slotUI.Preencher(CarregarSave(slot));
+        else
+            slotUI.Limpar();
     }
 
     bool VerificarSavesExistentes()
@@ -78,6 +122,7 @@ public class NewGame : MonoBehaviour
 
         SaveData novoSave = new SaveData();
         novoSave.playerName = "Save " + slot;
+        novoSave.lastSavedAt = System.DateTime.UtcNow.ToString("o");
         string json = JsonUtility.ToJson(novoSave, prettyPrint: true);
         File.WriteAllText(SavePath(slot), json);
         Debug.Log($"Save criado no slot {slot}");

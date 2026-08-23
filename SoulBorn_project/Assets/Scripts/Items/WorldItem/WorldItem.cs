@@ -10,6 +10,10 @@ public class WorldItem : MonoBehaviour
     [Tooltip("Tag usada pelo GameObject do jogador (PlayerOBJ)")]
     public string playerTag = "Player";
 
+    [Header("Save")]
+    [Tooltip("Se marcado, pegar este item dispara um save automático (gatilho 2). Deixe desmarcado pra itens comuns/sem importância na história.")]
+    public bool salvarAoInteragir = false;
+
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (!other.CompareTag(playerTag)) return;
@@ -46,5 +50,9 @@ public class WorldItem : MonoBehaviour
 
         if (DialogueManager.Instance != null)
             DialogueManager.Instance.ShowSystemMessage($"Você pegou: {data.name}");
+
+        // Interagir com um item é um dos 3 gatilhos de save do jogo — só se marcado neste item.
+        if (salvarAoInteragir && GameSaveManager.Instance != null)
+            GameSaveManager.Instance.SaveCurrent();
     }
 }
