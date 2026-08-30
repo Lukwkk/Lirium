@@ -6,20 +6,20 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/GameplayGeneral.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Scenes/Menu/Startup.unity
+    guid: 9e5bd596a9bacdc4eaeb8f5dda9f981b
   - enabled: 1
     path: Assets/Scenes/Menu/StartMenu.unity
     guid: 1cfe492bba5f7ce4fa43c8b086c5b584
   - enabled: 1
-    path: Assets/Scenes/Menu/Settings.unity
-    guid: c71d9816ff41e154b85debf856b8e113
-  - enabled: 1
-    path: Assets/Scenes/Menu/Startup.unity
-    guid: 9e5bd596a9bacdc4eaeb8f5dda9f981b
-  - enabled: 1
     path: Assets/Scenes/Menu/NewGame.unity
     guid: 3a2c2c2549347614f90810ee220b6766
+  - enabled: 1
+    path: Assets/Scenes/GameplayGeneral.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Menu/Settings.unity
+    guid: c71d9816ff41e154b85debf856b8e113
   - enabled: 1
     path: Assets/Scenes/Menu/SettingsOptions/Audio.unity
     guid: 959094d9a4a70cd43a864122fdf5aee1

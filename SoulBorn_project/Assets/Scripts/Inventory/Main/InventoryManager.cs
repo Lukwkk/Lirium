@@ -127,4 +127,32 @@ public class InventoryManager : MonoBehaviour
     {
         return slots != null && index >= 0 && index < slots.Length;
     }
+
+    // --- Save / Load ---
+
+    /// <summary>Retorna os ids dos itens ocupados, na ordem dos slots (sem buracos).
+    /// Usado pelo GameSaveManager pra gravar o inventário no save.</summary>
+    public List<string> GetInventorySnapshot()
+    {
+        List<string> ids = new List<string>();
+        foreach (ItemSlotUI slot in slots)
+        {
+            if (!slot.IsEmpty) ids.Add(slot.ItemId);
+        }
+        return ids;
+    }
+
+    /// <summary>Limpa o inventário atual e recoloca os itens do save, na mesma ordem.
+    /// Chamado pelo ChapterEntryPoint ao entrar na cena de gameplay.</summary>
+    public void RestoreInventory(List<string> itemIds)
+    {
+        foreach (ItemSlotUI slot in slots) slot.Clear();
+
+        if (itemIds == null) return;
+
+        foreach (string id in itemIds)
+        {
+            if (!string.IsNullOrEmpty(id)) AddItem(id);
+        }
+    }
 }

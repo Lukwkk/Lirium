@@ -1,0 +1,165 @@
+using UnityEngine;
+
+/// <summary>
+/// Decide o que acontece quando a cena de gameplay carrega, dependendo do
+/// save ativo:
+///
+///   - SAVE NOVO (checkpointId ainda vazio) → posiciona o player no ponto
+///     de spawn deste capítulo e toca a introdução (placeholder por
+///     enquanto — é aqui que a cutscene entra quando estiver pronta).
+///   - SAVE EM ANDAMENTO (já tem checkpointId) → pula a introdução e
+///     reposiciona o player direto na posição salva (posX/posY).
+///
+/// MONTAGEM NO EDITOR:
+/// 1. Crie um GameObject vazio na cena de gameplay (ex: "EntradaPrologo").
+/// 2. Coloque este script nele.
+/// 3. Preencha "Chapter Id" com o id deste capítulo (ex: "prologo") — tem
+///    que bater com o chapterId usado no chapters.json e no SaveData.
+/// 4. Crie (ou use) um GameObject marcando o ponto de spawn inicial do
+///    capítulo (ex: "SpawnInicial_Prologo") e arraste no campo
+///    "Spawn Point".
+///
+/// PLUGAR A CUTSCENE DEPOIS:
+/// Quando a cutscene estiver pronta, troque o conteúdo do método
+/// TocarIntroducao() (hoje só um placeholder) pelo que dispara sua cena/
+/// vídeo/Timeline de intro. Quando ela terminar, chame
+/// FinalizarIntroducao() — o resto do fluxo (liberar o player, marcar o
+/// checkpoint) já está pronto e não precisa mexer em mais nada.
+/// </summary>
+public class ChapterEntryPoint : MonoBehaviour
+{
+    /// <summary>Verdadeiro enquanto a introdução (cutscene/placeholder) está tocando.
+    /// Outros scripts (ex: PlayerMovement) podem checar isso pra travar o controle do player.</summary>
+    public static bool IsPlayingIntro { get; private set; }
+
+    [Header("Identificação")]
+    [Tooltip("Precisa bater com o chapterId do save (ex: \"prologo\")")]
+    [SerializeField] private string chapterId;
+
+    [Header("Spawn")]
+    [Tooltip("Ponto de spawn usado quando é um save NOVO neste capítulo")]
+    [SerializeField] private Transform spawnPoint;
+
+    [Tooltip("Tag usada pelo GameObject do jogador")]
+    [SerializeField] private string playerTag = "Player";
+
+    [Tooltip("Id salvo como checkpoint assim que a introdução termina, pra ela nunca tocar de novo neste save")]
+    [SerializeField] private string checkpointIdAposIntroducao = "entrada_capitulo";
+
+    private void Start()
+    {
+        // Para a música do menu (ou troca pela música da gameplay) assim que
+        // a cena de gameplay carrega. Isso resolve o menu tocando por cima da
+        // gameplay — antes disso não existia nenhum ponto do código que
+        // parasse a música ao trocar de cena.
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.PararMusica();
+
+        if (GameSaveManager.Instance == null || GameSaveManager.Instance.CurrentSave == null)
+        {
+            Debug.LogWarning("[ChapterEntryPoint] Nenhum save ativo — provavelmente a cena foi aberta direto no Editor, sem passar pelo menu (Startup -> StartMenu -> NewGame). Nada foi posicionado.");
+            return;
+        }
+
+        SaveData save = GameSaveManager.Instance.CurrentSave;
+        Debug.Log($"[ChapterEntryPoint] Save ativo OK. chapterId salvo='{save.chapterId}' | chapterId deste ponto='{chapterId}' | checkpointId='{save.checkpointId}'");
+
+        if (!string.IsNullOrEmpty(chapterId) && save.chapterId != chapterId)
+        {
+            // Este ponto de entrada não é o do capítulo do save ativo (útil quando,
+            // no futuro, várias cenas/capítulos compartilharem checagens parecidas).
+            Debug.LogWarning($"[ChapterEntryPoint] chapterId do save ('{save.chapterId}') não bate com o deste ponto de entrada ('{chapterId}'). Nada foi posicionado aqui.");
+            return;
+        }
+
+        bool ehSaveNovo = string.IsNullOrEmpty(save.checkpointId);
+
+        if (ehSaveNovo)
+        {
+            Vector2 destino = spawnPoint != null ? (Vector2)spawnPoint.position : Vector2.zero;
+            Debug.Log($"[ChapterEntryPoint] Save novo — reposicionando player em {destino} (spawnPoint={(spawnPoint != null ? spawnPoint.name : "NULO")}).");
+            PosicionarPlayer(destino);
+            IsPlayingIntro = true;
+            TocarIntroducao();
+        }
+        else
+        {
+            Vector2 destino = new Vector2(save.posX, save.posY);
+            Debug.Log($"[ChapterEntryPoint] Save em andamento — reposicionando player em {destino} (checkpoint salvo).");
+            PosicionarPlayer(destino);
+        }
+
+        // Restaura o inventário salvo (funciona tanto pra save novo — lista
+        // vazia — quanto pra save em andamento).
+        if (InventoryManager.Instance != null)
+            InventoryManager.Instance.RestoreInventory(save.inventoryItemIds);
+    }
+
+    /// <summary>
+    /// PLACEHOLDER — ainda não tem cutscene. Por enquanto libera o jogo na hora.
+    /// Quando a cutscene existir, troque o conteúdo daqui (tocar vídeo/Timeline/
+    /// sequência de imagens) e chame FinalizarIntroducao() quando ela acabar,
+    /// em vez de chamar direto como está agora.
+    /// </summary>
+    private void TocarIntroducao()
+    {
+        // TODO: substituir esta linha pelo disparo da cutscene de verdade.
+        FinalizarIntroducao();
+    }
+
+    /// <summary>Chame isso manualmente quando a cutscene de verdade terminar
+    /// (ex: no último frame de um Timeline, ou no evento de fim de um vídeo).</summary>
+    public void FinalizarIntroducao()
+    {
+        IsPlayingIntro = false;
+
+        // Marca que a introdução já foi vista, pra nunca mais tocar de novo neste save.
+        if (GameSaveManager.Instance != null && spawnPoint != null)
+        {
+            GameSaveManager.Instance.SalvarProgresso(
+                chapterId, null, null,
+                checkpointIdAposIntroducao,
+                spawnPoint.position.x, spawnPoint.position.y);
+        }
+    }
+
+    private void PosicionarPlayer(Vector2 posicao)
+    {
+        GameObject player = GameObject.FindGameObjectWithTag(playerTag);
+        if (player == null)
+        {
+            Debug.LogWarning("[ChapterEntryPoint] Nenhum GameObject com a tag 'Player' encontrado na cena.");
+            return;
+        }
+
+        Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
+        if (rb != null)
+        {
+            // IMPORTANTE: com Rigidbody2D "Dynamic" + "Interpolate" ligado (como
+            // está configurado no Player), só mexer em transform.position não é
+            // confiável — a física pode "puxar" o objeto de volta pra posição
+            // antiga no próximo FixedUpdate, fazendo ele parecer que nunca saiu
+            // do lugar. Setar rb.position diretamente é a forma correta de
+            // teleportar um Rigidbody2D.
+            rb.position = posicao;
+            rb.linearVelocity = Vector2.zero;
+            rb.angularVelocity = 0f;
+        }
+
+        player.transform.position = posicao;
+
+        // Força a física a sincronizar com o Transform imediatamente, no
+        // mesmo frame, em vez de esperar o próximo FixedUpdate.
+        Physics2D.SyncTransforms();
+
+        // O alvo de câmera (InvisiblePlayer / movInv.cs) não é filho do
+        // Player e não se move sozinho — sem isso a câmera continua
+        // mostrando a posição antiga mesmo com o Player já no lugar certo.
+        if (movInv.Instance != null)
+            movInv.Instance.Resync(posicao);
+        else
+            Debug.LogWarning("[ChapterEntryPoint] movInv (InvisiblePlayer) não encontrado — a câmera pode não acompanhar o teleporte.");
+
+        Debug.Log($"[ChapterEntryPoint] Player teleportado para {posicao} (posição final do Transform: {player.transform.position}).");
+    }
+}

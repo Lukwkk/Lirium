@@ -55,10 +55,17 @@ public class GameSaveManager : MonoBehaviour
         CurrentSave = data;
     }
 
-    /// <summary>Grava o save ativo de volta no disco, no slot atual.</summary>
-    public void SaveCurrent()
+    /// <summary>Grava o save ativo de volta no disco, no slot atual.
+    /// "avisar" controla só se o evento OnGameSaved dispara (usado pra mostrar o
+    /// aviso "Salvando..." na tela) — passe false pra gravar em silêncio, sem UI.
+    /// Isso é usado pelos gatilhos 2 (item/diálogo) quando "salvarAoInteragir"
+    /// está desmarcado: o jogo PRECISA gravar em disco mesmo assim (senão o
+    /// "já coletado"/"evento único" se perde se o jogador recarregar o save
+    /// antes do próximo autosave, e o item/evento volta a poder ser repetido) —
+    /// só não mostra o aviso visual pra não incomodar em itens sem importância.</summary>
+    public void SaveCurrent(bool avisar = true)
     {
-        if (CurrentSave == null || CurrentSlot <= 0)
+        if (CurrentSave == null || CurrentSlot < 0)
         {
             Debug.LogWarning("[GameSaveManager] Nenhum save ativo, nada foi salvo.");
             return;
@@ -66,10 +73,16 @@ public class GameSaveManager : MonoBehaviour
 
         CurrentSave.lastSavedAt = System.DateTime.UtcNow.ToString("o");
 
+        // Sempre grava um retrato atual do inventário junto do save (se o
+        // InventoryManager existir nesta cena — ex: não existe no menu).
+        if (InventoryManager.Instance != null)
+            CurrentSave.inventoryItemIds = InventoryManager.Instance.GetInventorySnapshot();
+
         string json = JsonUtility.ToJson(CurrentSave, prettyPrint: true);
         File.WriteAllText(SavePath(CurrentSlot), json);
 
-        OnGameSaved?.Invoke();
+        if (avisar)
+            OnGameSaved?.Invoke();
     }
 
     // --- Capítulo / checkpoint / personagem / tempo de jogo ---
@@ -119,6 +132,52 @@ public class GameSaveManager : MonoBehaviour
     {
         if (CurrentSave == null) return;
         CurrentSave.playTimeSeconds += seconds;
+    }
+
+    // --- Itens coletados do mundo (pra não reaparecerem) ---
+
+    public bool ItemJaColetado(string uniqueId)
+    {
+        if (CurrentSave == null || CurrentSave.itensColetadosMundo == null || string.IsNullOrEmpty(uniqueId))
+            return false;
+
+        return CurrentSave.itensColetadosMundo.Contains(uniqueId);
+    }
+
+    /// <summary>Marca um item do mundo como coletado. Fica só em memória — o próximo
+    /// save (qualquer um dos 3 gatilhos) já grava isso junto no disco.</summary>
+    public void MarcarItemColetado(string uniqueId)
+    {
+        if (CurrentSave == null || string.IsNullOrEmpty(uniqueId)) return;
+
+        if (CurrentSave.itensColetadosMundo == null)
+            CurrentSave.itensColetadosMundo = new System.Collections.Generic.List<string>();
+
+        if (!CurrentSave.itensColetadosMundo.Contains(uniqueId))
+            CurrentSave.itensColetadosMundo.Add(uniqueId);
+    }
+
+    // --- Flags genéricas de história (eventos únicos, escolhas) ---
+
+    public bool TemFlag(string flagId)
+    {
+        if (CurrentSave == null || CurrentSave.flagsHistoria == null || string.IsNullOrEmpty(flagId))
+            return false;
+
+        return CurrentSave.flagsHistoria.Contains(flagId);
+    }
+
+    /// <summary>Marca uma flag de história (evento único visto, opção escolhida numa
+    /// decisão, etc). Fica em memória — só vai pro disco no próximo save.</summary>
+    public void DefinirFlag(string flagId)
+    {
+        if (CurrentSave == null || string.IsNullOrEmpty(flagId)) return;
+
+        if (CurrentSave.flagsHistoria == null)
+            CurrentSave.flagsHistoria = new System.Collections.Generic.List<string>();
+
+        if (!CurrentSave.flagsHistoria.Contains(flagId))
+            CurrentSave.flagsHistoria.Add(flagId);
     }
 
     // --- Progresso de diálogo ---

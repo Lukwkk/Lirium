@@ -76,6 +76,27 @@ public class AudioManager : MonoBehaviour
     public float GetMusicVolume() => PlayerPrefs.GetFloat(MUSIC_PREF, 1f);
     public float GetEffectsVolume() => PlayerPrefs.GetFloat(EFFECTS_PREF, 1f);
 
+    /// <summary>Para a música atual (ex: ao sair do menu e entrar na gameplay).</summary>
+    public void PararMusica()
+    {
+        if (musicSource != null && musicSource.isPlaying)
+            musicSource.Stop();
+    }
+
+    /// <summary>Troca a música atual por outro clipe (ex: trilha própria da gameplay/capítulo).
+    /// Se "clip" for null, só troca de comportamento se quiser tocar silêncio — normalmente
+    /// prefira chamar PararMusica() nesse caso.</summary>
+    public void TocarMusica(AudioClip clip, bool loop = true)
+    {
+        if (musicSource == null || clip == null) return;
+
+        if (musicSource.clip == clip && musicSource.isPlaying) return; // já tocando, evita reiniciar à toa
+
+        musicSource.clip = clip;
+        musicSource.loop = loop;
+        musicSource.Play();
+    }
+
     private void SetVolume(string parameter, float sliderValue)
     {
         // Evita log(0) que dá erro; valor mínimo vira -80dB (silêncio)

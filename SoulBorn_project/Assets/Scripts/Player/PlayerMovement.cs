@@ -25,6 +25,13 @@ public class PlayerMovement : MonoBehaviour
             return;
         }
 
+        // Travado durante a introdução do capítulo (cutscene/placeholder)
+        if (ChapterEntryPoint.IsPlayingIntro)
+        {
+            _moveInput = Vector2.zero;
+            return;
+        }
+
         // Travado com o menu (inventário/documentos/settings) aberto
         if (MenuFadeController.Instance != null && MenuFadeController.Instance.IsOpen)
         {

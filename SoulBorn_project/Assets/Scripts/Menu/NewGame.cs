@@ -36,6 +36,18 @@ public class SaveData
     // Timestamp (ISO 8601) do último salvamento, útil pra exibir/ordenar.
     public string lastSavedAt = "";
 
+    // Ids dos itens que o player está carregando agora, na ordem dos slots
+    // do inventário (InventoryManager). Restaurado ao entrar na cena.
+    public List<string> inventoryItemIds = new List<string>();
+
+    // Ids únicos (WorldItem.uniqueId) dos itens já coletados do mundo —
+    // usado pra esses objetos não reaparecerem depois de recarregar o save.
+    public List<string> itensColetadosMundo = new List<string>();
+
+    // Flags genéricas de história: eventos/diálogos únicos já vistos,
+    // e (no futuro) qual opção foi escolhida em cada decisão do jogo.
+    public List<string> flagsHistoria = new List<string>();
+
     public List<DialogueProgressEntry> dialogueProgress = new List<DialogueProgressEntry>();
 }
 
@@ -131,7 +143,9 @@ public class NewGame : MonoBehaviour
         if (GameSaveManager.Instance != null)
             GameSaveManager.Instance.SetCurrentSave(slot, novoSave);
 
-        AtualizarMenu();
+        // Save novo entra direto na gameplay — o ChapterEntryPoint (na cena de
+        // gameplay) detecta que checkpointId está vazio e leva pro spawn inicial.
+        EntrarNaGameplay();
     }
 
     public SaveData CarregarSave(int slot)
@@ -163,6 +177,13 @@ public class NewGame : MonoBehaviour
         else
             Debug.LogWarning("GameSaveManager não encontrado na cena — o progresso não será restaurado.");
 
+        // Save existente entra na gameplay — o ChapterEntryPoint detecta que já
+        // tem checkpointId salvo e reposiciona no último ponto salvo (manual ou automático).
+        EntrarNaGameplay();
+    }
+
+    private void EntrarNaGameplay()
+    {
         if (FadeScene.Instance != null)
             FadeScene.Instance.CarregarCena(nomeCenaGameplay);
         else
