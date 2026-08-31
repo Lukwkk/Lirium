@@ -46,14 +46,24 @@ public class ChapterEntryPoint : MonoBehaviour
     [Tooltip("Id salvo como checkpoint assim que a introdução termina, pra ela nunca tocar de novo neste save")]
     [SerializeField] private string checkpointIdAposIntroducao = "entrada_capitulo";
 
+    [Header("Música")]
+    [Tooltip("Música que toca assim que este capítulo/gameplay começa. Se deixar vazio, só para a música anterior (comportamento antigo).")]
+    [SerializeField] private AudioClip musicaDoCapitulo;
+
     private void Start()
     {
-        // Para a música do menu (ou troca pela música da gameplay) assim que
-        // a cena de gameplay carrega. Isso resolve o menu tocando por cima da
-        // gameplay — antes disso não existia nenhum ponto do código que
-        // parasse a música ao trocar de cena.
+        // Toca a música deste capítulo assim que a gameplay carrega. Usar
+        // TocarMusica() (em vez de só PararMusica()) evita depender da ordem
+        // de execução entre o AudioManager e este script: TocarMusica troca
+        // pra faixa certa e dá Play direto, sem risco de "nascer tocando e
+        // ser parado logo em seguida" se os Start() rodarem numa ordem ruim.
         if (AudioManager.Instance != null)
-            AudioManager.Instance.PararMusica();
+        {
+            if (musicaDoCapitulo != null)
+                AudioManager.Instance.TocarMusica(musicaDoCapitulo);
+            else
+                AudioManager.Instance.PararMusica();
+        }
 
         if (GameSaveManager.Instance == null || GameSaveManager.Instance.CurrentSave == null)
         {
