@@ -1,19 +1,16 @@
 fileFormatVersion: 2
-guid: 2dbc75949afe7ec4b91521ce9a489ce1
+guid: 9791810d8a01ec64b8d396bb2998f252
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4947689702524513187
-    second: arcoInferior_0
+      213: 5224837830077223733
+    second: seta_0
   - first:
-      213: -8890576509074288891
-    second: arcoInferior_1
+      213: -653187201095383791
+    second: seta_1
   - first:
-      213: 5284639750031437827
-    second: arcoInferior_2
-  - first:
-      213: 5193656246503181647
-    second: arcoInferior_3
+      213: -150400864968751463
+    second: seta_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -109,13 +106,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: arcoInferior_0
+      name: seta_0
       rect:
         serializedVersion: 2
-        x: 18
-        y: 383
-        width: 511
-        height: 163
+        x: 228
+        y: 454
+        width: 544
+        height: 161
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -124,20 +121,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3abe4d90299b9a440800000000000000
-      internalID: 4947689702524513187
+      spriteID: 53396c6f25a528840800000000000000
+      internalID: 5224837830077223733
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: arcoInferior_1
+      name: seta_1
       rect:
         serializedVersion: 2
-        x: 396
-        y: 322
-        width: 879
-        height: 218
+        x: 548
+        y: 266
+        width: 649
+        height: 544
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -146,20 +143,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 50fc130f4c35e9480800000000000000
-      internalID: -8890576509074288891
+      spriteID: 115c0ea83b96fe6f0800000000000000
+      internalID: -653187201095383791
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: arcoInferior_2
+      name: seta_2
       rect:
         serializedVersion: 2
-        x: 640
-        y: 227
-        width: 391
-        height: 259
+        x: 1090
+        y: 23
+        width: 553
+        height: 1036
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -168,30 +165,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 300788a7adfc65940800000000000000
-      internalID: 5284639750031437827
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arcoInferior_3
-      rect:
-        serializedVersion: 2
-        x: 1142
-        y: 384
-        width: 511
-        height: 163
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f4d8f4ac6d2931840800000000000000
-      internalID: 5193656246503181647
+      spriteID: 99640adc53ba9edf0800000000000000
+      internalID: -150400864968751463
       vertices: []
       indices: 
       edges: []
@@ -210,10 +185,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      arcoInferior_0: 4947689702524513187
-      arcoInferior_1: -8890576509074288891
-      arcoInferior_2: 5284639750031437827
-      arcoInferior_3: 5193656246503181647
+      seta_0: 5224837830077223733
+      seta_1: -653187201095383791
+      seta_2: -150400864968751463
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

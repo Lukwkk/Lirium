@@ -1,13 +1,16 @@
 fileFormatVersion: 2
-guid: 974f4849abe6977469a0594b49842cf2
+guid: 137ad111eee5bab4eae4460b8d2ba10a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3455220708678491592
-    second: vertices_0
+      213: -3429095674109808129
+    second: plau1_0
   - first:
-      213: 138163798178464865
-    second: vertices_1
+      213: 1533872420801367968
+    second: plau1_1
+  - first:
+      213: -3470364331474168021
+    second: plau1_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,7 +52,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -103,13 +106,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: vertices_0
+      name: plau1_0
       rect:
         serializedVersion: 2
-        x: 165
-        y: 606
-        width: 1060
-        height: 310
+        x: 8
+        y: 0
+        width: 163
+        height: 56
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -118,20 +121,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8cdda519de863ff20800000000000000
-      internalID: 3455220708678491592
+      spriteID: ff13bdb07a76960d0800000000000000
+      internalID: -3429095674109808129
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: vertices_1
+      name: plau1_1
       rect:
         serializedVersion: 2
-        x: 1206
-        y: 72
-        width: 235
-        height: 605
+        x: 136
+        y: 7
+        width: 250
+        height: 96
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -140,8 +143,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1640f3f0e3bdae100800000000000000
-      internalID: 138163798178464865
+      spriteID: 0af42a407d8694510800000000000000
+      internalID: 1533872420801367968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plau1_2
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 0
+        width: 163
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27db4df60ac6dfc0800000000000000
+      internalID: -3470364331474168021
       vertices: []
       indices: 
       edges: []
@@ -150,7 +175,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -160,8 +185,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      vertices_0: 3455220708678491592
-      vertices_1: 138163798178464865
+      plau1_0: -3429095674109808129
+      plau1_1: 1533872420801367968
+      plau1_2: -3470364331474168021
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

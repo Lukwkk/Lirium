@@ -1,19 +1,10 @@
 fileFormatVersion: 2
-guid: 2b4e2daac2e427f4ea67a9883f563f22
+guid: 998b9982c262d7f4c9ae76d8636cc953
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1392745946302033856
-    second: arcoSuperior_0
-  - first:
-      213: -6380277220082602387
-    second: arcoSuperior_1
-  - first:
-      213: -7854744823185329820
-    second: arcoSuperior_2
-  - first:
-      213: 1040199704716245039
-    second: arcoSuperior_3
+      213: 3679246425412882640
+    second: foto_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -55,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -109,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: arcoSuperior_0
+      name: foto_0
       rect:
         serializedVersion: 2
-        x: 17
-        y: 395
-        width: 512
-        height: 162
+        x: 173
+        y: 65
+        width: 362
+        height: 297
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -124,74 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0405d40e0f8fbace0800000000000000
-      internalID: -1392745946302033856
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arcoSuperior_1
-      rect:
-        serializedVersion: 2
-        x: 396
-        y: 401
-        width: 879
-        height: 219
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d6ea5782ca3b477a0800000000000000
-      internalID: -6380277220082602387
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arcoSuperior_2
-      rect:
-        serializedVersion: 2
-        x: 640
-        y: 456
-        width: 391
-        height: 258
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 46133b413375ef290800000000000000
-      internalID: -7854744823185329820
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: arcoSuperior_3
-      rect:
-        serializedVersion: 2
-        x: 1142
-        y: 395
-        width: 511
-        height: 163
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f28f317ce188f6e00800000000000000
-      internalID: 1040199704716245039
+      spriteID: 0d05cd3612f4f0330800000000000000
+      internalID: 3679246425412882640
       vertices: []
       indices: 
       edges: []
@@ -200,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -210,10 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      arcoSuperior_0: -1392745946302033856
-      arcoSuperior_1: -6380277220082602387
-      arcoSuperior_2: -7854744823185329820
-      arcoSuperior_3: 1040199704716245039
+      foto_0: 3679246425412882640
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

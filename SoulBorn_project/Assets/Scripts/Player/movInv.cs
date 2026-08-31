@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using Unity.Cinemachine;
 
 /// <summary>
 /// Mantém este objeto ("InvisiblePlayer") seguindo o X do Player, mas com
@@ -58,8 +59,17 @@ public class movInv : MonoBehaviour
             if (playerObj != null) player = playerObj.transform;
         }
 
+        Vector3 posicaoAntiga = transform.position;
         fixedY = novaPosicao.y;
         transform.position = new Vector3(novaPosicao.x, novaPosicao.y, transform.position.z);
+
+        // Avisa o Cinemachine que este alvo TELEPORTOU (não andou suavemente).
+        // Sem isso, a câmera pode tentar interpolar/damping da posição antiga
+        // até a nova aos poucos, ou ficar olhando pro lugar errado — é isso
+        // que causa o personagem aparecer "fora da câmera" quando a gameplay abre.
+        Vector3 delta = transform.position - posicaoAntiga;
+        CinemachineCore.OnTargetObjectWarped(transform, delta);
+
         Debug.Log($"[movInv] Resync chamado com {novaPosicao} — posição final do InvisiblePlayer: {transform.position}");
     }
 }
