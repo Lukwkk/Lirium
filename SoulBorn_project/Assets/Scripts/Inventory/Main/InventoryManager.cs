@@ -7,7 +7,27 @@ using UnityEngine.UI;
 // Arraste item1..item13 no array "slots" pelo Inspector, na ordem.
 public class InventoryManager : MonoBehaviour
 {
-    public static InventoryManager Instance { get; private set; }
+    private static InventoryManager _instance;
+
+    // IMPORTANTE: este script fica dentro do painel "InventoryPage", que só é
+    // ativado quando o jogador abre o menu in-game. Enquanto o menu nunca foi
+    // aberto, o Awake() deste objeto nunca roda (Unity não chama Awake em
+    // objetos desativados por causa de um PAI inativo), e "Instance" ficaria
+    // null pra sempre — quebrando a coleta de itens (NullReferenceException)
+    // pra quem tenta pegar algo antes de abrir o menu pelo menos uma vez.
+    // Por isso, se ninguém ainda "acordou" o componente, procuramos ele
+    // manualmente (inclusive desativado) na primeira vez que algo pedir a
+    // Instance. Depois disso, o Awake() normal assume e mantém tudo certinho.
+    public static InventoryManager Instance
+    {
+        get
+        {
+            if (_instance == null)
+                _instance = FindFirstObjectByType<InventoryManager>(FindObjectsInactive.Include);
+            return _instance;
+        }
+        private set { _instance = value; }
+    }
 
     [Tooltip("Arraste aqui os GameObjects item1 até item13, na ordem.")]
     public ItemSlotUI[] slots;

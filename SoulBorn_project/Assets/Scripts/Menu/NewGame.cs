@@ -184,8 +184,10 @@ public class NewGame : MonoBehaviour
 
     private void EntrarNaGameplay()
     {
+        // "true" = usa a tela de carregamento completa (barra/spinner/texto),
+        // porque aqui é entrando num save novo ou continuando um existente.
         if (FadeScene.Instance != null)
-            FadeScene.Instance.CarregarCena(nomeCenaGameplay);
+            FadeScene.Instance.CarregarCena(nomeCenaGameplay, true);
         else
             SceneManager.LoadScene(nomeCenaGameplay);
     }

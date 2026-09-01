@@ -779,7 +779,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &89073495
 Transform:
   m_ObjectHideFlags: 0
@@ -1584,6 +1584,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BotaoCena
   cenaDestino: {fileID: 102900000, guid: 1cfe492bba5f7ce4fa43c8b086c5b584, type: 3}
   nomeCena: StartMenu
+  usarTelaDeCarregamento: 1
 --- !u!114 &168760726
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6416,7 +6417,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &638586932
 Transform:
   m_ObjectHideFlags: 0
@@ -10549,6 +10550,10 @@ MonoBehaviour:
   - {fileID: 1557699385}
   - {fileID: 1380697047}
   - {fileID: 1535741313}
+  - {fileID: 1615040949}
+  - {fileID: 638586931}
+  - {fileID: 89073494}
+  - {fileID: 1941648038}
 --- !u!114 &1060672099
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16663,7 +16668,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1615040950
 Transform:
   m_ObjectHideFlags: 0
@@ -19569,7 +19574,7 @@ MonoBehaviour:
   cinemachineFollow: {fileID: 0}
   closeSize: 4
   farSize: 8
-  walkDistanceToZoomOut: 20
+  walkDistanceToZoomOut: 30
   lockBottomEdge: 1
   bottomEdgeMargin: 0
   smoothSpeed: 2
@@ -20911,7 +20916,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1941648039
 Transform:
   m_ObjectHideFlags: 0

@@ -31,6 +31,21 @@ public class MenuFadeController : MonoBehaviour
 
     private void Awake()
     {
+        if (Instance != null && Instance != this)
+        {
+            // Já existe um MenuFadeController de uma sessão anterior (sobrevivendo
+            // entre cenas via DontDestroyOnLoad). Este aqui é um duplicado criado
+            // ao recarregar a cena de gameplay — destrua o Menu novo (não usado) e
+            // a si mesmo, SEM sobrescrever a referência estática Instance. Sem essa
+            // checagem, Instance passava a apontar pra este objeto (que é destruído
+            // logo em seguida pelo DialogueManager, no mesmo GameObject), deixando
+            // Instance "morto" pelo resto da sessão — e por isso o menu parava de
+            // fechar/abrir direito depois da primeira vez que a gameplay recarregava.
+            if (menuRoot != null) Destroy(menuRoot);
+            Destroy(gameObject);
+            return;
+        }
+
         Instance = this;
 
         if (menuRoot == null)
@@ -38,6 +53,12 @@ public class MenuFadeController : MonoBehaviour
             Debug.LogError("[MenuFadeController] 'Menu Root' não foi configurado no Inspector.");
             return;
         }
+
+        // O Menu inteiro precisa sobreviver entre cenas junto com este controller.
+        // Sem isso, ao sair e voltar pro mesmo save, esta referência (e
+        // pageController/defaultPage, que apontam pra filhos do mesmo Menu)
+        // ficariam apontando pra um objeto já destruído da sessão anterior.
+        DontDestroyOnLoad(menuRoot);
 
         CacheRenderers();
         SetGroupAlpha(0f);

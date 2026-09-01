@@ -71,6 +71,23 @@ public class CameraIntroZoom : MonoBehaviour
 
         _initialFollowOffsetY = cinemachineFollow != null ? cinemachineFollow.FollowOffset.y : 0f;
 
+        // Só faz o efeito de "câmera perto -> afastando" na PRIMEIRA entrada no capítulo.
+        // IMPORTANTE: usamos a flag congelada do ChapterEntryPoint (e não o SaveData
+        // direto), porque o placeholder de introdução marca o checkpoint no mesmo
+        // frame — reler o save aqui já mostraria "não é mais novo" mesmo sendo a
+        // primeira entrada de verdade.
+        bool ehPrimeiraEntrada = ChapterEntryPoint.EstaEhAPrimeiraEntradaNoCapitulo;
+
+        if (!ehPrimeiraEntrada)
+        {
+            SetOrthoSize(farSize);
+            ApplyVerticalAnchor(farSize);
+            _distanceWalked = walkDistanceToZoomOut; // já "conta" como zoom concluído
+            _initialized = true;
+            if (player != null) _lastPosition = player.position;
+            return;
+        }
+
         // Começa com a câmera mais perto
         SetOrthoSize(closeSize);
         ApplyVerticalAnchor(closeSize);

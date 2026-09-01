@@ -11,6 +11,11 @@ public class BotaoCena : MonoBehaviour
 #endif
     public string nomeCena;
 
+    [Tooltip("Marque só nos botões de entrar/sair de um save (ex: 'Voltar ao Menu' durante a " +
+        "gameplay). Nos outros botões (navegação normal do menu) deixe desmarcado — fica só o " +
+        "fade preto simples.")]
+    public bool usarTelaDeCarregamento = false;
+
 #if UNITY_EDITOR
     void OnValidate()
     {
@@ -22,7 +27,7 @@ public class BotaoCena : MonoBehaviour
     public void Carregar()
     {
         if (FadeScene.Instance != null)
-            FadeScene.Instance.CarregarCena(nomeCena);
+            FadeScene.Instance.CarregarCena(nomeCena, usarTelaDeCarregamento);
         else
             SceneManager.LoadScene(nomeCena);
     }

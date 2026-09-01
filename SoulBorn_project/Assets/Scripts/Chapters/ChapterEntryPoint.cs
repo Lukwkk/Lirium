@@ -32,6 +32,17 @@ public class ChapterEntryPoint : MonoBehaviour
     /// Outros scripts (ex: PlayerMovement) podem checar isso pra travar o controle do player.</summary>
     public static bool IsPlayingIntro { get; private set; }
 
+    /// <summary>
+    /// Verdadeiro se, quando esta cena carregou, o save AINDA não tinha checkpoint
+    /// (ou seja, essa é mesmo a primeira entrada neste capítulo). Guardamos isso
+    /// aqui, congelado, ANTES de qualquer coisa mexer no checkpoint — porque hoje
+    /// o placeholder de introdução (TocarIntroducao -> FinalizarIntroducao) marca
+    /// o checkpoint imediatamente, no mesmo frame. Sem isso, outros scripts (como
+    /// o CameraIntroZoom) que só checassem o SaveData diretamente veriam o
+    /// checkpoint já preenchido e achariam, errado, que não era save novo.
+    /// </summary>
+    public static bool EstaEhAPrimeiraEntradaNoCapitulo { get; private set; }
+
     [Header("Identificação")]
     [Tooltip("Precisa bater com o chapterId do save (ex: \"prologo\")")]
     [SerializeField] private string chapterId;
@@ -68,6 +79,7 @@ public class ChapterEntryPoint : MonoBehaviour
         if (GameSaveManager.Instance == null || GameSaveManager.Instance.CurrentSave == null)
         {
             Debug.LogWarning("[ChapterEntryPoint] Nenhum save ativo — provavelmente a cena foi aberta direto no Editor, sem passar pelo menu (Startup -> StartMenu -> NewGame). Nada foi posicionado.");
+            EstaEhAPrimeiraEntradaNoCapitulo = true; // sem contexto de save (teste direto no Editor): assume primeira entrada
             return;
         }
 
@@ -83,6 +95,10 @@ public class ChapterEntryPoint : MonoBehaviour
         }
 
         bool ehSaveNovo = string.IsNullOrEmpty(save.checkpointId);
+
+        // Congela a resposta AQUI, antes do placeholder de introdução (linhas
+        // abaixo) ter qualquer chance de marcar o checkpoint.
+        EstaEhAPrimeiraEntradaNoCapitulo = ehSaveNovo;
 
         if (ehSaveNovo)
         {

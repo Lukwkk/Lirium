@@ -5,7 +5,21 @@ using UnityEngine;
 // Coloque este script no GameObject "DocumentsPage".
 public class DocumentManager : MonoBehaviour
 {
-    public static DocumentManager Instance { get; private set; }
+    private static DocumentManager _instance;
+
+    // Mesmo caso do InventoryManager: este script fica dentro de um painel do
+    // menu in-game que só é ativado quando o jogador abre o menu, então o
+    // Awake() dele pode nunca ter rodado ainda quando algo pedir a Instance.
+    public static DocumentManager Instance
+    {
+        get
+        {
+            if (_instance == null)
+                _instance = FindFirstObjectByType<DocumentManager>(FindObjectsInactive.Include);
+            return _instance;
+        }
+        private set { _instance = value; }
+    }
 
     [Tooltip("GameObject com um Layout Group (ex: Vertical Layout Group) onde as linhas de documento vão ser criadas.")]
     public Transform contentParent;
