@@ -48,16 +48,15 @@ public class MenuFadeController : MonoBehaviour
 
         Instance = this;
 
+        Instance = this;
+
         if (menuRoot == null)
         {
             Debug.LogError("[MenuFadeController] 'Menu Root' não foi configurado no Inspector.");
             return;
         }
 
-        // O Menu inteiro precisa sobreviver entre cenas junto com este controller.
-        // Sem isso, ao sair e voltar pro mesmo save, esta referência (e
-        // pageController/defaultPage, que apontam pra filhos do mesmo Menu)
-        // ficariam apontando pra um objeto já destruído da sessão anterior.
+        DontDestroyOnLoad(gameObject);   
         DontDestroyOnLoad(menuRoot);
 
         CacheRenderers();

@@ -39,13 +39,15 @@ public class PlayerMovement : MonoBehaviour
             return;
         }
 
-        if (Keyboard.current.tabKey.isPressed)
+        if (KeybindManager.Instance != null && KeybindManager.Instance.IsPressed("Inventory"))
         {
             _moveInput = Vector2.zero;
             return;
         }
+
         _moveInput = Vector2.zero;
         _isRunning = false;
+
         // -CONTROLE correr
         if (Gamepad.current != null)
         {
@@ -53,20 +55,17 @@ public class PlayerMovement : MonoBehaviour
             if (Gamepad.current.rightTrigger.ReadValue() > 0.1f)
                 _isRunning = true;
         }
-        // - TECLADO
-        if (Keyboard.current != null)
+
+        // - TECLADO (teclas vêm do KeybindManager, configuráveis na tela de opções)
+        if (Keyboard.current != null && KeybindManager.Instance != null)
         {
             Vector2 keyboardInput = Vector2.zero;
-            if (Keyboard.current.wKey.isPressed || Keyboard.current.upArrowKey.isPressed)
-                keyboardInput.y += 1;
-            if (Keyboard.current.sKey.isPressed || Keyboard.current.downArrowKey.isPressed)
-                keyboardInput.y -= 1;
-            if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
-                keyboardInput.x -= 1;
-            if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
-                keyboardInput.x += 1;
-            if (Keyboard.current.shiftKey.isPressed)
-                _isRunning = true;
+            if (KeybindManager.Instance.IsPressed("Up")) keyboardInput.y += 1;
+            if (KeybindManager.Instance.IsPressed("Down")) keyboardInput.y -= 1;
+            if (KeybindManager.Instance.IsPressed("Left")) keyboardInput.x -= 1;
+            if (KeybindManager.Instance.IsPressed("Right")) keyboardInput.x += 1;
+            if (KeybindManager.Instance.IsPressed("Run")) _isRunning = true;
+
             if (keyboardInput != Vector2.zero)
                 _moveInput = keyboardInput;
         }

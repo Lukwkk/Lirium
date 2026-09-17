@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 61689e991d9829b4d807fcb853351e05
+guid: f1858dfcd3df15f43975b96e3f4d0e37
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2411476904624130049
-    second: Rear Floor2_0
+      213: 3836954968553550457
+    second: sky_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Rear Floor2_0
+      name: sky_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 9000
-        height: 392
+        height: 5000
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1080e2cd779477120800000000000000
-      internalID: 2411476904624130049
+      spriteID: 972fdcff63a9f3530800000000000000
+      internalID: 3836954968553550457
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Rear Floor2_0: 2411476904624130049
+      sky_0: 3836954968553550457
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -17,20 +17,40 @@ public class PlayerAnimation : MonoBehaviour
         // Travado durante um diálogo: congela a animação (isRunning = false) e não vira o sprite
         bool dialogueActive = DialogueManager.Instance != null && DialogueManager.Instance.IsDialogueActive;
 
-        if (dialogueActive)
+        // Travado durante a introdução do capítulo (cutscene/placeholder)
+        bool introActive = ChapterEntryPoint.IsPlayingIntro;
+
+        // Travado com o menu (inventário/documentos/settings) aberto
+        bool menuOpen = MenuFadeController.Instance != null && MenuFadeController.Instance.IsOpen;
+
+        if (dialogueActive || introActive || menuOpen)
         {
             anim.SetBool("isRunning", false);
             return;
         }
 
-        if (Keyboard.current.tabKey.isPressed == false)
+        // Teclas vêm do KeybindManager (configuráveis na tela de opções);
+        // as setas continuam funcionando sempre, como alternativa fixa.
+        bool inventoryPressed = Keyboard.current.tabKey.isPressed
+            || (KeybindManager.Instance != null && KeybindManager.Instance.IsPressed("Inventory"));
+
+        if (!inventoryPressed)
         {
-            if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
+            bool leftPressed = Keyboard.current.leftArrowKey.isPressed
+                || (KeybindManager.Instance != null && KeybindManager.Instance.IsPressed("Left"));
+            bool rightPressed = Keyboard.current.rightArrowKey.isPressed
+                || (KeybindManager.Instance != null && KeybindManager.Instance.IsPressed("Right"));
+            bool upPressed = Keyboard.current.upArrowKey.isPressed
+                || (KeybindManager.Instance != null && KeybindManager.Instance.IsPressed("Up"));
+            bool downPressed = Keyboard.current.downArrowKey.isPressed
+                || (KeybindManager.Instance != null && KeybindManager.Instance.IsPressed("Down"));
+
+            if (leftPressed)
             {
                 sr.flipX = true; // esquerda
             }
 
-            if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
+            if (rightPressed)
             {
                 sr.flipX = false; // direita
             }
@@ -43,14 +63,8 @@ public class PlayerAnimation : MonoBehaviour
                 if (Gamepad.current.leftStick.x.ReadValue() > 0.1f)
                     sr.flipX = false; // direita
             }
-            bool isMoving = Keyboard.current.aKey.isPressed ||
-                            Keyboard.current.dKey.isPressed ||
-                            Keyboard.current.wKey.isPressed ||
-                            Keyboard.current.sKey.isPressed ||
-                            Keyboard.current.leftArrowKey.isPressed ||
-                            Keyboard.current.rightArrowKey.isPressed ||
-                            Keyboard.current.upArrowKey.isPressed ||
-                            Keyboard.current.downArrowKey.isPressed;
+
+            bool isMoving = leftPressed || rightPressed || upPressed || downPressed;
 
             if (Gamepad.current != null)
             {
