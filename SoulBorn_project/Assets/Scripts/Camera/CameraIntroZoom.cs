@@ -6,14 +6,14 @@ using Unity.Cinemachine;
 /// - Começa com a câmera MAIS PERTO (orthographic size menor).
 /// - Conforme o jogador anda, a câmera vai afastando suavemente
 ///   até chegar no tamanho normal (farSize).
+/// - A borda de BAIXO da câmera é travada no limite REAL do polígono do
+///   Confiner2D (não numa suposição baseada em closeSize), então o zoom
+///   nunca revela área abaixo do mapa. Se não houver altura suficiente
+///   entre essa borda e o topo do polígono pra caber o farSize inteiro,
+///   o zoom para no tamanho máximo que ainda cabe (em vez de vazar).
 ///
-/// COMO USAR:
-/// 1) Adicione este script no MESMO GameObject que tem o CinemachineCamera
-///    (no seu projeto, esse objeto se chama "CM").
-/// 2) Arraste o CinemachineCamera e o Transform do Player nos campos
-///    "Cine Camera" e "Player" no Inspector (ou deixe em branco que o
-///    script tenta achar sozinho).
-/// 3) Ajuste closeSize / farSize / walkDistanceToZoomOut do seu jeito.
+/// COMO USAR: igual antes — este script vai no MESMO GameObject que tem
+/// o CinemachineCamera, o CinemachineFollow e (se existir) o Confiner2D.
 /// </summary>
 [RequireComponent(typeof(CinemachineCamera))]
 public class CameraIntroZoom : MonoBehaviour
@@ -22,27 +22,30 @@ public class CameraIntroZoom : MonoBehaviour
     [Tooltip("O CinemachineCamera que está sendo usado na cena (objeto 'CM').")]
     public CinemachineCamera cineCamera;
 
-    [Tooltip("Transform do Player (objeto com a tag 'Player'). Se deixar vazio, o script procura sozinho.")]
+    [Tooltip("Transform do Player (objeto com a tag 'Player'). Usado só pra medir quanto ele andou. Se deixar vazio, o script procura sozinho.")]
     public Transform player;
 
     [Tooltip("O CinemachineFollow que está no MESMO objeto 'CM'. Usado pra travar a borda de baixo da câmera.")]
     public CinemachineFollow cinemachineFollow;
 
+    [Tooltip("O CinemachineConfiner2D que está no MESMO objeto 'CM' (opcional). Se configurado, o limite de baixo real do mapa vem da forma dele, em vez de uma suposição baseada em closeSize.")]
+    public CinemachineConfiner2D confiner;
+
     [Header("Zoom (Orthographic Size)")]
     [Tooltip("Tamanho da câmera no início — quanto MENOR, mais perto.")]
     public float closeSize = 4f;
 
-    [Tooltip("Tamanho final da câmera — normalmente o valor que já está configurado no CinemachineCamera hoje.")]
+    [Tooltip("Tamanho final da câmera desejado — normalmente o valor que já estava configurado no CinemachineCamera. Pode ser reduzido automaticamente em runtime se o mapa não tiver altura suficiente (veja lockBottomEdge).")]
     public float farSize = 10f;
 
     [Tooltip("Quantas unidades o jogador precisa andar (no total) até a câmera chegar no tamanho final.")]
     public float walkDistanceToZoomOut = 10f;
 
     [Header("Enquadramento vertical")]
-    [Tooltip("Se marcado, a câmera só 'abre' pra cima e pros lados — a borda de BAIXO fica travada no mesmo lugar de quando estava com closeSize, pra nunca revelar área abaixo do limite do mapa.")]
+    [Tooltip("Se marcado, a câmera só 'abre' pra cima e pros lados — a borda de BAIXO fica travada e nunca revela área abaixo do mapa.")]
     public bool lockBottomEdge = true;
 
-    [Tooltip("Ajuste fino (em unidades do mundo). Se ainda aparecer uma tirinha de fundo vazio embaixo mesmo com a borda travada, aumente aos poucos (ex: 0.2, 0.5, 1...) até sumir. Empurra o enquadramento pra cima o tempo todo, inclusive no closeSize.")]
+    [Tooltip("Ajuste fino (em unidades do mundo). Empurra o enquadramento pra cima o tempo todo, além da trava.")]
     public float bottomEdgeMargin = 0f;
 
     [Header("Suavização")]
@@ -55,6 +58,11 @@ public class CameraIntroZoom : MonoBehaviour
     private float _distanceWalked;
     private bool _initialized;
 
+    // Limite real do mapa, lido do Confiner2D (se disponível).
+    private Collider2D _boundingShape;
+    private float _lockedBottomY;
+    private bool _hasRealBounds;
+
     void Start()
     {
         if (cineCamera == null)
@@ -62,6 +70,9 @@ public class CameraIntroZoom : MonoBehaviour
 
         if (cinemachineFollow == null)
             cinemachineFollow = GetComponent<CinemachineFollow>();
+
+        if (confiner == null)
+            confiner = GetComponent<CinemachineConfiner2D>();
 
         if (player == null)
         {
@@ -71,33 +82,36 @@ public class CameraIntroZoom : MonoBehaviour
 
         _initialFollowOffsetY = cinemachineFollow != null ? cinemachineFollow.FollowOffset.y : 0f;
 
-        // Só faz o efeito de "câmera perto -> afastando" na PRIMEIRA entrada no capítulo.
-        // IMPORTANTE: usamos a flag congelada do ChapterEntryPoint (e não o SaveData
-        // direto), porque o placeholder de introdução marca o checkpoint no mesmo
-        // frame — reler o save aqui já mostraria "não é mais novo" mesmo sendo a
-        // primeira entrada de verdade.
+        // Lê o limite real do mapa a partir da forma que o Confiner2D já usa,
+        // em vez de assumir que "player_Y - closeSize" é a borda certa.
+        if (confiner != null && confiner.BoundingShape2D != null)
+        {
+            _boundingShape = confiner.BoundingShape2D;
+            _lockedBottomY = _boundingShape.bounds.min.y;
+            _hasRealBounds = true;
+        }
+        else
+        {
+            _hasRealBounds = false;
+            Debug.LogWarning("[CameraIntroZoom] Confiner2D ou BoundingShape2D não encontrado — usando o cálculo antigo (menos preciso) pra travar a borda de baixo.");
+        }
+
         bool ehPrimeiraEntrada = ChapterEntryPoint.EstaEhAPrimeiraEntradaNoCapitulo;
 
         if (!ehPrimeiraEntrada)
         {
-            SetOrthoSize(farSize);
-            ApplyVerticalAnchor(farSize);
-            _distanceWalked = walkDistanceToZoomOut; // já "conta" como zoom concluído
+            float sizeFinal = GetMaxSafeSize(farSize);
+            SetOrthoSize(sizeFinal);
+            ApplyVerticalAnchor(sizeFinal);
+            _distanceWalked = walkDistanceToZoomOut;
             _initialized = true;
             if (player != null) _lastPosition = player.position;
             return;
         }
 
-        // Começa com a câmera mais perto
         SetOrthoSize(closeSize);
         ApplyVerticalAnchor(closeSize);
 
-        // IMPORTANTE: não capturamos a posição inicial aqui. Scripts como o
-        // ChapterEntryPoint teleportam o Player no próprio Start(), e a ordem
-        // de execução entre scripts não é garantida — se a gente pegasse a
-        // posição aqui, podia pegar o lugar ERRADO (de antes do teleporte).
-        // Por isso a captura acontece no primeiro Update() (linha abaixo),
-        // que sempre roda depois de todos os Start() do frame.
         _initialized = false;
         _distanceWalked = 0f;
     }
@@ -113,15 +127,12 @@ public class CameraIntroZoom : MonoBehaviour
             return;
         }
 
-        // Soma a distância percorrida desde o início
         _distanceWalked += Vector3.Distance(player.position, _lastPosition);
         _lastPosition = player.position;
 
-        // 0 = acabou de começar, 1 = já andou o suficiente pra ficar no zoom final
         float t = Mathf.Clamp01(_distanceWalked / walkDistanceToZoomOut);
-        float targetSize = Mathf.Lerp(closeSize, farSize, t);
+        float targetSize = Mathf.Lerp(closeSize, GetMaxSafeSize(farSize), t);
 
-        // Suaviza a transição do tamanho atual até o alvo
         float currentSize = cineCamera.Lens.OrthographicSize;
         float newSize = Mathf.Lerp(currentSize, targetSize, Time.deltaTime * smoothSpeed);
         SetOrthoSize(newSize);
@@ -136,26 +147,50 @@ public class CameraIntroZoom : MonoBehaviour
     }
 
     /// <summary>
-    /// Empurra o enquadramento pra cima conforme o zoom aumenta (via
-    /// FollowOffset.y do Cinemachine), pra que a borda de BAIXO da câmera
-    /// fique sempre no mesmo lugar que já era mostrado com closeSize.
-    /// Resultado: a câmera só "abre" pra cima e pros lados, nunca pra baixo.
+    /// Quanto o tamanho da câmera pode crescer, no máximo, sem que o topo
+    /// da câmera (borda travada de baixo + 2×size) passe do topo do
+    /// polígono do Confiner2D. Se não houver limite real configurado,
+    /// devolve o valor pedido sem alterar (comportamento antigo).
+    /// </summary>
+    private float GetMaxSafeSize(float desiredSize)
+    {
+        if (!_hasRealBounds) return desiredSize;
+
+        float availableHeight = _boundingShape.bounds.max.y - _lockedBottomY;
+        float maxSize = availableHeight / 2f;
+
+        return Mathf.Min(desiredSize, maxSize);
+    }
+
+    /// <summary>
+    /// Empurra o enquadramento pra cima conforme o zoom aumenta, pra que a
+    /// borda de BAIXO da câmera fique sempre travada. Se houver um
+    /// Confiner2D configurado, trava exatamente na borda de baixo REAL do
+    /// mapa (_lockedBottomY); senão, cai de volta pro cálculo antigo
+    /// (baseado em quanto já cresceu desde closeSize).
     /// </summary>
     private void ApplyVerticalAnchor(float currentSize)
     {
         if (!lockBottomEdge || cinemachineFollow == null) return;
 
-        float extra = currentSize - closeSize; // quanto já cresceu além do tamanho inicial
         Vector3 offset = cinemachineFollow.FollowOffset;
-        offset.y = _initialFollowOffsetY + extra + bottomEdgeMargin;
+
+        if (_hasRealBounds)
+        {
+            Transform trackingTarget = cineCamera.Follow != null ? cineCamera.Follow : player;
+            if (trackingTarget == null) return;
+
+            offset.y = (_lockedBottomY - trackingTarget.position.y) + currentSize + bottomEdgeMargin;
+        }
+        else
+        {
+            float extra = currentSize - closeSize;
+            offset.y = _initialFollowOffsetY + extra + bottomEdgeMargin;
+        }
+
         cinemachineFollow.FollowOffset = offset;
     }
 
-    /// <summary>
-    /// Chame isso se quiser repetir o efeito (ex: no início de um novo
-    /// capítulo), do mesmo jeito que o ChapterEntryPoint já chama
-    /// movInv.Instance.Resync(...) para realinhar a câmera.
-    /// </summary>
     public void ResetIntro()
     {
         _distanceWalked = 0f;

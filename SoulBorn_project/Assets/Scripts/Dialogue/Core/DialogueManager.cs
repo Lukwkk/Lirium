@@ -238,19 +238,26 @@ public class DialogueManager : MonoBehaviour
     }
 
     private void EndDialogue()
+{
+    DialoguePanelUI panelToClose = activePanel;
+    activePanel = null;
+
+    Action callback = onDialogueFinished;
+    onDialogueFinished = null;
+    currentLines = null;
+
+    if (panelToClose != null)
+    {
+        panelToClose.PlayCloseAnimation(() =>
+        {
+            IsDialogueActive = false; // só libera reinteração depois do painel fechar de vez
+            callback?.Invoke();
+        });
+    }
+    else
     {
         IsDialogueActive = false;
-
-        DialoguePanelUI panelToClose = activePanel;
-        activePanel = null;
-
-        Action callback = onDialogueFinished;
-        onDialogueFinished = null;
-        currentLines = null;
-
-        if (panelToClose != null)
-            panelToClose.PlayCloseAnimation(() => callback?.Invoke());
-        else
-            callback?.Invoke();
+        callback?.Invoke();
     }
+}
 }

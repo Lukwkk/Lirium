@@ -1,7 +1,7 @@
 using UnityEngine;
 
-// Coloque este script num objeto sempre ativo, junto dos outros managers
-// (ex: o mesmo lugar do InventoryManager/DocumentManager).
+// Coloque num objeto sempre ativo da cena de gameplay (ex: o mesmo "Menu"
+// que tem o InventoryManager/DocumentManager).
 public class ItemDropManager : MonoBehaviour
 {
     public static ItemDropManager Instance { get; private set; }
@@ -16,16 +16,15 @@ public class ItemDropManager : MonoBehaviour
     {
         if (Instance != null && Instance != this)
         {
-            // Mesmo problema do MenuFadeController: como este script mora no
-            // "Menu" (persistente entre cenas), sem essa checagem a Instance
-            // seria sobrescrita por uma cópia nova a cada recarga da gameplay
-            // e ficaria "morta" assim que essa cópia fosse destruída logo em
-            // seguida (pelo MenuAvailability, no mesmo GameObject).
             Destroy(gameObject);
             return;
         }
-
         Instance = this;
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this) Instance = null;
     }
 
     // Chamado pelo InventorySelector quando o jogador joga um item fora.
@@ -40,10 +39,6 @@ public class ItemDropManager : MonoBehaviour
         GameObject prefab = ItemWorldPrefabDatabase.Instance.GetPrefab(itemId);
         if (prefab == null) return; // aviso já é logado dentro do GetPrefab
 
-        // O Player é recriado toda vez que a cena de gameplay recarrega (sair e
-        // voltar pro mesmo save, por exemplo), mas este manager é persistente —
-        // então a referência arrastada no Inspector pode ficar obsoleta. Se
-        // sumiu, procura de novo pela tag antes de desistir.
         if (player == null)
         {
             GameObject playerObj = GameObject.FindGameObjectWithTag("Player");

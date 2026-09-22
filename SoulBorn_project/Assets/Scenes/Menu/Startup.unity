@@ -594,7 +594,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 47803f78aa90622428504f3cd19dc09c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemDatabase
-  jsonResourcePath: Items/items
+  jsonResourcePath: items/items
 --- !u!114 &1913238377
 MonoBehaviour:
   m_ObjectHideFlags: 0

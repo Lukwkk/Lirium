@@ -1,0 +1,118 @@
+{
+  "hints": {
+    "interact": {
+      "en": "Press {key} to interact",
+      "es": "Pulsa {key} para interactuar",
+      "pt": "Aperte {key} para interagir"
+    },
+    "move": {
+      "en": "Move with {key}",
+      "es": "Muévete con {key}",
+      "pt": "Mova-se com {key}"
+    },
+    "open_menu": {
+      "en": "Press {key} to open the menu",
+      "es": "Pulsa {key} para abrir el menú",
+      "pt": "Aperte {key} para abrir o menu"
+    },
+    "generic": {
+      "en": "Press {key}",
+      "es": "Pulsa {key}",
+      "pt": "Aperte {key}"
+    },
+    "run": {
+      "en": "Hold {key} to run",
+      "es": "Mantén {key} para correr",
+      "pt": "Segure {key} para correr"
+    },
+    "keys": {
+      "space": {
+        "en": "Space",
+        "es": "Espacio",
+        "pt": "Espaço"
+      },
+      "shift": {
+        "en": "Shift",
+        "es": "Shift",
+        "pt": "Shift"
+      },
+      "ctrl": {
+        "en": "Ctrl",
+        "es": "Ctrl",
+        "pt": "Ctrl"
+      },
+      "alt": {
+        "en": "Alt",
+        "es": "Alt",
+        "pt": "Alt"
+      },
+      "tab": {
+        "en": "Tab",
+        "es": "Tab",
+        "pt": "Tab"
+      },
+      "esc": {
+        "en": "Esc",
+        "es": "Esc",
+        "pt": "Esc"
+      },
+      "enter": {
+        "en": "Enter",
+        "es": "Intro",
+        "pt": "Enter"
+      },
+      "backspace": {
+        "en": "Backspace",
+        "es": "Retroceso",
+        "pt": "Backspace"
+      },
+      "arrow_up": {
+        "en": "Up Arrow",
+        "es": "Flecha arriba",
+        "pt": "Seta para cima"
+      },
+      "arrow_down": {
+        "en": "Down Arrow",
+        "es": "Flecha abajo",
+        "pt": "Seta para baixo"
+      },
+      "arrow_left": {
+        "en": "Left Arrow",
+        "es": "Flecha izquierda",
+        "pt": "Seta para esquerda"
+      },
+      "arrow_right": {
+        "en": "Right Arrow",
+        "es": "Flecha derecha",
+        "pt": "Seta para direita"
+      }
+    },
+    "pad": {
+      "left_stick": {
+        "en": "Left Stick",
+        "es": "Stick izquierdo",
+        "pt": "Analógico esquerdo"
+      },
+      "cross": {
+        "en": "Cross",
+        "es": "Cruz",
+        "pt": "X"
+      },
+      "circle": {
+        "en": "Circle",
+        "es": "Círculo",
+        "pt": "Bolinha"
+      },
+      "square": {
+        "en": "Square",
+        "es": "Cuadrado",
+        "pt": "Quadrado"
+      },
+      "triangle": {
+        "en": "Triangle",
+        "es": "Triángulo",
+        "pt": "Triângulo"
+      }
+    }
+  }
+}

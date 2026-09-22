@@ -1,38 +1,41 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using Unity.Cinemachine; // se sua vers„o for CM2, troque pra "using Cinemachine;"
+using Unity.Cinemachine;
 
 // Coloque este script no GameObject "CameraOBJ" (o pai da Main Camera + CM).
-// Torna o CameraOBJ inteiro persistente entre cenas, e depois de cada load
-// de cena, re-liga o Cinemachine nos alvos certos daquela cena nova
-// (player pra seguir, e os Limits pro confiner), porque esses objetos s„o
-// recriados a cada cena e as referÍncias antigas ficam quebradas.
+// Torna o CameraOBJ persistente ENQUANTO o jogador estiver dentro de cenas
+// de gameplay (listadas em "gameplaySceneNames"), re-ligando o Cinemachine
+// nos alvos certos a cada load. Ao carregar qualquer cena que N√ÉO seja de
+// gameplay (menus, etc.), o objeto se autodestr√≥i ‚Äî cada cena de menu j√°
+// tem sua pr√≥pria Main Camera/AudioListener, ent√£o manter este vivo
+// causava "There are 2 audio listeners" e problemas de √°udio.
 public class PersistentGameplayCamera : MonoBehaviour
 {
     public static PersistentGameplayCamera Instance { get; private set; }
 
-    [Tooltip("Arraste aqui o componente CM (CinemachineCamera / CinemachineVirtualCamera) que fica dentro do CameraOBJ.")]
-    [SerializeField] private CinemachineCamera cmCamera; // troque o tipo pra CinemachineVirtualCamera se for CM2
+    [Tooltip("Arraste aqui o componente CM (CinemachineCamera) que fica dentro do CameraOBJ.")]
+    [SerializeField] private CinemachineCamera cmCamera;
 
-    [Tooltip("Nome exato do GameObject que a c‚mera deve seguir (ex: 'InvisiblePlayer'). Precisa estar ATIVO na cena pra ser encontrado.")]
+    [Tooltip("Nome exato do GameObject que a c√¢mera deve seguir (ex: 'InvisiblePlayer').")]
     [SerializeField] private string playerObjectName = "InvisiblePlayer";
 
     [Tooltip("Nome exato do GameObject 'Limits' de cada cena (usado pro Confiner).")]
     [SerializeField] private string limitsObjectName = "Limits";
 
+    [Tooltip("Cenas onde esta c√¢mera deve continuar existindo. Qualquer outra cena carregada faz este objeto se autodestruir.")]
+    [SerializeField] private string[] gameplaySceneNames = { "GameplayGeneral" };
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
         {
-            // J· existe um CameraOBJ persistente de sess„o anterior ó
-            // este daqui È o duplicado "de f·brica" da cena nova, descarta.
             Destroy(gameObject);
             return;
         }
 
         Instance = this;
 
-        transform.SetParent(null); // precisa ser raiz pra DontDestroyOnLoad funcionar
+        transform.SetParent(null);
         DontDestroyOnLoad(gameObject);
     }
 
@@ -48,14 +51,30 @@ public class PersistentGameplayCamera : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        if (!IsGameplayScene(scene.name))
+        {
+            // Saiu da gameplay (voltou pro menu, etc.) ‚Äî este objeto e seu
+            // AudioListener n√£o deveriam existir aqui.
+            if (Instance == this) Instance = null;
+            Destroy(gameObject);
+            return;
+        }
+
         RebindTargets();
+    }
+
+    private bool IsGameplayScene(string sceneName)
+    {
+        foreach (string name in gameplaySceneNames)
+            if (name == sceneName) return true;
+        return false;
     }
 
     private void RebindTargets()
     {
         if (cmCamera == null)
         {
-            Debug.LogWarning("[PersistentGameplayCamera] 'cmCamera' n„o configurado no Inspector.");
+            Debug.LogWarning("[PersistentGameplayCamera] 'cmCamera' n√£o configurado no Inspector.");
             return;
         }
 
@@ -63,9 +82,6 @@ public class PersistentGameplayCamera : MonoBehaviour
         RebindLimits();
     }
 
-    // Re-liga o Follow/LookAt no player da cena nova (busca por NOME, n„o tag).
-    // Isolado num try/catch e num mÈtodo prÛprio pra nunca travar o resto
-    // do rebind (Limits/Confiner) se algo der errado aqui.
     private void RebindPlayer()
     {
         try
@@ -87,8 +103,6 @@ public class PersistentGameplayCamera : MonoBehaviour
         }
     }
 
-    // Re-liga o Confiner nos Limits da cena nova (usa CinemachineConfiner2D
-    // com um Collider2D em "Limits").
     private void RebindLimits()
     {
         GameObject limits = GameObject.Find(limitsObjectName);
@@ -100,7 +114,7 @@ public class PersistentGameplayCamera : MonoBehaviour
             if (confiner != null && boundingShape != null)
             {
                 confiner.BoundingShape2D = boundingShape;
-                confiner.InvalidateBoundingShapeCache(); // forÁa recalcular
+                confiner.InvalidateBoundingShapeCache();
             }
         }
         else

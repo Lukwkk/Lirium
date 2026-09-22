@@ -1,0 +1,153 @@
+{
+  "ingame_menu": {
+    "tabs": {
+      "home": {
+        "en": "Home",
+        "es": "Inicio",
+        "pt": "Início"
+      },
+      "items": {
+        "en": "Items",
+        "es": "Objetos",
+        "pt": "Itens"
+      },
+      "inventory": {
+        "en": "Inventory",
+        "es": "Inventario",
+        "pt": "Inventário"
+      },
+      "documents": {
+        "en": "Documents",
+        "es": "Documentos",
+        "pt": "Documentos"
+      },
+      "settings": {
+        "en": "Settings",
+        "es": "Opciones",
+        "pt": "Configurações"
+      },
+      "exit": {
+        "en": "Exit",
+        "es": "Salir",
+        "pt": "Sair"
+      }
+    },
+    "inventory": {
+      "throw_away": {
+        "en": "Throw away",
+        "es": "Tirar",
+        "pt": "Jogar fora"
+      },
+      "empty": {
+        "en": "You are not carrying any items.",
+        "es": "No llevas ningún objeto.",
+        "pt": "Você não está carregando nenhum item."
+      }
+    },
+    "documents": {
+      "title": {
+        "en": "Documents",
+        "es": "Documentos",
+        "pt": "Documentos"
+      },
+      "empty": {
+        "en": "No documents found yet.",
+        "es": "Aún no has encontrado documentos.",
+        "pt": "Nenhum documento encontrado ainda."
+      }
+    },
+    "home": {
+      "play_time": {
+        "en": "Play time",
+        "es": "Tiempo de juego",
+        "pt": "Tempo de jogo"
+      },
+      "chapter": {
+        "en": "Chapter",
+        "es": "Capítulo",
+        "pt": "Capítulo"
+      },
+      "current_character": {
+        "en": "Playing as",
+        "es": "Personaje actual",
+        "pt": "Personagem atual"
+      },
+      "characters_title": {
+        "en": "Characters",
+        "es": "Personajes",
+        "pt": "Personagens"
+      },
+      "age_label": {
+        "en": "Age",
+        "es": "Edad",
+        "pt": "Idade"
+      },
+      "from_label": {
+        "en": "From",
+        "es": "Origen",
+        "pt": "Origem"
+      },
+      "alma": {
+        "name": {
+          "en": "Alma",
+          "es": "Alma",
+          "pt": "Alma"
+        },
+        "from": {
+          "en": "I am from the Soul Current",
+          "es": "Soy de la Corriente de Almas",
+          "pt": "Eu sou da Corrente"
+        },
+        "age": {
+          "en": "???",
+          "es": "???",
+          "pt": "???"
+        },
+        "bio": {
+          "en": "Alma has a structurally feminine body; her entire skin was white, and she wore a garment resembling a tunic. Her face was slender, her sky-blue eyes framed by white eyelashes with golden details, matching her Chanel-style hair.",
+          "es": "Alma tiene un cuerpo estructuralmente femenino; toda su piel era blanca y llevaba una vestimenta que parecía una túnica. Su rostro era esbelto, con ojos azul celeste enmarcados por pestañas blancas con detalles dorados, al igual que su cabello estilo Chanel.",
+          "pt": "Alma tem um corpo estruturalmente feminino; sua pele inteira era branca e com vestimenta que parece uma túnica. Seu rosto era esbelto, seus olhos azul-celeste envoltos por seus cílios brancos com detalhes em dourado, assim como seu cabelo Chanel."
+        }
+      },
+      "dymitry": {
+        "name": {
+          "en": "Dymitry",
+          "es": "Dymitry",
+          "pt": "Dymitry"
+        },
+        "from": {
+          "en": "???",
+          "es": "???",
+          "pt": "???"
+        },
+        "age": {
+          "en": "???",
+          "es": "???",
+          "pt": "???"
+        },
+        "bio": {
+          "en": "???",
+          "es": "???",
+          "pt": "???"
+        }
+      }
+    },
+    "exit": {
+      "confirm": {
+        "en": "Do you really want to quit? Anything you have not saved will be lost.",
+        "es": "¿Realmente quieres salir? Lo que no hayas guardado se perderá.",
+        "pt": "Deseja realmente sair? O que não foi salvo vai ser perdido."
+      },
+      "yes": {
+        "en": "Yes",
+        "es": "Sí",
+        "pt": "Sim"
+      },
+      "no": {
+        "en": "No",
+        "es": "No",
+        "pt": "Não"
+      }
+    }
+  }
+}
