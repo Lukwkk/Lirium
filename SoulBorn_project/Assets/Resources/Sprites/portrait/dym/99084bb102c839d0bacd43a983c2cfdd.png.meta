@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: c37406fd59d6a904abeae0a1ed9067d5
+guid: 76753718faa6169498f74a95f9f86d9c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8675887751812303805
-    second: 99084bb102c839d0bacd43a983c2cfdd_0
+      213: -5168394542825261730
+    second: dymitry-image_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,17 +96,43 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 99084bb102c839d0bacd43a983c2cfdd_0
+      name: dymitry-image_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 400
-        height: 399
+        x: 67
+        y: 23
+        width: 477
+        height: 518
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 344b01a7e0e099780800000000000000
-      internalID: -8675887751812303805
+      spriteID: e5535dfeb8c2648b0800000000000000
+      internalID: -5168394542825261730
       vertices: []
       indices: 
       edges: []
@@ -135,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      99084bb102c839d0bacd43a983c2cfdd_0: -8675887751812303805
+      dymitry-image_0: -5168394542825261730
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

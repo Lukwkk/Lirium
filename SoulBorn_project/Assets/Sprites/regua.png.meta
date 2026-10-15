@@ -1,0 +1,1625 @@
+fileFormatVersion: 2
+guid: bf9a5598f2eb9b44b8f36524617d26fb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2872171735747951626
+    second: regua_0
+  - first:
+      213: -278130265660990629
+    second: regua_1
+  - first:
+      213: 7663353156999857789
+    second: regua_2
+  - first:
+      213: 3959872740164987138
+    second: regua_3
+  - first:
+      213: 2954072433718867843
+    second: regua_4
+  - first:
+      213: 2820698788660311871
+    second: regua_5
+  - first:
+      213: -6369176261304155546
+    second: regua_6
+  - first:
+      213: 7390323553031197961
+    second: regua_7
+  - first:
+      213: -7258602603461168625
+    second: regua_8
+  - first:
+      213: 2755475749299089586
+    second: regua_9
+  - first:
+      213: -6594333962489400486
+    second: regua_10
+  - first:
+      213: -6583509089961779265
+    second: regua_11
+  - first:
+      213: 4236229597494407801
+    second: regua_12
+  - first:
+      213: 3235454332965150112
+    second: regua_13
+  - first:
+      213: -2489522497556744727
+    second: regua_14
+  - first:
+      213: -2581110746881315838
+    second: regua_15
+  - first:
+      213: 5987226864063042688
+    second: regua_16
+  - first:
+      213: 8536190171006410341
+    second: regua_17
+  - first:
+      213: -5579079681946193528
+    second: regua_18
+  - first:
+      213: -385438014228381114
+    second: regua_19
+  - first:
+      213: 311992923215295597
+    second: regua_20
+  - first:
+      213: 4944173686337421879
+    second: regua_21
+  - first:
+      213: -3003541773159270418
+    second: regua_22
+  - first:
+      213: 3788160357895456525
+    second: regua_23
+  - first:
+      213: -6751630140989005302
+    second: regua_24
+  - first:
+      213: 844661878274428110
+    second: regua_25
+  - first:
+      213: 787668504350200269
+    second: regua_26
+  - first:
+      213: 2372000586726530662
+    second: regua_27
+  - first:
+      213: -2303829790402145922
+    second: regua_28
+  - first:
+      213: -8383985565255619650
+    second: regua_29
+  - first:
+      213: -6230519020628270553
+    second: regua_30
+  - first:
+      213: -2956952746713897316
+    second: regua_31
+  - first:
+      213: -5786487414985176397
+    second: regua_32
+  - first:
+      213: 4186726932713190105
+    second: regua_33
+  - first:
+      213: -7129634855699539936
+    second: regua_34
+  - first:
+      213: -900767849802610910
+    second: regua_35
+  - first:
+      213: -6711190776990534659
+    second: regua_36
+  - first:
+      213: 1461275252039135103
+    second: regua_37
+  - first:
+      213: 7122169537395566689
+    second: regua_38
+  - first:
+      213: 6019134856237761628
+    second: regua_39
+  - first:
+      213: -7998388711884562019
+    second: regua_40
+  - first:
+      213: 750236219665123294
+    second: regua_41
+  - first:
+      213: 7469649548008531708
+    second: regua_42
+  - first:
+      213: -3744341942847348875
+    second: regua_43
+  - first:
+      213: -2322330798216678487
+    second: regua_44
+  - first:
+      213: -305646603510208023
+    second: regua_45
+  - first:
+      213: -3688611976441161466
+    second: regua_46
+  - first:
+      213: -6796900917434988636
+    second: regua_47
+  - first:
+      213: 6414451137751869910
+    second: regua_48
+  - first:
+      213: 8382477843206299680
+    second: regua_49
+  - first:
+      213: 3846862853128932782
+    second: regua_50
+  - first:
+      213: -7316562869828457556
+    second: regua_51
+  - first:
+      213: -4612623890141616676
+    second: regua_52
+  - first:
+      213: -1770178184750293543
+    second: regua_53
+  - first:
+      213: -5500694121765739998
+    second: regua_54
+  - first:
+      213: 1436615723929836330
+    second: regua_55
+  - first:
+      213: -4024396638369033792
+    second: regua_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: regua_0
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 450
+        width: 9053
+        height: 2926
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c7c2be9f00cd720800000000000000
+      internalID: 2872171735747951626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 3328
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bddf93ff1e32cf0800000000000000
+      internalID: -278130265660990629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 472
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7648571813b95a60800000000000000
+      internalID: 7663353156999857789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_3
+      rect:
+        serializedVersion: 2
+        x: 9115
+        y: 497
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2096941e64b44f630800000000000000
+      internalID: 3959872740164987138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 408
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38736942a39fef820800000000000000
+      internalID: 2954072433718867843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_5
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 417
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37f8748a92252720800000000000000
+      internalID: 2820698788660311871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_6
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 421
+        width: 23
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6628d198fe32c97a0800000000000000
+      internalID: -6369176261304155546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_7
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 428
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90590a9ad14bf8660800000000000000
+      internalID: 7390323553031197961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_8
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 395
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02b8fec363444b90800000000000000
+      internalID: -7258602603461168625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_9
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 421
+        width: 80
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0fc28489a6d3620800000000000000
+      internalID: 2755475749299089586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_10
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 424
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53768b03383c74a0800000000000000
+      internalID: -6594333962489400486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_11
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 425
+        width: 51
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfd5451d5da2a4a0800000000000000
+      internalID: -6583509089961779265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_12
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 396
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97276a9df5c1aca30800000000000000
+      internalID: 4236229597494407801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_13
+      rect:
+        serializedVersion: 2
+        x: 2319
+        y: 407
+        width: 32
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0add26bd294a6ec20800000000000000
+      internalID: 3235454332965150112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_14
+      rect:
+        serializedVersion: 2
+        x: 2680
+        y: 412
+        width: 51
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e579c08a70737dd0800000000000000
+      internalID: -2489522497556744727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_15
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 439
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c2236737d0e2cd0800000000000000
+      internalID: -2581110746881315838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_16
+      rect:
+        serializedVersion: 2
+        x: 3410
+        y: 406
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08457267c17e61350800000000000000
+      internalID: 5987226864063042688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_17
+      rect:
+        serializedVersion: 2
+        x: 3748
+        y: 433
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e940edbb3a67670800000000000000
+      internalID: 8536190171006410341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_18
+      rect:
+        serializedVersion: 2
+        x: 3768
+        y: 409
+        width: 13
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8817ff7a6902392b0800000000000000
+      internalID: -5579079681946193528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_19
+      rect:
+        serializedVersion: 2
+        x: 3812
+        y: 405
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6424cfe0b26a6aaf0800000000000000
+      internalID: -385438014228381114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_20
+      rect:
+        serializedVersion: 2
+        x: 4090
+        y: 413
+        width: 39
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64fea029eb645400800000000000000
+      internalID: 311992923215295597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_21
+      rect:
+        serializedVersion: 2
+        x: 4149
+        y: 405
+        width: 56
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732c9f9b5cb3d9440800000000000000
+      internalID: 4944173686337421879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_22
+      rect:
+        serializedVersion: 2
+        x: 4487
+        y: 412
+        width: 29
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee77bc6bba64156d0800000000000000
+      internalID: -3003541773159270418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_23
+      rect:
+        serializedVersion: 2
+        x: 4865
+        y: 410
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07439466cf329430800000000000000
+      internalID: 3788160357895456525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_24
+      rect:
+        serializedVersion: 2
+        x: 4891
+        y: 397
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02a78f88246d42a0800000000000000
+      internalID: -6751630140989005302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_25
+      rect:
+        serializedVersion: 2
+        x: 5215
+        y: 416
+        width: 12
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc8cd9c087d8bb00800000000000000
+      internalID: 844661878274428110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_26
+      rect:
+        serializedVersion: 2
+        x: 5236
+        y: 413
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc19e8ad45c5eea00800000000000000
+      internalID: 787668504350200269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_27
+      rect:
+        serializedVersion: 2
+        x: 5566
+        y: 414
+        width: 24
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e5ada57f90be020800000000000000
+      internalID: 2372000586726530662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_28
+      rect:
+        serializedVersion: 2
+        x: 5633
+        y: 407
+        width: 19
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e711e1803072700e0800000000000000
+      internalID: -2303829790402145922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_29
+      rect:
+        serializedVersion: 2
+        x: 5941
+        y: 418
+        width: 9
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbafe47c8916ab80800000000000000
+      internalID: -8383985565255619650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_30
+      rect:
+        serializedVersion: 2
+        x: 5966
+        y: 416
+        width: 36
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722232126ffb889a0800000000000000
+      internalID: -6230519020628270553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_31
+      rect:
+        serializedVersion: 2
+        x: 6274
+        y: 412
+        width: 69
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96a08ab42bc6f6d0800000000000000
+      internalID: -2956952746713897316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_32
+      rect:
+        serializedVersion: 2
+        x: 6313
+        y: 419
+        width: 60
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba4a8caa5442bfa0800000000000000
+      internalID: -5786487414985176397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_33
+      rect:
+        serializedVersion: 2
+        x: 6649
+        y: 414
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d23eeb86fd3a1a30800000000000000
+      internalID: 4186726932713190105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_34
+      rect:
+        serializedVersion: 2
+        x: 6696
+        y: 443
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02819c78fd27e0d90800000000000000
+      internalID: -7129634855699539936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_35
+      rect:
+        serializedVersion: 2
+        x: 7025
+        y: 425
+        width: 16
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2274c6fb964df73f0800000000000000
+      internalID: -900767849802610910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_36
+      rect:
+        serializedVersion: 2
+        x: 7063
+        y: 424
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3f995bb8f0dd2a0800000000000000
+      internalID: -6711190776990534659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_37
+      rect:
+        serializedVersion: 2
+        x: 8464
+        y: 423
+        width: 54
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7facdc791e774410800000000000000
+      internalID: 1461275252039135103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_38
+      rect:
+        serializedVersion: 2
+        x: 8531
+        y: 403
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168229a957707d260800000000000000
+      internalID: 7122169537395566689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_39
+      rect:
+        serializedVersion: 2
+        x: 8816
+        y: 422
+        width: 57
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c544931d243488350800000000000000
+      internalID: 6019134856237761628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_40
+      rect:
+        serializedVersion: 2
+        x: 8874
+        y: 408
+        width: 33
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9160a408d3000190800000000000000
+      internalID: -7998388711884562019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_41
+      rect:
+        serializedVersion: 2
+        x: 9135
+        y: 456
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed785caeddf596a00800000000000000
+      internalID: 750236219665123294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_42
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 425
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6a4b120b689a760800000000000000
+      internalID: 7469649548008531708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_43
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 398
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fdcf267dc690cc0800000000000000
+      internalID: -3744341942847348875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_44
+      rect:
+        serializedVersion: 2
+        x: 4533
+        y: 412
+        width: 36
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a37859717c65cfd0800000000000000
+      internalID: -2322330798216678487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_45
+      rect:
+        serializedVersion: 2
+        x: 6702
+        y: 419
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e928f2980022cbf0800000000000000
+      internalID: -305646603510208023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_46
+      rect:
+        serializedVersion: 2
+        x: 7017
+        y: 417
+        width: 57
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60919f553fa6fccc0800000000000000
+      internalID: -3688611976441161466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_47
+      rect:
+        serializedVersion: 2
+        x: 7383
+        y: 396
+        width: 87
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7c2ca80ae8ca1a0800000000000000
+      internalID: -6796900917434988636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_48
+      rect:
+        serializedVersion: 2
+        x: 7726
+        y: 385
+        width: 52
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9ecc61355b40950800000000000000
+      internalID: 6414451137751869910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_49
+      rect:
+        serializedVersion: 2
+        x: 7802
+        y: 390
+        width: 9
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020e4e5af2b845470800000000000000
+      internalID: 8382477843206299680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_50
+      rect:
+        serializedVersion: 2
+        x: 8089
+        y: 403
+        width: 54
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead4564226dc26530800000000000000
+      internalID: 3846862853128932782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_51
+      rect:
+        serializedVersion: 2
+        x: 8152
+        y: 408
+        width: 52
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabef0fa5d8567a90800000000000000
+      internalID: -7316562869828457556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_52
+      rect:
+        serializedVersion: 2
+        x: 3751
+        y: 401
+        width: 54
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5e0a9b20bacffb0800000000000000
+      internalID: -4612623890141616676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_53
+      rect:
+        serializedVersion: 2
+        x: 4101
+        y: 406
+        width: 55
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd10dcd1501f67e0800000000000000
+      internalID: -1770178184750293543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_54
+      rect:
+        serializedVersion: 2
+        x: 5197
+        y: 407
+        width: 50
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222e21617db99a3b0800000000000000
+      internalID: -5500694121765739998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_55
+      rect:
+        serializedVersion: 2
+        x: 5568
+        y: 405
+        width: 56
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b149fa362efe310800000000000000
+      internalID: 1436615723929836330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: regua_56
+      rect:
+        serializedVersion: 2
+        x: 5911
+        y: 409
+        width: 68
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1dcbe54987628c0800000000000000
+      internalID: -4024396638369033792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      regua_0: 2872171735747951626
+      regua_1: -278130265660990629
+      regua_10: -6594333962489400486
+      regua_11: -6583509089961779265
+      regua_12: 4236229597494407801
+      regua_13: 3235454332965150112
+      regua_14: -2489522497556744727
+      regua_15: -2581110746881315838
+      regua_16: 5987226864063042688
+      regua_17: 8536190171006410341
+      regua_18: -5579079681946193528
+      regua_19: -385438014228381114
+      regua_2: 7663353156999857789
+      regua_20: 311992923215295597
+      regua_21: 4944173686337421879
+      regua_22: -3003541773159270418
+      regua_23: 3788160357895456525
+      regua_24: -6751630140989005302
+      regua_25: 844661878274428110
+      regua_26: 787668504350200269
+      regua_27: 2372000586726530662
+      regua_28: -2303829790402145922
+      regua_29: -8383985565255619650
+      regua_3: 3959872740164987138
+      regua_30: -6230519020628270553
+      regua_31: -2956952746713897316
+      regua_32: -5786487414985176397
+      regua_33: 4186726932713190105
+      regua_34: -7129634855699539936
+      regua_35: -900767849802610910
+      regua_36: -6711190776990534659
+      regua_37: 1461275252039135103
+      regua_38: 7122169537395566689
+      regua_39: 6019134856237761628
+      regua_4: 2954072433718867843
+      regua_40: -7998388711884562019
+      regua_41: 750236219665123294
+      regua_42: 7469649548008531708
+      regua_43: -3744341942847348875
+      regua_44: -2322330798216678487
+      regua_45: -305646603510208023
+      regua_46: -3688611976441161466
+      regua_47: -6796900917434988636
+      regua_48: 6414451137751869910
+      regua_49: 8382477843206299680
+      regua_5: 2820698788660311871
+      regua_50: 3846862853128932782
+      regua_51: -7316562869828457556
+      regua_52: -4612623890141616676
+      regua_53: -1770178184750293543
+      regua_54: -5500694121765739998
+      regua_55: 1436615723929836330
+      regua_56: -4024396638369033792
+      regua_6: -6369176261304155546
+      regua_7: 7390323553031197961
+      regua_8: -7258602603461168625
+      regua_9: 2755475749299089586
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
