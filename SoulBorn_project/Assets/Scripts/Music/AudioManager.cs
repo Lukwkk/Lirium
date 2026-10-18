@@ -32,15 +32,25 @@ public class AudioManager : MonoBehaviour
             Destroy(gameObject);
             return;
         }
+
+        // Este AudioManager nasce na cena Startup (a intro em vídeo). A música do menu NÃO
+        // pode começar aqui: quem dá o primeiro Play() é o SceneMusic da cena StartMenu, que
+        // só carrega quando o vídeo da intro termina (VideoSceneSwitcher -> loopPointReached).
+        // Esta é uma rede de segurança caso "Play On Awake" esteja marcado no AudioSource do
+        // prefab (o ideal é desmarcar lá também — ver instruções do Editor).
+        if (musicSource != null)
+        {
+            musicSource.playOnAwake = false;
+            if (musicSource.isPlaying) musicSource.Stop();
+        }
     }
 
     private void Start()
     {
-        // Garante que a música está tocando, sem reiniciar se já estava
-        if (musicSource != null && !musicSource.isPlaying)
-        {
-            musicSource.Play();
-        }
+        // IMPORTANTE: aqui NÃO damos Play() na música. Antes isto garantia que a música
+        // tocasse desde o início do jogo, mas como o AudioManager vive na cena Startup (intro),
+        // a música começava por cima do vídeo. Agora o gatilho é o SceneMusic da StartMenu
+        // (ou o ChapterEntryPoint na gameplay), chamando TocarMusica().
 
         // Carrega volumes salvos (padrão = 1 = 100%) e aplica no mixer
         float general = PlayerPrefs.GetFloat(GENERAL_PREF, 1f);

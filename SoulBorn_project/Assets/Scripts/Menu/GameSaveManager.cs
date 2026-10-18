@@ -17,6 +17,18 @@ public class GameSaveManager : MonoBehaviour
     public int CurrentSlot { get; private set; } = -1;
     public SaveData CurrentSave { get; private set; }
 
+    /// <summary>
+    /// FONTE ÚNICA da regra "este save é NOVO?" (ainda não passou da entrada do capítulo).
+    /// É true enquanto o checkpointId do save ativo estiver vazio — ele só é preenchido
+    /// quando o jogador chega de fato na gameplay (ChapterEntryPoint.FinalizarIntroducao)
+    /// ou depois, num checkpoint/ponto de save.
+    ///
+    /// Quem usa: NewGame (decide se passa pela cutscene antes da gameplay) e
+    /// ChapterEntryPoint (spawn inicial + zoom da câmera). Não repita essa checagem em
+    /// outro lugar — chame esta propriedade, pra todo mundo concordar sobre o que é "save novo".
+    /// </summary>
+    public bool SaveAtualEhNovo => CurrentSave != null && string.IsNullOrEmpty(CurrentSave.checkpointId);
+
     /// <summary>Disparado toda vez que o jogo salva de fato em disco (os 3 gatilhos passam por aqui).
     /// Ex: SaveIndicatorUI se inscreve nisso pra mostrar "Salvando..." na tela.</summary>
     public event System.Action OnGameSaved;

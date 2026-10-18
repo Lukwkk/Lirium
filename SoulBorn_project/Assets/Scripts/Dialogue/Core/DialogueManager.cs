@@ -125,7 +125,9 @@ public class DialogueManager : MonoBehaviour
     /// Usa o mesmo painel/travas do resto do sistema (IsDialogueActive fica
     /// true, então outros DialogueTrigger não disparam por cima).
     /// </summary>
-    public void ShowSystemMessage(string text, string displayName = "", float velocidadeDeEscrita = 30f, Action onFinished = null)
+    /// <param name="icon">Imagem opcional mostrada no slot do retrato do painel (ex: o ícone do
+    /// item coletado). Se for null, o slot do retrato fica escondido, como antes.</param>
+    public void ShowSystemMessage(string text, string displayName = "", float velocidadeDeEscrita = 30f, Action onFinished = null, Sprite icon = null)
     {
         if (IsDialogueActive)
         {
@@ -148,7 +150,7 @@ public class DialogueManager : MonoBehaviour
         IsDialogueActive = true;
         activePanel = panel;
 
-        panel.SetPortrait(null);
+        panel.SetPortrait(icon); // antes era SetPortrait(null): o ícone nunca chegava no painel
         panel.SetSpeakerName(displayName);
         panel.PlayOpenAnimation();
         panel.DisplayLine(text, velocidadeDeEscrita, null);

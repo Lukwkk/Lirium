@@ -129,6 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1092555}
   - component: {fileID: 1092556}
+  - component: {fileID: 1092557}
   m_Layer: 0
   m_Name: arvoreQuebrada_0 (10)
   m_TagString: Untagged
@@ -196,8 +197,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3602166026707160008, guid: a0ecb7ff1d12e6a4b9fe328a0ee3f85b, type: 3}
@@ -210,6 +211,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1092557
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1092554}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &3421802
 GameObject:
   m_ObjectHideFlags: 0
@@ -424,6 +445,7 @@ GameObject:
   m_Component:
   - component: {fileID: 43490033}
   - component: {fileID: 43490034}
+  - component: {fileID: 43490035}
   m_Layer: 0
   m_Name: Rocks6-sand_0 (2)
   m_TagString: Untagged
@@ -491,8 +513,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6002840898990675474, guid: 2297711b69922584d86c5a309d386c7f, type: 3}
@@ -505,6 +527,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &43490035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 43490032}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &44866882
 GameObject:
   m_ObjectHideFlags: 0
@@ -659,8 +701,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7987176381548540627, guid: 5b88876c74197104d90b3e1bbd9472c5, type: 3}
@@ -719,6 +761,7 @@ GameObject:
   m_Component:
   - component: {fileID: 55421724}
   - component: {fileID: 55421725}
+  - component: {fileID: 55421726}
   m_Layer: 0
   m_Name: arvoreQuebrada_0 (1)
   m_TagString: Untagged
@@ -786,8 +829,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3602166026707160008, guid: a0ecb7ff1d12e6a4b9fe328a0ee3f85b, type: 3}
@@ -800,6 +843,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &55421726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 55421723}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &65982385
 GameObject:
   m_ObjectHideFlags: 0
@@ -810,6 +873,7 @@ GameObject:
   m_Component:
   - component: {fileID: 65982386}
   - component: {fileID: 65982387}
+  - component: {fileID: 65982388}
   m_Layer: 0
   m_Name: pedra6_0 (5)
   m_TagString: Untagged
@@ -877,8 +941,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1275234736962011830, guid: b1debc3d79567054b9784f41fa739c0a, type: 3}
@@ -891,6 +955,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &65982388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 65982385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &70659683
 GameObject:
   m_ObjectHideFlags: 0
@@ -1099,8 +1183,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4057520390570792179, guid: 68b512fc6b1c0f14e8271261ce7a0664, type: 3}
@@ -1636,8 +1720,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 983658281418421079, guid: 34c993eced8187f4bb2686859ce3a0c1, type: 3}
@@ -2013,8 +2097,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7987176381548540627, guid: 5b88876c74197104d90b3e1bbd9472c5, type: 3}
@@ -2104,8 +2188,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4057520390570792179, guid: 68b512fc6b1c0f14e8271261ce7a0664, type: 3}
@@ -2683,8 +2767,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6329947522064455460, guid: 89e2ddcc60ad28f4e9e719566c791082, type: 3}
@@ -2710,6 +2794,7 @@ GameObject:
   - component: {fileID: 169557080}
   - component: {fileID: 169557079}
   - component: {fileID: 169557083}
+  - component: {fileID: 169557084}
   m_Layer: 0
   m_Name: NPC_Dym
   m_TagString: Untagged
@@ -2814,8 +2899,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -9095717837082945937, guid: 207ee8102dd4143d288186ef0be518ee, type: 3}
@@ -2886,6 +2971,26 @@ MonoBehaviour:
       velocidadeDeEscrita: 30
   onSequenceEnd: 0
   interactableZone: {fileID: 0}
+--- !u!114 &169557084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 169557077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &175894643
 GameObject:
   m_ObjectHideFlags: 0
@@ -3327,8 +3432,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6329947522064455460, guid: 89e2ddcc60ad28f4e9e719566c791082, type: 3}
@@ -3351,6 +3456,7 @@ GameObject:
   m_Component:
   - component: {fileID: 188857399}
   - component: {fileID: 188857400}
+  - component: {fileID: 188857401}
   m_Layer: 0
   m_Name: arvoreMedia_0 (2)
   m_TagString: Untagged
@@ -3418,8 +3524,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -369870510613206880, guid: df54144eb41f7644eb87ad3b9ccaefe3, type: 3}
@@ -3432,6 +3538,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &188857401
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 188857398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &196507318
 GameObject:
   m_ObjectHideFlags: 0
@@ -3556,6 +3682,7 @@ GameObject:
   m_Component:
   - component: {fileID: 209400306}
   - component: {fileID: 209400307}
+  - component: {fileID: 209400308}
   m_Layer: 0
   m_Name: arvoreQuebrada_0 (7)
   m_TagString: Untagged
@@ -3623,8 +3750,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3602166026707160008, guid: a0ecb7ff1d12e6a4b9fe328a0ee3f85b, type: 3}
@@ -3637,6 +3764,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &209400308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 209400305}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &209732353
 GameObject:
   m_ObjectHideFlags: 0
@@ -3935,6 +4082,7 @@ GameObject:
   m_Component:
   - component: {fileID: 229087395}
   - component: {fileID: 229087396}
+  - component: {fileID: 229087397}
   m_Layer: 0
   m_Name: arvoreQuebrada_0 (9)
   m_TagString: Untagged
@@ -4002,8 +4150,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -315885454006781611, guid: b80d74861c3913a418dcd542410af40c, type: 3}
@@ -4016,6 +4164,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &229087397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 229087394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &229778474
 GameObject:
   m_ObjectHideFlags: 0
@@ -4342,6 +4510,7 @@ GameObject:
   m_Component:
   - component: {fileID: 254978878}
   - component: {fileID: 254978879}
+  - component: {fileID: 254978880}
   m_Layer: 0
   m_Name: Rocks2-sand_0 (1)
   m_TagString: Untagged
@@ -4409,8 +4578,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8801499338089383658, guid: 89fe5c7ac86087a44807a324e4d3ab58, type: 3}
@@ -4423,6 +4592,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &254978880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 254978877}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &269977471
 GameObject:
   m_ObjectHideFlags: 0
@@ -4764,8 +4953,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8921653749729292147, guid: 2107520104f15c64c90a63b8f53a8639, type: 3}
@@ -4855,8 +5044,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6329947522064455460, guid: 89e2ddcc60ad28f4e9e719566c791082, type: 3}
@@ -5430,6 +5619,7 @@ GameObject:
   m_Component:
   - component: {fileID: 369834232}
   - component: {fileID: 369834233}
+  - component: {fileID: 369834234}
   m_Layer: 0
   m_Name: grama2_0 (1)
   m_TagString: Untagged
@@ -5497,8 +5687,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 824057025908996447, guid: 4dc58865c7e832f44949c480991ac142, type: 3}
@@ -5511,6 +5701,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &369834234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 369834231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &372264701
 GameObject:
   m_ObjectHideFlags: 0
@@ -6091,8 +6301,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6329947522064455460, guid: 89e2ddcc60ad28f4e9e719566c791082, type: 3}
@@ -6115,6 +6325,7 @@ GameObject:
   m_Component:
   - component: {fileID: 410836059}
   - component: {fileID: 410836060}
+  - component: {fileID: 410836061}
   m_Layer: 0
   m_Name: arvorePequena_0 (12)
   m_TagString: Untagged
@@ -6182,8 +6393,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7249176486486425779, guid: 15b5474b06c12b14b91ba3a0dd2872e6, type: 3}
@@ -6196,6 +6407,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &410836061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 410836058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &414371198
 GameObject:
   m_ObjectHideFlags: 0
@@ -6357,6 +6588,7 @@ GameObject:
   m_Component:
   - component: {fileID: 424564526}
   - component: {fileID: 424564527}
+  - component: {fileID: 424564528}
   m_Layer: 0
   m_Name: grama2_0 (2)
   m_TagString: Untagged
@@ -6424,8 +6656,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 824057025908996447, guid: 4dc58865c7e832f44949c480991ac142, type: 3}
@@ -6438,6 +6670,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &424564528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424564525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &429786975
 GameObject:
   m_ObjectHideFlags: 0
@@ -6448,6 +6700,7 @@ GameObject:
   m_Component:
   - component: {fileID: 429786976}
   - component: {fileID: 429786977}
+  - component: {fileID: 429786978}
   m_Layer: 0
   m_Name: pedra3_0 (1)
   m_TagString: Untagged
@@ -6515,8 +6768,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3017910748529500593, guid: 21926d1de9b0e4d459f57668be409b7c, type: 3}
@@ -6529,6 +6782,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &429786978
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 429786975}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &450269429
 GameObject:
   m_ObjectHideFlags: 0
@@ -6676,6 +6949,7 @@ GameObject:
   m_Component:
   - component: {fileID: 460412971}
   - component: {fileID: 460412970}
+  - component: {fileID: 460412972}
   m_Layer: 0
   m_Name: vegetation4-Reat-Floor_0 (1)
   m_TagString: Untagged
@@ -6728,8 +7002,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -526683517064717891, guid: 9147a2cca912c144083df3ddd6eea4b3, type: 3}
@@ -6757,6 +7031,26 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1167271047}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &460412972
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 460412969}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &464145464
 GameObject:
   m_ObjectHideFlags: 0
@@ -6834,8 +7128,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4057520390570792179, guid: 68b512fc6b1c0f14e8271261ce7a0664, type: 3}
@@ -6858,6 +7152,7 @@ GameObject:
   m_Component:
   - component: {fileID: 465386594}
   - component: {fileID: 465386595}
+  - component: {fileID: 465386596}
   m_Layer: 0
   m_Name: arvore1_0 (5)
   m_TagString: Untagged
@@ -6925,8 +7220,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -315885454006781611, guid: b80d74861c3913a418dcd542410af40c, type: 3}
@@ -6939,6 +7234,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &465386596
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 465386593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &469696557
 GameObject:
   m_ObjectHideFlags: 0
@@ -7389,8 +7704,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3836954968553550457, guid: f1858dfcd3df15f43975b96e3f4d0e37, type: 3}
@@ -7413,6 +7728,7 @@ GameObject:
   m_Component:
   - component: {fileID: 498637447}
   - component: {fileID: 498637448}
+  - component: {fileID: 498637449}
   m_Layer: 0
   m_Name: Rocks1-sand_0 (1)
   m_TagString: Untagged
@@ -7480,8 +7796,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5406014776303233925, guid: 79ab9b84020b24a48a8f956c10cec6b7, type: 3}
@@ -7494,6 +7810,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &498637449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 498637446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &499321202
 GameObject:
   m_ObjectHideFlags: 0
@@ -7504,6 +7840,7 @@ GameObject:
   m_Component:
   - component: {fileID: 499321203}
   - component: {fileID: 499321204}
+  - component: {fileID: 499321205}
   m_Layer: 0
   m_Name: arvorePequena_0 (9)
   m_TagString: Untagged
@@ -7571,8 +7908,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5602902414655157805, guid: 5820304f51597e0498a79d7c17b60824, type: 3}
@@ -7585,6 +7922,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &499321205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 499321202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &504678155
 GameObject:
   m_ObjectHideFlags: 0
@@ -7751,7 +8108,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.4913566, y: 8.223586, z: -1.3699999}
+  m_LocalPosition: {x: 3.4680035, y: 8.284179, z: -1.3699999}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7889,6 +8246,7 @@ GameObject:
   m_Component:
   - component: {fileID: 533008579}
   - component: {fileID: 533008580}
+  - component: {fileID: 533008581}
   m_Layer: 0
   m_Name: Rocks6-sand_0 (4)
   m_TagString: Untagged
@@ -7956,8 +8314,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6002840898990675474, guid: 2297711b69922584d86c5a309d386c7f, type: 3}
@@ -7970,6 +8328,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &533008581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 533008578}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &537598561
 GameObject:
   m_ObjectHideFlags: 0
@@ -8047,8 +8425,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3836954968553550457, guid: f1858dfcd3df15f43975b96e3f4d0e37, type: 3}
@@ -8761,8 +9139,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1762181289149756230, guid: feaf7fba030e61d46bfc8dc38ba2ab83, type: 3}
@@ -8890,7 +9268,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000
+  m_ApplyToSortingLayers: 951bc3654b38f10100000000
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -8947,6 +9325,7 @@ GameObject:
   m_Component:
   - component: {fileID: 629734310}
   - component: {fileID: 629734311}
+  - component: {fileID: 629734312}
   m_Layer: 0
   m_Name: pedra5_0 (6)
   m_TagString: Untagged
@@ -9014,8 +9393,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5971072214620574537, guid: 7a6e979f727666945ba89c03930a07f6, type: 3}
@@ -9028,6 +9407,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &629734312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 629734309}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &634083025
 GameObject:
   m_ObjectHideFlags: 0
@@ -9277,6 +9676,7 @@ GameObject:
   m_Component:
   - component: {fileID: 648882555}
   - component: {fileID: 648882556}
+  - component: {fileID: 648882557}
   m_Layer: 0
   m_Name: arvoreMedia_0 (4)
   m_TagString: Untagged
@@ -9344,8 +9744,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -369870510613206880, guid: df54144eb41f7644eb87ad3b9ccaefe3, type: 3}
@@ -9358,6 +9758,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &648882557
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 648882554}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &655652968
 GameObject:
   m_ObjectHideFlags: 0
@@ -9440,7 +9860,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1301345125}
   m_HandleRect: {fileID: 1301345124}
   m_Direction: 2
-  m_Value: 0
+  m_Value: 1
   m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
@@ -9973,6 +10393,7 @@ GameObject:
   m_Component:
   - component: {fileID: 687226499}
   - component: {fileID: 687226500}
+  - component: {fileID: 687226501}
   m_Layer: 0
   m_Name: pedra4_0
   m_TagString: Untagged
@@ -10040,8 +10461,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4315359682292208387, guid: 9ce10b9e248fbc343969de3cc6ea893b, type: 3}
@@ -10054,6 +10475,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &687226501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 687226498}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &699690011
 GameObject:
   m_ObjectHideFlags: 0
@@ -10131,8 +10572,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4372543620870938365, guid: 59f2d3fb7cda53746b394a4145b79e75, type: 3}
@@ -10224,6 +10665,7 @@ GameObject:
   m_Component:
   - component: {fileID: 704135407}
   - component: {fileID: 704135408}
+  - component: {fileID: 704135409}
   m_Layer: 0
   m_Name: arvoreGrande_0 (3)
   m_TagString: Untagged
@@ -10291,8 +10733,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5602902414655157805, guid: 5820304f51597e0498a79d7c17b60824, type: 3}
@@ -10305,6 +10747,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &704135409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 704135406}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &719081068
 GameObject:
   m_ObjectHideFlags: 0
@@ -10915,8 +11377,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1762181289149756230, guid: feaf7fba030e61d46bfc8dc38ba2ab83, type: 3}
@@ -10982,6 +11444,7 @@ GameObject:
   - component: {fileID: 754896529}
   - component: {fileID: 754896528}
   - component: {fileID: 754896530}
+  - component: {fileID: 754896531}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -11049,8 +11512,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3673261687719694495, guid: 18589dd83747c7641aa7cf2bb72b4ec4, type: 3}
@@ -11097,7 +11560,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0000009536743, y: -6.5099645}
+  m_Offset: {x: -0.0000009536743, y: -7.152764}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -11107,7 +11570,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4.778551, y: 1.4575033}
+  m_Size: {x: 4.778551, y: 0.17190456}
   m_EdgeRadius: 0
 --- !u!50 &754896526
 Rigidbody2D:
@@ -11218,7 +11681,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.009342074, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -11228,8 +11691,28 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4.33, y: 14.38}
+  m_Size: {x: 4.3486843, y: 14.38}
   m_EdgeRadius: 0
+--- !u!114 &754896531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 754896521}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 2
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 1
+  expectedSortingLayer: World
 --- !u!1 &764997363
 GameObject:
   m_ObjectHideFlags: 0
@@ -11240,6 +11723,7 @@ GameObject:
   m_Component:
   - component: {fileID: 764997364}
   - component: {fileID: 764997365}
+  - component: {fileID: 764997366}
   m_Layer: 0
   m_Name: arvoreGrande_0
   m_TagString: Untagged
@@ -11307,8 +11791,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4793889170793222396, guid: fb091004b5853f24bba7c51d8ab4d464, type: 3}
@@ -11321,6 +11805,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &764997366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 764997363}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &771426489
 GameObject:
   m_ObjectHideFlags: 0
@@ -11709,6 +12213,7 @@ GameObject:
   m_Component:
   - component: {fileID: 796019552}
   - component: {fileID: 796019553}
+  - component: {fileID: 796019554}
   m_Layer: 0
   m_Name: pedra7_0 (2)
   m_TagString: Untagged
@@ -11776,8 +12281,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1713675693636635613, guid: 42a74605c80ef2c4b841dd08004c85dd, type: 3}
@@ -11790,6 +12295,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &796019554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 796019551}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &796585231
 GameObject:
   m_ObjectHideFlags: 0
@@ -11890,6 +12415,7 @@ GameObject:
   m_Component:
   - component: {fileID: 797618105}
   - component: {fileID: 797618106}
+  - component: {fileID: 797618107}
   m_Layer: 0
   m_Name: arvore1_0
   m_TagString: Untagged
@@ -11957,8 +12483,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6998604216855233252, guid: 811d7c89bb5720a42ab38c3538a392fc, type: 3}
@@ -11971,6 +12497,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &797618107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 797618104}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &805828362
 GameObject:
   m_ObjectHideFlags: 0
@@ -11981,6 +12527,7 @@ GameObject:
   m_Component:
   - component: {fileID: 805828363}
   - component: {fileID: 805828364}
+  - component: {fileID: 805828365}
   m_Layer: 0
   m_Name: Rocks3-sand_0
   m_TagString: Untagged
@@ -12048,8 +12595,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7235536353571285021, guid: 1ffa9427e02eef34d9287a027b2d7bfd, type: 3}
@@ -12062,6 +12609,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &805828365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805828362}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &812623874
 GameObject:
   m_ObjectHideFlags: 0
@@ -12139,8 +12706,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 983658281418421079, guid: 34c993eced8187f4bb2686859ce3a0c1, type: 3}
@@ -12593,6 +13160,7 @@ GameObject:
   m_Component:
   - component: {fileID: 855432316}
   - component: {fileID: 855432317}
+  - component: {fileID: 855432318}
   m_Layer: 0
   m_Name: pedra4_0 (2)
   m_TagString: Untagged
@@ -12660,8 +13228,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4315359682292208387, guid: 9ce10b9e248fbc343969de3cc6ea893b, type: 3}
@@ -12674,6 +13242,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &855432318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 855432315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &868601072
 GameObject:
   m_ObjectHideFlags: 0
@@ -12684,6 +13272,7 @@ GameObject:
   m_Component:
   - component: {fileID: 868601073}
   - component: {fileID: 868601074}
+  - component: {fileID: 868601075}
   m_Layer: 0
   m_Name: vegetation6-sand_0
   m_TagString: Untagged
@@ -12751,8 +13340,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6915879037557866039, guid: f0a7ec608ca4c0b4a9f01efb0cc66eaf, type: 3}
@@ -12765,6 +13354,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &868601075
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 868601072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &870547135
 GameObject:
   m_ObjectHideFlags: 0
@@ -12775,6 +13384,7 @@ GameObject:
   m_Component:
   - component: {fileID: 870547136}
   - component: {fileID: 870547137}
+  - component: {fileID: 870547138}
   m_Layer: 0
   m_Name: arvoreGrande_0 (2)
   m_TagString: Untagged
@@ -12842,8 +13452,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5006709935243393059, guid: da8cf14220cb7504d8081c8db6c6c222, type: 3}
@@ -12856,6 +13466,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &870547138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 870547135}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &895733662
 GameObject:
   m_ObjectHideFlags: 0
@@ -12866,6 +13496,7 @@ GameObject:
   m_Component:
   - component: {fileID: 895733663}
   - component: {fileID: 895733664}
+  - component: {fileID: 895733665}
   m_Layer: 0
   m_Name: Rocks3-sand_0 (2)
   m_TagString: Untagged
@@ -12933,8 +13564,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7235536353571285021, guid: 1ffa9427e02eef34d9287a027b2d7bfd, type: 3}
@@ -12947,6 +13578,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &895733665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 895733662}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &903523210
 GameObject:
   m_ObjectHideFlags: 0
@@ -13519,8 +14170,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3836954968553550457, guid: f1858dfcd3df15f43975b96e3f4d0e37, type: 3}
@@ -13548,6 +14199,7 @@ GameObject:
   m_Component:
   - component: {fileID: 957396111}
   - component: {fileID: 957396110}
+  - component: {fileID: 957396112}
   m_Layer: 0
   m_Name: vegetation3-sand_0 (1)
   m_TagString: Untagged
@@ -13600,8 +14252,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2501072441054967422, guid: bd93a18e631abd14e849633e60774132, type: 3}
@@ -13629,6 +14281,26 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1167271047}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &957396112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 957396109}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1001 &959429353
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13792,8 +14464,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4057520390570792179, guid: 68b512fc6b1c0f14e8271261ce7a0664, type: 3}
@@ -14314,8 +14986,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4524635086017711708, guid: a717f5a64a499b74b96e5ff65fd19c02, type: 3}
@@ -14405,8 +15077,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1762181289149756230, guid: feaf7fba030e61d46bfc8dc38ba2ab83, type: 3}
@@ -14571,8 +15243,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1713675693636635613, guid: 42a74605c80ef2c4b841dd08004c85dd, type: 3}
@@ -14821,6 +15493,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1052316779}
   - component: {fileID: 1052316780}
+  - component: {fileID: 1052316781}
   m_Layer: 0
   m_Name: pedra7_0 (1)
   m_TagString: Untagged
@@ -14888,8 +15561,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1713675693636635613, guid: 42a74605c80ef2c4b841dd08004c85dd, type: 3}
@@ -14902,6 +15575,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1052316781
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1052316778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1052904090
 GameObject:
   m_ObjectHideFlags: 0
@@ -15055,8 +15748,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3836954968553550457, guid: f1858dfcd3df15f43975b96e3f4d0e37, type: 3}
@@ -15806,8 +16499,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4524635086017711708, guid: a717f5a64a499b74b96e5ff65fd19c02, type: 3}
@@ -15972,8 +16665,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 983658281418421079, guid: 34c993eced8187f4bb2686859ce3a0c1, type: 3}
@@ -16099,8 +16792,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4372543620870938365, guid: 59f2d3fb7cda53746b394a4145b79e75, type: 3}
@@ -16512,8 +17205,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1762181289149756230, guid: feaf7fba030e61d46bfc8dc38ba2ab83, type: 3}
@@ -17063,6 +17756,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1193099750}
   - component: {fileID: 1193099751}
+  - component: {fileID: 1193099752}
   m_Layer: 0
   m_Name: Rocks4-sand_0
   m_TagString: Untagged
@@ -17130,8 +17824,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5191051183327383359, guid: d617a6169801e16428cd41befe2d64a8, type: 3}
@@ -17144,6 +17838,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1193099752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1193099749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1195656925
 GameObject:
   m_ObjectHideFlags: 0
@@ -18040,8 +18754,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 983658281418421079, guid: 34c993eced8187f4bb2686859ce3a0c1, type: 3}
@@ -18293,6 +19007,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1276175897}
   - component: {fileID: 1276175898}
+  - component: {fileID: 1276175899}
   m_Layer: 0
   m_Name: arvorePequena_0 (5)
   m_TagString: Untagged
@@ -18360,8 +19075,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7249176486486425779, guid: 15b5474b06c12b14b91ba3a0dd2872e6, type: 3}
@@ -18374,6 +19089,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1276175899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1276175896}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1279123299
 GameObject:
   m_ObjectHideFlags: 0
@@ -18637,8 +19372,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3836954968553550457, guid: f1858dfcd3df15f43975b96e3f4d0e37, type: 3}
@@ -18981,8 +19716,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2312584175838987024, guid: 83aeefa402ba66b41a4e9e66c5996383, type: 3}
@@ -19020,6 +19755,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1306296938}
   - component: {fileID: 1306296939}
+  - component: {fileID: 1306296940}
   m_Layer: 0
   m_Name: Rocks6-sand_0
   m_TagString: Untagged
@@ -19087,8 +19823,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6002840898990675474, guid: 2297711b69922584d86c5a309d386c7f, type: 3}
@@ -19101,6 +19837,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1306296940
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1306296937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1308580871
 GameObject:
   m_ObjectHideFlags: 0
@@ -19111,6 +19867,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1308580872}
   - component: {fileID: 1308580873}
+  - component: {fileID: 1308580874}
   m_Layer: 0
   m_Name: pedra2_0 (3)
   m_TagString: Untagged
@@ -19178,8 +19935,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1043984691902091214, guid: bbe70538d379808468d30de629d33c00, type: 3}
@@ -19192,6 +19949,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1308580874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308580871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1308670296
 GameObject:
   m_ObjectHideFlags: 0
@@ -19202,6 +19979,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1308670297}
   - component: {fileID: 1308670298}
+  - component: {fileID: 1308670299}
   m_Layer: 0
   m_Name: pedraTriangular_0 (1)
   m_TagString: Untagged
@@ -19269,8 +20047,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2610846115020797870, guid: 5eafc7208c570384e9b17c9ae8588326, type: 3}
@@ -19283,6 +20061,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1308670299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308670296}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1310698022
 GameObject:
   m_ObjectHideFlags: 0
@@ -19555,7 +20353,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1560963513}
   m_HandleRect: {fileID: 1560963512}
   m_Direction: 2
-  m_Value: 0
+  m_Value: 1
   m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
@@ -19660,6 +20458,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1335245601}
   - component: {fileID: 1335245602}
+  - component: {fileID: 1335245603}
   m_Layer: 0
   m_Name: vegetation9-sand_0 (1)
   m_TagString: Untagged
@@ -19727,8 +20526,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7815374874849999535, guid: 2848501fa832184458dd7177c1296ecc, type: 3}
@@ -19741,6 +20540,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1335245603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1335245600}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1337462357
 GameObject:
   m_ObjectHideFlags: 0
@@ -19751,6 +20570,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1337462358}
   - component: {fileID: 1337462359}
+  - component: {fileID: 1337462360}
   m_Layer: 0
   m_Name: vegetation10-sand_0
   m_TagString: Untagged
@@ -19818,8 +20638,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2154884160628200920, guid: 237623e80d82a3641a8056288e7f45a8, type: 3}
@@ -19832,6 +20652,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1337462360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1337462357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1344080653
 GameObject:
   m_ObjectHideFlags: 0
@@ -20106,6 +20946,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1355173710}
   - component: {fileID: 1355173711}
+  - component: {fileID: 1355173712}
   m_Layer: 0
   m_Name: Rocks6-sand_0 (3)
   m_TagString: Untagged
@@ -20173,8 +21014,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6002840898990675474, guid: 2297711b69922584d86c5a309d386c7f, type: 3}
@@ -20187,6 +21028,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1355173712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1355173709}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1365263104
 GameObject:
   m_ObjectHideFlags: 0
@@ -20230,6 +21091,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1368132186}
   - component: {fileID: 1368132187}
+  - component: {fileID: 1368132188}
   m_Layer: 0
   m_Name: Rocks2-sand_0
   m_TagString: Untagged
@@ -20297,8 +21159,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8801499338089383658, guid: 89fe5c7ac86087a44807a324e4d3ab58, type: 3}
@@ -20311,6 +21173,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1368132188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1368132185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1368262788
 GameObject:
   m_ObjectHideFlags: 0
@@ -20370,6 +21252,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1381201713}
   - component: {fileID: 1381201714}
+  - component: {fileID: 1381201715}
   m_Layer: 0
   m_Name: arvoreQuebrada_0 (11)
   m_TagString: Untagged
@@ -20437,8 +21320,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3548693665783860038, guid: f8b401af1446d5442812f7ac8c596a7f, type: 3}
@@ -20451,6 +21334,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1381201715
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1381201712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1393335200
 GameObject:
   m_ObjectHideFlags: 0
@@ -20779,8 +21682,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3836954968553550457, guid: f1858dfcd3df15f43975b96e3f4d0e37, type: 3}
@@ -21171,8 +22074,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4524635086017711708, guid: a717f5a64a499b74b96e5ff65fd19c02, type: 3}
@@ -21346,6 +22249,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1437453412}
   - component: {fileID: 1437453413}
+  - component: {fileID: 1437453414}
   m_Layer: 0
   m_Name: pedra6_0 (2)
   m_TagString: Untagged
@@ -21413,8 +22317,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1275234736962011830, guid: b1debc3d79567054b9784f41fa739c0a, type: 3}
@@ -21427,6 +22331,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1437453414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1437453411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1442495125
 GameObject:
   m_ObjectHideFlags: 0
@@ -21437,6 +22361,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1442495126}
   - component: {fileID: 1442495127}
+  - component: {fileID: 1442495128}
   m_Layer: 0
   m_Name: vegetation7-sand_0
   m_TagString: Untagged
@@ -21504,8 +22429,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5699897554059319487, guid: 3c2e8ba5deec02345b7c694264e6d52f, type: 3}
@@ -21518,6 +22443,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1442495128
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1442495125}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1445467529
 GameObject:
   m_ObjectHideFlags: 0
@@ -21528,6 +22473,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1445467530}
   - component: {fileID: 1445467531}
+  - component: {fileID: 1445467532}
   m_Layer: 0
   m_Name: arvorePequena_0 (10)
   m_TagString: Untagged
@@ -21595,8 +22541,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 9116864488172480792, guid: 2bba5a9b19eff7d43b391020acdc630c, type: 3}
@@ -21609,6 +22555,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1445467532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1445467529}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1451615345
 GameObject:
   m_ObjectHideFlags: 0
@@ -21691,6 +22657,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1469630540}
   - component: {fileID: 1469630541}
+  - component: {fileID: 1469630542}
   m_Layer: 0
   m_Name: arvoreMedia_0 (5)
   m_TagString: Untagged
@@ -21758,8 +22725,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3548693665783860038, guid: f8b401af1446d5442812f7ac8c596a7f, type: 3}
@@ -21772,6 +22739,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1469630542
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1469630539}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1472539218
 GameObject:
   m_ObjectHideFlags: 0
@@ -22004,8 +22991,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4372543620870938365, guid: 59f2d3fb7cda53746b394a4145b79e75, type: 3}
@@ -22536,7 +23523,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -740, y: -2.365}
+  m_AnchoredPosition: {x: -745, y: -3.8}
   m_SizeDelta: {x: 250, y: 250}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1519207871
@@ -22654,8 +23641,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8921653749729292147, guid: 2107520104f15c64c90a63b8f53a8639, type: 3}
@@ -22745,8 +23732,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1762181289149756230, guid: feaf7fba030e61d46bfc8dc38ba2ab83, type: 3}
@@ -22836,8 +23823,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8921653749729292147, guid: 2107520104f15c64c90a63b8f53a8639, type: 3}
@@ -22927,8 +23914,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 983658281418421079, guid: 34c993eced8187f4bb2686859ce3a0c1, type: 3}
@@ -22951,6 +23938,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1544333463}
   - component: {fileID: 1544333464}
+  - component: {fileID: 1544333465}
   m_Layer: 0
   m_Name: pedra1_0
   m_TagString: Untagged
@@ -23018,8 +24006,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5653742466506191600, guid: 29c15cd28b2ce084aaf77de595a8d786, type: 3}
@@ -23032,6 +24020,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1544333465
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1544333462}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1544718161
 GameObject:
   m_ObjectHideFlags: 0
@@ -23042,6 +24050,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1544718163}
   - component: {fileID: 1544718162}
+  - component: {fileID: 1544718164}
   m_Layer: 0
   m_Name: vegetation3-sand_0
   m_TagString: Untagged
@@ -23094,8 +24103,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2501072441054967422, guid: bd93a18e631abd14e849633e60774132, type: 3}
@@ -23123,6 +24132,26 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1167271047}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1544718164
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1544718161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1545964000
 GameObject:
   m_ObjectHideFlags: 0
@@ -23270,6 +24299,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1558337844}
   - component: {fileID: 1558337845}
+  - component: {fileID: 1558337846}
   m_Layer: 0
   m_Name: pedra3_0
   m_TagString: Untagged
@@ -23337,8 +24367,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3017910748529500593, guid: 21926d1de9b0e4d459f57668be409b7c, type: 3}
@@ -23351,6 +24381,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1558337846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1558337843}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1560963511
 GameObject:
   m_ObjectHideFlags: 0
@@ -23436,6 +24486,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1566319751}
   - component: {fileID: 1566319750}
+  - component: {fileID: 1566319752}
   m_Layer: 0
   m_Name: Rocks1-sand_0
   m_TagString: Untagged
@@ -23488,8 +24539,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5406014776303233925, guid: 79ab9b84020b24a48a8f956c10cec6b7, type: 3}
@@ -23517,6 +24568,26 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1093319430}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1566319752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1566319749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1567384706
 GameObject:
   m_ObjectHideFlags: 0
@@ -24008,8 +25079,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4786515537085783908, guid: 83aeefa402ba66b41a4e9e66c5996383, type: 3}
@@ -24099,8 +25170,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5971072214620574537, guid: 7a6e979f727666945ba89c03930a07f6, type: 3}
@@ -24189,6 +25260,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1596804124}
   - component: {fileID: 1596804125}
+  - component: {fileID: 1596804126}
   m_Layer: 0
   m_Name: vegetation10-sand_1
   m_TagString: Untagged
@@ -24256,8 +25328,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 733404816483338029, guid: 237623e80d82a3641a8056288e7f45a8, type: 3}
@@ -24270,6 +25342,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1596804126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1596804123}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1598837089
 GameObject:
   m_ObjectHideFlags: 0
@@ -24473,6 +25565,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1615397321}
   - component: {fileID: 1615397322}
+  - component: {fileID: 1615397323}
   m_Layer: 0
   m_Name: Rocks3-sand_0 (1)
   m_TagString: Untagged
@@ -24540,8 +25633,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7235536353571285021, guid: 1ffa9427e02eef34d9287a027b2d7bfd, type: 3}
@@ -24554,6 +25647,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1615397323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1615397320}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1618883239
 GameObject:
   m_ObjectHideFlags: 0
@@ -24631,8 +25744,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8921653749729292147, guid: 2107520104f15c64c90a63b8f53a8639, type: 3}
@@ -24917,8 +26030,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7987176381548540627, guid: 5b88876c74197104d90b3e1bbd9472c5, type: 3}
@@ -24941,6 +26054,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1648309255}
   - component: {fileID: 1648309256}
+  - component: {fileID: 1648309257}
   m_Layer: 0
   m_Name: pedra2_0 (2)
   m_TagString: Untagged
@@ -25008,8 +26122,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1043984691902091214, guid: bbe70538d379808468d30de629d33c00, type: 3}
@@ -25022,6 +26136,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1648309257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1648309254}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1648743850
 GameObject:
   m_ObjectHideFlags: 0
@@ -25167,6 +26301,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1652579274}
   - component: {fileID: 1652579275}
+  - component: {fileID: 1652579276}
   m_Layer: 0
   m_Name: arvoreQuebrada_0 (8)
   m_TagString: Untagged
@@ -25234,8 +26369,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -315885454006781611, guid: b80d74861c3913a418dcd542410af40c, type: 3}
@@ -25248,6 +26383,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1652579276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1652579273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1654965504
 GameObject:
   m_ObjectHideFlags: 0
@@ -25662,8 +26817,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1762181289149756230, guid: feaf7fba030e61d46bfc8dc38ba2ab83, type: 3}
@@ -26023,8 +27178,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1275234736962011830, guid: b1debc3d79567054b9784f41fa739c0a, type: 3}
@@ -26047,6 +27202,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1716607571}
   - component: {fileID: 1716607572}
+  - component: {fileID: 1716607573}
   m_Layer: 0
   m_Name: arvore1_0 (6)
   m_TagString: Untagged
@@ -26114,8 +27270,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6998604216855233252, guid: 811d7c89bb5720a42ab38c3538a392fc, type: 3}
@@ -26128,6 +27284,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1716607573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716607570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1718466259
 GameObject:
   m_ObjectHideFlags: 0
@@ -26138,6 +27314,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1718466260}
   - component: {fileID: 1718466261}
+  - component: {fileID: 1718466262}
   m_Layer: 0
   m_Name: arvorePequena_0
   m_TagString: Untagged
@@ -26205,8 +27382,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7249176486486425779, guid: 15b5474b06c12b14b91ba3a0dd2872e6, type: 3}
@@ -26219,6 +27396,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1718466262
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1718466259}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1724827175
 GameObject:
   m_ObjectHideFlags: 0
@@ -26229,6 +27426,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1724827177}
   - component: {fileID: 1724827176}
+  - component: {fileID: 1724827178}
   m_Layer: 0
   m_Name: vegetation4-Reat-Floor_0
   m_TagString: Untagged
@@ -26281,8 +27479,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -526683517064717891, guid: 9147a2cca912c144083df3ddd6eea4b3, type: 3}
@@ -26310,6 +27508,26 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1167271047}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1724827178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1724827175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1731780199
 GameObject:
   m_ObjectHideFlags: 0
@@ -26456,8 +27674,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6329947522064455460, guid: 89e2ddcc60ad28f4e9e719566c791082, type: 3}
@@ -26541,7 +27759,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -744, y: -6}
+  m_AnchoredPosition: {x: -740, y: -3.8}
   m_SizeDelta: {x: 250, y: 250}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1739162709
@@ -26592,6 +27810,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1744781258}
   - component: {fileID: 1744781259}
+  - component: {fileID: 1744781260}
   m_Layer: 0
   m_Name: vegetation8-sand_0
   m_TagString: Untagged
@@ -26659,8 +27878,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2944134395537423781, guid: 23b4cb9c71d7d8c41a2e4e2e94fa73e7, type: 3}
@@ -26673,6 +27892,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1744781260
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744781257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1761487583
 GameObject:
   m_ObjectHideFlags: 0
@@ -26750,8 +27989,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8921653749729292147, guid: 2107520104f15c64c90a63b8f53a8639, type: 3}
@@ -26971,6 +28210,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1783016878}
   - component: {fileID: 1783016879}
+  - component: {fileID: 1783016880}
   m_Layer: 0
   m_Name: grama2_0
   m_TagString: Untagged
@@ -27038,8 +28278,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 824057025908996447, guid: 4dc58865c7e832f44949c480991ac142, type: 3}
@@ -27052,6 +28292,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1783016880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1783016877}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1794876025
 GameObject:
   m_ObjectHideFlags: 0
@@ -27687,8 +28947,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4524635086017711708, guid: a717f5a64a499b74b96e5ff65fd19c02, type: 3}
@@ -27901,14 +29161,14 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 94.805534, y: 0.5716529}
-      - {x: 98.07275, y: 11.026146}
+    - - {x: 269.3029, y: 3.4953828}
+      - {x: 269.45212, y: 10.77928}
       - {x: -42.192974, y: 11.217969}
       - {x: -42.339912, y: 3.3905602}
       - {x: -42.352337, y: -0.31345534}
       - {x: -43.626083, y: -9.206942}
-      - {x: 96.0888, y: -9.086963}
-      - {x: 96.22242, y: -5.380156}
+      - {x: 269.58875, y: -8.999143}
+      - {x: 269.52493, y: -2.3274531}
   m_UseDelaunayMesh: 1
 --- !u!4 &1855461991
 Transform:
@@ -27976,7 +29236,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 70.789764, y: -0.00000023841858}
+  m_Offset: {x: 70.789764, y: -0.6}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -28013,6 +29273,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1869761155}
   - component: {fileID: 1869761156}
+  - component: {fileID: 1869761157}
   m_Layer: 0
   m_Name: Rocks1-sand_0 (2)
   m_TagString: Untagged
@@ -28080,8 +29341,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5406014776303233925, guid: 79ab9b84020b24a48a8f956c10cec6b7, type: 3}
@@ -28094,6 +29355,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1869761157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1869761154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1870158075
 GameObject:
   m_ObjectHideFlags: 0
@@ -28336,8 +29617,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 983658281418421079, guid: 34c993eced8187f4bb2686859ce3a0c1, type: 3}
@@ -28959,6 +30240,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1952040540}
   - component: {fileID: 1952040541}
+  - component: {fileID: 1952040542}
   m_Layer: 0
   m_Name: grama1_0
   m_TagString: Untagged
@@ -29026,8 +30308,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7952710813121945684, guid: b33c65b0383d2284295c9a51f836bd69, type: 3}
@@ -29040,6 +30322,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1952040542
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1952040539}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &1956661838
 GameObject:
   m_ObjectHideFlags: 0
@@ -29625,6 +30927,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2002636348}
   - component: {fileID: 2002636349}
+  - component: {fileID: 2002636350}
   m_Layer: 0
   m_Name: arvoreMedia_0 (1)
   m_TagString: Untagged
@@ -29692,8 +30995,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -369870510613206880, guid: df54144eb41f7644eb87ad3b9ccaefe3, type: 3}
@@ -29706,6 +31009,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2002636350
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2002636347}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &2009555569
 GameObject:
   m_ObjectHideFlags: 0
@@ -29783,8 +31106,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4524635086017711708, guid: a717f5a64a499b74b96e5ff65fd19c02, type: 3}
@@ -29831,8 +31154,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -765.0951, y: -2.365}
-  m_SizeDelta: {x: 314.087, y: 278.692}
+  m_AnchoredPosition: {x: -765.0951, y: 0.0243}
+  m_SizeDelta: {x: 325.9455, y: 273.9133}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2034312312
 MonoBehaviour:
@@ -29882,6 +31205,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2036549404}
   - component: {fileID: 2036549405}
+  - component: {fileID: 2036549406}
   m_Layer: 0
   m_Name: pedra5_0 (7)
   m_TagString: Untagged
@@ -29949,8 +31273,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5971072214620574537, guid: 7a6e979f727666945ba89c03930a07f6, type: 3}
@@ -29963,6 +31287,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2036549406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2036549403}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &2043868256
 GameObject:
   m_ObjectHideFlags: 0
@@ -30092,8 +31436,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4057520390570792179, guid: 68b512fc6b1c0f14e8271261ce7a0664, type: 3}
@@ -30182,6 +31526,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2050500032}
   - component: {fileID: 2050500033}
+  - component: {fileID: 2050500034}
   m_Layer: 0
   m_Name: Rocks5-sand_0
   m_TagString: Untagged
@@ -30249,8 +31594,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4441609850707173172, guid: bbe1d75f369340c47a4f68a56f078c96, type: 3}
@@ -30263,6 +31608,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2050500034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2050500031}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &2059460141
 GameObject:
   m_ObjectHideFlags: 0
@@ -30273,6 +31638,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2059460142}
   - component: {fileID: 2059460143}
+  - component: {fileID: 2059460144}
   m_Layer: 0
   m_Name: vegetation9-sand_0
   m_TagString: Untagged
@@ -30340,8 +31706,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7815374874849999535, guid: 2848501fa832184458dd7177c1296ecc, type: 3}
@@ -30354,6 +31720,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2059460144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2059460141}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &2070506630
 GameObject:
   m_ObjectHideFlags: 0
@@ -30405,7 +31791,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 98.32912, y: -8.913386}
+  m_Offset: {x: 98.32912, y: -9.1}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -30509,8 +31895,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6329947522064455460, guid: 89e2ddcc60ad28f4e9e719566c791082, type: 3}
@@ -30533,6 +31919,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2074346734}
   - component: {fileID: 2074346735}
+  - component: {fileID: 2074346736}
   m_Layer: 0
   m_Name: pedra2_0 (1)
   m_TagString: Untagged
@@ -30600,8 +31987,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1043984691902091214, guid: bbe70538d379808468d30de629d33c00, type: 3}
@@ -30614,6 +32001,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2074346736
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2074346733}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &2090067938
 GameObject:
   m_ObjectHideFlags: 0
@@ -30702,6 +32109,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2092138853}
   - component: {fileID: 2092138854}
+  - component: {fileID: 2092138855}
   m_Layer: 0
   m_Name: Rocks6-sand_0 (1)
   m_TagString: Untagged
@@ -30769,8 +32177,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6002840898990675474, guid: 2297711b69922584d86c5a309d386c7f, type: 3}
@@ -30783,6 +32191,26 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2092138855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2092138852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World
 --- !u!1 &2097056409
 GameObject:
   m_ObjectHideFlags: 0
@@ -30860,8 +32288,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8921653749729292147, guid: 2107520104f15c64c90a63b8f53a8639, type: 3}
@@ -30951,8 +32379,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4057520390570792179, guid: 68b512fc6b1c0f14e8271261ce7a0664, type: 3}
@@ -31163,8 +32591,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7987176381548540627, guid: 5b88876c74197104d90b3e1bbd9472c5, type: 3}
@@ -31910,8 +33338,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1707285397
+  m_SortingLayer: -2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4524635086017711708, guid: a717f5a64a499b74b96e5ff65fd19c02, type: 3}

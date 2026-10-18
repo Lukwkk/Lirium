@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 8522194061800341114}
   - component: {fileID: 4533121982243992311}
   - component: {fileID: 3633792334303859833}
+  - component: {fileID: 1249404700182223248}
   m_Layer: 0
   m_Name: Item
   m_TagString: Untagged
@@ -79,8 +80,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 32585803
+  m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5741757894831314124, guid: bae38f2571647284faaeab0ac48281a4, type: 3}
@@ -106,7 +107,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WorldItem
   itemId: key_rusty
+  uniqueId: 
   playerTag: Player
+  salvarAoInteragir: 0
 --- !u!61 &3633792334303859833
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -153,3 +156,23 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.7198345, y: 0.7139462}
   m_EdgeRadius: 0
+--- !u!114 &1249404700182223248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7138326012241616143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf32722044099224d80f12bc438e2819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  anchorMode: 0
+  anchorTransform: {fileID: 0}
+  anchorCollider: {fileID: 0}
+  yOffset: 0
+  multiplier: 100
+  orderOffset: 0
+  updateEveryFrame: 0
+  expectedSortingLayer: World

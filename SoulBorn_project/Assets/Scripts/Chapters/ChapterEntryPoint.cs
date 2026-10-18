@@ -5,8 +5,10 @@ using UnityEngine;
 /// save ativo:
 ///
 ///   - SAVE NOVO (checkpointId ainda vazio) → posiciona o player no ponto
-///     de spawn deste capítulo e toca a introdução (placeholder por
-///     enquanto — é aqui que a cutscene entra quando estiver pronta).
+///     de spawn deste capítulo e marca o checkpoint inicial
+///     (TocarIntroducao → FinalizarIntroducao). O VÍDEO da cutscene NÃO toca
+///     aqui: ele toca antes, numa cena própria (CutsceneInicial), escolhida
+///     pelo NewGame.cs com a mesma regra (GameSaveManager.SaveAtualEhNovo).
 ///   - SAVE EM ANDAMENTO (já tem checkpointId) → pula a introdução e
 ///     reposiciona o player direto na posição salva (posX/posY).
 ///
@@ -19,12 +21,14 @@ using UnityEngine;
 ///    capítulo (ex: "SpawnInicial_Prologo") e arraste no campo
 ///    "Spawn Point".
 ///
-/// PLUGAR A CUTSCENE DEPOIS:
-/// Quando a cutscene estiver pronta, troque o conteúdo do método
-/// TocarIntroducao() (hoje só um placeholder) pelo que dispara sua cena/
-/// vídeo/Timeline de intro. Quando ela terminar, chame
-/// FinalizarIntroducao() — o resto do fluxo (liberar o player, marcar o
-/// checkpoint) já está pronto e não precisa mexer em mais nada.
+/// CUTSCENE EM VÍDEO (primeira entrada de um save novo):
+/// NewGame → [carregamento] → Cutscene_Inicial (CutsceneInicial.cs) →
+/// [carregamento] → GameplayGeneral (este script). Quando este Start roda, a
+/// cutscene (se houve) já passou. TocarIntroducao() continua liberando o jogo
+/// na hora, e FinalizarIntroducao() grava o checkpoint "entrada_capitulo" —
+/// é ISSO que faz a cutscene nunca mais tocar neste save (o save deixa de ser
+/// "novo"). Se um dia quiser uma introdução DENTRO da gameplay (player travado
+/// via IsPlayingIntro), é no TocarIntroducao() que ela entra.
 /// </summary>
 public class ChapterEntryPoint : MonoBehaviour
 {
@@ -94,7 +98,8 @@ public class ChapterEntryPoint : MonoBehaviour
             return;
         }
 
-        bool ehSaveNovo = string.IsNullOrEmpty(save.checkpointId);
+        // Mesma regra que o NewGame usou pra decidir se passava pela cutscene.
+        bool ehSaveNovo = GameSaveManager.Instance.SaveAtualEhNovo;
 
         // Congela a resposta AQUI, antes do placeholder de introdução (linhas
         // abaixo) ter qualquer chance de marcar o checkpoint.
@@ -122,14 +127,12 @@ public class ChapterEntryPoint : MonoBehaviour
     }
 
     /// <summary>
-    /// PLACEHOLDER — ainda não tem cutscene. Por enquanto libera o jogo na hora.
-    /// Quando a cutscene existir, troque o conteúdo daqui (tocar vídeo/Timeline/
-    /// sequência de imagens) e chame FinalizarIntroducao() quando ela acabar,
-    /// em vez de chamar direto como está agora.
+    /// Libera o jogo na hora e grava o checkpoint inicial. A cutscene em vídeo NÃO
+    /// passa por aqui — ela toca na cena Cutscene_Inicial, antes desta cena carregar
+    /// (ver comentário da classe). Só mexa aqui se quiser uma introdução in-game.
     /// </summary>
     private void TocarIntroducao()
     {
-        // TODO: substituir esta linha pelo disparo da cutscene de verdade.
         FinalizarIntroducao();
     }
 

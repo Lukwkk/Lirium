@@ -38,6 +38,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Menu/SettingsOptions/Video.unity
     guid: ccfc431780ecf3e469e803a5078f0adb
+  - enabled: 1
+    path: Assets/Scenes/Cutscene_Inicial.unity
+    guid: 5f701e65e6db4c94fbe2fb75b3d96c52
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

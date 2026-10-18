@@ -48,6 +48,12 @@ public class FadeScene : MonoBehaviour
     private bool carregando = false;
     private bool telaCompletaAtiva = false;
 
+    /// <summary>Verdadeiro durante TODA a troca de cena: fade pra preto, carregamento, ativação
+    /// da cena e fade de volta. Fica false só quando a tela de carregamento sumiu de vez.
+    /// Use pra esperar a transição terminar antes de começar algo na cena nova (ex: o vídeo
+    /// da CutsceneInicial) — CarregarCena() ignora pedidos feitos enquanto isto é true.</summary>
+    public bool EstaCarregando => carregando;
+
     void Awake()
     {
         if (Instance != null && Instance != this)

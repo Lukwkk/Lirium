@@ -75,6 +75,12 @@ public class NewGame : MonoBehaviour
     [Header("Cena de gameplay carregada ao continuar/criar um save")]
     public string nomeCenaGameplay = "GameplayGeneral";
 
+    [Header("Cutscene inicial (só na primeira entrada de um save novo)")]
+    [Tooltip("Cena em vídeo que toca ENTRE o menu e a gameplay, só quando o save é novo " +
+        "(GameSaveManager.SaveAtualEhNovo). Precisa estar no Build Settings. " +
+        "Deixe vazio pra desligar a cutscene e ir direto pra gameplay.")]
+    public string nomeCenaCutscene = "Cutscene_Inicial";
+
     private string SavePath(int slot) =>
         Application.persistentDataPath + $"/save_slot{slot}.json";
 
@@ -143,8 +149,9 @@ public class NewGame : MonoBehaviour
         if (GameSaveManager.Instance != null)
             GameSaveManager.Instance.SetCurrentSave(slot, novoSave);
 
-        // Save novo entra direto na gameplay — o ChapterEntryPoint (na cena de
-        // gameplay) detecta que checkpointId está vazio e leva pro spawn inicial.
+        // Save novo: EntrarNaGameplay() passa pela cutscene antes da gameplay. Já na
+        // gameplay, o ChapterEntryPoint detecta que checkpointId está vazio e leva pro
+        // spawn inicial.
         EntrarNaGameplay();
     }
 
@@ -184,11 +191,28 @@ public class NewGame : MonoBehaviour
 
     private void EntrarNaGameplay()
     {
+        string destino = nomeCenaGameplay;
+
+        // PRIMEIRA entrada de um save NOVO -> passa pela cutscene antes da gameplay:
+        //   [carregamento] -> cutscene -> [carregamento] -> gameplay.
+        // A regra de "save novo" é a MESMA do ChapterEntryPoint (GameSaveManager.SaveAtualEhNovo),
+        // não uma checagem paralela. Save existente (ou 2ª entrada do mesmo save, que já tem
+        // checkpoint) vai direto pro carregamento normal da gameplay.
+        bool primeiraEntrada = GameSaveManager.Instance != null && GameSaveManager.Instance.SaveAtualEhNovo;
+
+        if (primeiraEntrada && !string.IsNullOrEmpty(nomeCenaCutscene))
+        {
+            if (Application.CanStreamedLevelBeLoaded(nomeCenaCutscene))
+                destino = nomeCenaCutscene;
+            else
+                Debug.LogWarning($"[NewGame] Save novo, mas a cena de cutscene '{nomeCenaCutscene}' não está no Build Settings — indo direto pra gameplay. (File > Build Profiles > Scene List > adicione a cena.)");
+        }
+
         // "true" = usa a tela de carregamento completa (barra/spinner/texto),
         // porque aqui é entrando num save novo ou continuando um existente.
         if (FadeScene.Instance != null)
-            FadeScene.Instance.CarregarCena(nomeCenaGameplay, true);
+            FadeScene.Instance.CarregarCena(destino, true);
         else
-            SceneManager.LoadScene(nomeCenaGameplay);
+            SceneManager.LoadScene(destino);
     }
 }

@@ -98,7 +98,11 @@ public class WorldItem : MonoBehaviour
         // Destroy(gameObject);
 
         if (DialogueManager.Instance != null)
-            DialogueManager.Instance.ShowSystemMessage($"Você pegou: {data.name}");
+        {
+            // Mesmo ícone que o inventário usa: Resources/Sprites/items/{itemId}.png
+            Sprite icon = ItemIconLoader.GetSprite(itemId);
+            DialogueManager.Instance.ShowSystemMessage($"Você pegou: {data.name}", icon: icon);
+        }
 
         // Marca como coletado (em memória) pra este item nunca mais reaparecer no mundo.
         if (GameSaveManager.Instance != null)

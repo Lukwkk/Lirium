@@ -153,6 +153,8 @@ MonoBehaviour:
   videoPlayer: {fileID: 363533145}
   cenaDestino: {fileID: 102900000, guid: 1cfe492bba5f7ce4fa43c8b086c5b584, type: 3}
   nomeDaCena: StartMenu
+  duracaoFadeOut: 1
+  duracaoFadeIn: 1
 --- !u!328 &363533145
 VideoPlayer:
   m_ObjectHideFlags: 0
@@ -161,7 +163,7 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 363533143}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: b5c1d82c065441c469157529be9767b7, type: 3}
+  m_VideoClip: {fileID: 32900000, guid: 2326f9f73e22a904b80978332dd06b3a, type: 3}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 1391559920}
@@ -175,12 +177,14 @@ VideoPlayer:
   m_TimeUpdateMode: 1
   m_PlaybackSpeed: 1
   m_AudioOutputMode: 2
-  m_TargetAudioSources: []
-  m_DirectAudioVolumes: []
+  m_TargetAudioSources:
+  - {fileID: 0}
+  m_DirectAudioVolumes:
+  - 1
   m_Url: 
-  m_EnabledAudioTracks: 
-  m_DirectAudioMutes: 
-  m_ControlledAudioTrackCount: 0
+  m_EnabledAudioTracks: 01
+  m_DirectAudioMutes: 00
+  m_ControlledAudioTrackCount: 1
   m_PlayOnAwake: 1
   m_SkipOnDrop: 1
   m_Looping: 0
@@ -647,6 +651,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AudioManager
       objectReference: {fileID: 0}
+    - target: {fileID: 2634180391538861418, guid: 186ca34013c155b42a817239202e509c, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: a71adf9562ec56646ac3e11142679b56, type: 3}
     - target: {fileID: 7521631879999207655, guid: 186ca34013c155b42a817239202e509c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.0669
