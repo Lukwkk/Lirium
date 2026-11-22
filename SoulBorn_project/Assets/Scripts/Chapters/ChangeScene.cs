@@ -2,19 +2,35 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
 
 public class PortaTrocaCena : MonoBehaviour
 {
-    [Header("Cena")]
-    public string nomeDaCena = "NomeDaProximaCena";
+#if UNITY_EDITOR
+    [Header("Cena (arraste aqui)")]
+    public SceneAsset cena;   // arraste a cena do Project para este campo
+#endif
+
+    [SerializeField, HideInInspector]
+    private string nomeDaCena;   // preenchido automaticamente
 
     [Header("Animação da porta (opcional)")]
-    public SpriteRenderer spriteRenderer;   // o SpriteRenderer da porta
-    public Sprite[] framesDaPorta;          // porta_1 até porta_6, em ordem
+    public SpriteRenderer spriteRenderer;
+    public Sprite[] framesDaPorta;
     public float tempoPorFrame = 0.1f;
 
     private bool jogadorPerto = false;
     private bool abrindo = false;
+
+#if UNITY_EDITOR
+    // Roda no Editor sempre que você muda algo no Inspector
+    void OnValidate()
+    {
+        nomeDaCena = cena != null ? cena.name : "";
+    }
+#endif
 
     void Update()
     {
