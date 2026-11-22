@@ -24,17 +24,29 @@ using UnityEngine;
 /// CUTSCENE EM VÍDEO (primeira entrada de um save novo):
 /// NewGame → [carregamento] → Cutscene_Inicial (CutsceneInicial.cs) →
 /// [carregamento] → GameplayGeneral (este script). Quando este Start roda, a
-/// cutscene (se houve) já passou. TocarIntroducao() continua liberando o jogo
-/// na hora, e FinalizarIntroducao() grava o checkpoint "entrada_capitulo" —
-/// é ISSO que faz a cutscene nunca mais tocar neste save (o save deixa de ser
-/// "novo"). Se um dia quiser uma introdução DENTRO da gameplay (player travado
-/// via IsPlayingIntro), é no TocarIntroducao() que ela entra.
+/// cutscene (se houve) já passou. Em seguida vem a introdução DENTRO da gameplay:
+/// TocarIntroducao() manda o PlayerWakeUp deitar a personagem (caída) — ela só
+/// levanta quando o jogador apertar uma tecla de movimento — e o controle fica
+/// travado (IsPlayingIntro) até o fim do levantar. FinalizarIntroducao() grava o
+/// checkpoint "entrada_capitulo" NO MESMO FRAME, sem esperar o levantar — é ISSO
+/// que faz a cutscene (e a caída) nunca mais tocarem neste save (o save deixa de
+/// ser "novo"), mesmo que o jogador saia do jogo no meio da animação.
 /// </summary>
 public class ChapterEntryPoint : MonoBehaviour
 {
-    /// <summary>Verdadeiro enquanto a introdução (cutscene/placeholder) está tocando.
-    /// Outros scripts (ex: PlayerMovement) podem checar isso pra travar o controle do player.</summary>
-    public static bool IsPlayingIntro { get; private set; }
+    // Só fica verdadeiro entre o início de TocarIntroducao e o FinalizarIntroducao (mesmo frame).
+    private static bool _introTocando;
+
+    /// <summary>
+    /// Verdadeiro enquanto a introdução está tocando — o controle do player fica travado.
+    /// Cobre (a) o instante em que a introdução é disparada e (b) todo o tempo em que a
+    /// personagem está CAÍDA ou LEVANTANDO (PlayerWakeUp). Quem lê isso (PlayerMovement,
+    /// PlayerAnimation, HintBoxController, InteractableZone, PlayerInteraction...) não precisa
+    /// saber de nada disso: continua checando só esta propriedade. Como (b) vem da instância do
+    /// PlayerWakeUp, ela some junto com a cena — não sobra "travado" de uma sessão anterior.
+    /// </summary>
+    public static bool IsPlayingIntro =>
+        _introTocando || (PlayerWakeUp.Instance != null && PlayerWakeUp.Instance.EstaAtivo);
 
     /// <summary>
     /// Verdadeiro se, quando esta cena carregou, o save AINDA não tinha checkpoint
@@ -110,7 +122,7 @@ public class ChapterEntryPoint : MonoBehaviour
             Vector2 destino = spawnPoint != null ? (Vector2)spawnPoint.position : Vector2.zero;
             Debug.Log($"[ChapterEntryPoint] Save novo — reposicionando player em {destino} (spawnPoint={(spawnPoint != null ? spawnPoint.name : "NULO")}).");
             PosicionarPlayer(destino);
-            IsPlayingIntro = true;
+            _introTocando = true;
             TocarIntroducao();
         }
         else
@@ -127,20 +139,32 @@ public class ChapterEntryPoint : MonoBehaviour
     }
 
     /// <summary>
-    /// Libera o jogo na hora e grava o checkpoint inicial. A cutscene em vídeo NÃO
-    /// passa por aqui — ela toca na cena Cutscene_Inicial, antes desta cena carregar
-    /// (ver comentário da classe). Só mexa aqui se quiser uma introdução in-game.
+    /// Introdução dentro da gameplay: deita a personagem (PlayerWakeUp) e grava o
+    /// checkpoint inicial. A cutscene em vídeo NÃO passa por aqui — ela toca na cena
+    /// Cutscene_Inicial, antes desta cena carregar (ver comentário da classe).
     /// </summary>
     private void TocarIntroducao()
     {
+        // A personagem fica CAÍDA até o jogador apertar uma tecla de movimento e depois toca o
+        // levantar; o PlayerWakeUp segura o controle travado (IsPlayingIntro) até o fim. Se ele não
+        // estiver no Player (ou o Animator não tiver os estados), o jogo segue como antes: em pé.
+        if (PlayerWakeUp.Instance != null)
+            PlayerWakeUp.Instance.IniciarCaida();
+        else
+            Debug.LogWarning("[ChapterEntryPoint] PlayerWakeUp não encontrado no Player — a personagem entra em pé, sem caída/levantar. (Add Component > PlayerWakeUp no GameObject 'Player'.)");
+
+        // O checkpoint continua sendo gravado AGORA, no mesmo frame de sempre — sem esperar o
+        // levantar. É ele que faz o save deixar de ser "novo": se o jogador sair do jogo durante a
+        // caída ou o levantar, ao voltar o save já é "existente" (sem cutscene, sem caída).
         FinalizarIntroducao();
     }
 
-    /// <summary>Chame isso manualmente quando a cutscene de verdade terminar
-    /// (ex: no último frame de um Timeline, ou no evento de fim de um vídeo).</summary>
+    /// <summary>Marca a introdução como vista: encerra a fase "introdução disparada" e grava o
+    /// checkpoint inicial. Quem segura o controle travado depois disso (caída/levantar) é o
+    /// PlayerWakeUp, via IsPlayingIntro.</summary>
     public void FinalizarIntroducao()
     {
-        IsPlayingIntro = false;
+        _introTocando = false;
 
         // Marca que a introdução já foi vista, pra nunca mais tocar de novo neste save.
         if (GameSaveManager.Instance != null && spawnPoint != null)

@@ -54,6 +54,9 @@ public class InteractableZone : MonoBehaviour
 
     private void Update()
     {
+        // Sem interagir com nada enquanto a personagem está caída/levantando (introdução do capítulo).
+        if (ChapterEntryPoint.IsPlayingIntro) return;
+
         if (!playerInside || interactable == null) return;
         if (!interactable.CanInteract) return;
 

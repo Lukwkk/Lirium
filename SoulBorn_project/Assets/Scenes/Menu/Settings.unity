@@ -631,6 +631,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BotaoCena
   cenaDestino: {fileID: 102900000, guid: 379ad4b9ba20ab24bb5a1fba949d0fc6, type: 3}
   nomeCena: Language
+  usarTelaDeCarregamento: 0
 --- !u!114 &736154388
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -907,6 +908,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BotaoCena
   cenaDestino: {fileID: 102900000, guid: ccfc431780ecf3e469e803a5078f0adb, type: 3}
   nomeCena: Video
+  usarTelaDeCarregamento: 0
 --- !u!114 &825320413
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1131,7 +1133,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5648e45388a61c441be7081e8507dad8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FadeScene
-  duracao: 0.5
+  grupoTela: {fileID: 0}
+  elementosDeCarregamento: {fileID: 0}
+  barraProgresso: {fileID: 0}
+  textoProgresso: {fileID: 0}
+  spinner: {fileID: 0}
+  duracaoFade: 0.35
+  tempoMinimoTelaCarregamento: 1
+  velocidadeSpinner: 200
 --- !u!4 &1474916490
 Transform:
   m_ObjectHideFlags: 0
@@ -1358,6 +1367,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BotaoCena
   cenaDestino: {fileID: 102900000, guid: 1cfe492bba5f7ce4fa43c8b086c5b584, type: 3}
   nomeCena: StartMenu
+  usarTelaDeCarregamento: 0
 --- !u!114 &1475982929
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1594,6 +1604,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BotaoCena
   cenaDestino: {fileID: 102900000, guid: 312be37a1bb38904e8c876298b14b1db, type: 3}
   nomeCena: OptionCK
+  usarTelaDeCarregamento: 0
 --- !u!114 &1611651811
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1830,6 +1841,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BotaoCena
   cenaDestino: {fileID: 102900000, guid: 959094d9a4a70cd43a864122fdf5aee1, type: 3}
   nomeCena: Audio
+  usarTelaDeCarregamento: 0
 --- !u!114 &1655273887
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1903,11 +1915,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
-  m_ScreenMatchMode: 0
+  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96

@@ -1,6 +1,9 @@
-﻿using UnityEngine;
+﻿using System.Collections.Generic;
+using UnityEngine;
 using TMPro;
 
+// Obs.: o ARQUIVO se chama Settingmanager.cs e a CLASSE OptionsManager (já era assim). Não renomeie
+// o arquivo aqui: o .meta (GUID) é o que liga este script aos objetos das cenas.
 public class OptionsManager : MonoBehaviour
 {
     [Header("Textos que mostram o valor atual")]
@@ -11,7 +14,7 @@ public class OptionsManager : MonoBehaviour
     [Header("Overlay de Brilho (opcional)")]
     public UnityEngine.UI.Graphic brightnessOverlay;
 
-    private readonly string[] resolutionOptions = { "1280x720", "1920x1080", "2560x1440", "3840x2160" };
+    // Mesma ordem de DisplaySettingsManager.ScreenModes (0 Janela, 1 Sem Borda, 2 Tela Cheia).
     private readonly (FullScreenMode mode, string label)[] screenOptions =
     {
         (FullScreenMode.Windowed,            "Janela"),
@@ -21,24 +24,25 @@ public class OptionsManager : MonoBehaviour
     private readonly string[] brightnessOptions = { "20%", "40%", "60%", "80%", "100%" };
     private readonly float[] brightnessAlphas = { 0.80f, 0.60f, 0.40f, 0.20f, 0.00f };
 
+    // A lista de resoluções NÃO é mais fixa: vem do DisplaySettingsManager e só tem tamanhos que
+    // cabem no monitor (em tela cheia, também só os que têm a proporção dele).
+    private List<Vector2Int> resolutions = new List<Vector2Int>();
     private int resIndex;
     private int screenIndex;
     private int brightIndex;
 
     void Start()
     {
-        // Carrega do config.rpgsave em vez de PlayerPrefs
-        SettingsData data = ConfigFileManager.Current;
-        resIndex = data.resIndex;
-        screenIndex = data.screenIndex;
-        brightIndex = data.brightIndex;
+        // Já foi aplicado no início do jogo pelo DisplayRuntime; aqui é só garantia (não faz nada se já rodou).
+        DisplaySettingsManager.ApplyAtStartup();
 
+        SettingsData data = ConfigFileManager.Current;
+        screenIndex = Mathf.Clamp(data.screenIndex, 0, screenOptions.Length - 1);
+        brightIndex = Mathf.Clamp(data.brightIndex, 0, brightnessOptions.Length - 1);
+
+        RebuildResolutions();
         RefreshTexts();
         RefreshBrightness();
-
-        // Aplica de fato a resolução/tela salva
-        var parts = resolutionOptions[resIndex].Split('x');
-        Screen.SetResolution(int.Parse(parts[0]), int.Parse(parts[1]), screenOptions[screenIndex].mode);
     }
 
     public void ResolutionNext() => ChangeRes(+1);
@@ -48,24 +52,31 @@ public class OptionsManager : MonoBehaviour
     public void BrightnessNext() => ChangeBright(+1);
     public void BrightnessPrevious() => ChangeBright(-1);
 
+    void RebuildResolutions()
+    {
+        resolutions = DisplaySettingsManager.GetAvailableResolutions(screenOptions[screenIndex].mode);
+        resIndex = DisplaySettingsManager.IndexOfClosest(resolutions, DisplaySettingsManager.CurrentResolution);
+    }
+
     void ChangeRes(int dir)
     {
-        resIndex = (resIndex + dir + resolutionOptions.Length) % resolutionOptions.Length;
-        ResolutionActual.text = resolutionOptions[resIndex];
-        var parts = resolutionOptions[resIndex].Split('x');
-        Screen.SetResolution(int.Parse(parts[0]), int.Parse(parts[1]), screenOptions[screenIndex].mode);
+        if (resolutions.Count == 0) return;
 
-        ConfigFileManager.Current.resIndex = resIndex;
+        resIndex = (resIndex + dir + resolutions.Count) % resolutions.Count;
+        DisplaySettingsManager.SetResolution(resolutions[resIndex]);
+
+        RefreshTexts();
         ConfigFileManager.Save();
     }
 
     void ChangeScreen(int dir)
     {
         screenIndex = (screenIndex + dir + screenOptions.Length) % screenOptions.Length;
-        ScreenActual.text = screenOptions[screenIndex].label;
-        Screen.fullScreenMode = screenOptions[screenIndex].mode;
+        DisplaySettingsManager.SetMode(screenOptions[screenIndex].mode);
 
-        ConfigFileManager.Current.screenIndex = screenIndex;
+        // A lista muda com o modo (Janela x tela cheia), e a resolução pode ter sido corrigida.
+        RebuildResolutions();
+        RefreshTexts();
         ConfigFileManager.Save();
     }
 
@@ -89,8 +100,13 @@ public class OptionsManager : MonoBehaviour
 
     void RefreshTexts()
     {
-        ResolutionActual.text = resolutionOptions[resIndex];
-        ScreenActual.text = screenOptions[screenIndex].label;
-        BrightActual.text = brightnessOptions[brightIndex];
+        if (ResolutionActual != null && resolutions.Count > 0)
+        {
+            Vector2Int r = resolutions[Mathf.Clamp(resIndex, 0, resolutions.Count - 1)];
+            ResolutionActual.text = r.x + "x" + r.y;
+        }
+
+        if (ScreenActual != null) ScreenActual.text = screenOptions[screenIndex].label;
+        if (BrightActual != null) BrightActual.text = brightnessOptions[brightIndex];
     }
 }

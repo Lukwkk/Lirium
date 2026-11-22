@@ -8,9 +8,16 @@ using UnityEngine;
 [Serializable]
 public class SettingsData
 {
+    // resIndex é LEGADO (índice da lista fixa antiga 1280x720/1920x1080/2560x1440/3840x2160).
+    // Só é lido em configs antigas; a resolução de verdade agora é resWidth x resHeight.
     public int resIndex = 1;
     public int screenIndex = 2;
     public int brightIndex = 4;
+
+    // Vídeo v1: tamanho real escolhido/validado pelo DisplaySettingsManager (0 = ainda não definido).
+    public int resWidth = 0;
+    public int resHeight = 0;
+    public int displayVersion = 0;
 
     public float generalVolume = 1f;
     public float musicVolume = 1f;
@@ -28,6 +35,9 @@ public static class ConfigFileManager
     private static string FilePath => Path.Combine(Application.persistentDataPath, FileName);
 
     private static SettingsData _cache;
+
+    /// <summary>True se existia um config.rpgsave quando o jogo carregou. False = primeira execução (ou arquivo ilegível).</summary>
+    public static bool LoadedFromExistingFile { get; private set; }
 
     /// <summary>Config atual em memória (carrega do arquivo se ainda não carregou).</summary>
     public static SettingsData Current
@@ -53,12 +63,23 @@ public static class ConfigFileManager
         if (!File.Exists(FilePath))
         {
             Debug.Log("[ConfigFileManager] Nenhum config.rpgsave encontrado, usando padrão.");
+            LoadedFromExistingFile = false;
             _cache = new SettingsData();
             return _cache;
         }
 
         string json = File.ReadAllText(FilePath);
         _cache = JsonUtility.FromJson<SettingsData>(json);
+
+        if (_cache == null)
+        {
+            // Arquivo vazio/corrompido: trata como primeira execução em vez de dar NullReference.
+            LoadedFromExistingFile = false;
+            _cache = new SettingsData();
+            return _cache;
+        }
+
+        LoadedFromExistingFile = true;
         return _cache;
     }
 

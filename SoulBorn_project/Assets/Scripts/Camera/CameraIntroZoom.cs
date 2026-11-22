@@ -48,6 +48,10 @@ public class CameraIntroZoom : MonoBehaviour
     [Tooltip("Ajuste fino (em unidades do mundo). Empurra o enquadramento pra cima o tempo todo, além da trava.")]
     public float bottomEdgeMargin = 0f;
 
+    [Header("Proporção da tela")]
+    [Tooltip("Se marcado, o zoom máximo também respeita a LARGURA do mapa (Confiner2D) na proporção atual da tela. Evita mostrar área fora do mapa em telas muito largas ou em mapas estreitos. No mapa atual (bem largo) não muda nada.")]
+    public bool fitMapWidth = true;
+
     [Header("Suavização")]
     [Tooltip("Quão rápido a câmera acompanha o zoom alvo. Maior = mais rápido.")]
     public float smoothSpeed = 2f;
@@ -159,7 +163,30 @@ public class CameraIntroZoom : MonoBehaviour
         float availableHeight = _boundingShape.bounds.max.y - _lockedBottomY;
         float maxSize = availableHeight / 2f;
 
+        // Largura visível = 2 × size × aspecto. Se o mapa for mais estreito que isso, limita o size.
+        if (fitMapWidth)
+        {
+            float aspect = GetCurrentAspect();
+            if (aspect > 0.01f)
+            {
+                float availableWidth = _boundingShape.bounds.size.x;
+                maxSize = Mathf.Min(maxSize, availableWidth / (2f * aspect));
+            }
+        }
+
         return Mathf.Min(desiredSize, maxSize);
+    }
+
+    /// <summary>
+    /// Proporção REAL da área onde o jogo é desenhado (já considera as barras do letterbox,
+    /// porque vem da própria câmera). Se não achar câmera, usa a tela.
+    /// </summary>
+    private float GetCurrentAspect()
+    {
+        Camera cam = Camera.main;
+        if (cam != null && cam.aspect > 0.01f) return cam.aspect;
+
+        return Screen.height > 0 ? (float)Screen.width / Screen.height : 16f / 9f;
     }
 
     /// <summary>

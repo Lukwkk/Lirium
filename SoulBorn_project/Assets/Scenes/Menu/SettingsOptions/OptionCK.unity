@@ -706,6 +706,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BotaoCena
   cenaDestino: {fileID: 102900000, guid: b376b0107690d264399beded7970087d, type: 3}
   nomeCena: Control
+  usarTelaDeCarregamento: 0
 --- !u!114 &825320414
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -775,7 +776,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5648e45388a61c441be7081e8507dad8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FadeScene
-  duracao: 0.5
+  grupoTela: {fileID: 0}
+  elementosDeCarregamento: {fileID: 0}
+  barraProgresso: {fileID: 0}
+  textoProgresso: {fileID: 0}
+  spinner: {fileID: 0}
+  duracaoFade: 0.35
+  tempoMinimoTelaCarregamento: 1
+  velocidadeSpinner: 200
 --- !u!1 &886814909
 GameObject:
   m_ObjectHideFlags: 0
@@ -986,6 +994,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BotaoCena
   cenaDestino: {fileID: 102900000, guid: 74e0665b322c62844b499617532b8d71, type: 3}
   nomeCena: Keyboard
+  usarTelaDeCarregamento: 0
 --- !u!114 &886814916
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1202,6 +1211,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BotaoCena
   cenaDestino: {fileID: 102900000, guid: c71d9816ff41e154b85debf856b8e113, type: 3}
   nomeCena: Settings
+  usarTelaDeCarregamento: 0
 --- !u!222 &1114596194
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1453,11 +1463,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
-  m_ScreenMatchMode: 0
+  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96

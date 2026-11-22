@@ -17,6 +17,9 @@ public class PlayerInteraction : MonoBehaviour
 
     private void Update()
     {
+        // Sem pegar itens enquanto a personagem está caída/levantando (introdução do capítulo).
+        if (ChapterEntryPoint.IsPlayingIntro) return;
+
         if (nearbyItem == null) return;
 
         if (InteractPressed())
