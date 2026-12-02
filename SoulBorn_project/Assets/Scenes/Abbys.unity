@@ -3480,8 +3480,8 @@ Transform:
   m_GameObject: {fileID: 503874665}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 10.6, y: 2.3, z: 0}
-  m_LocalScale: {x: 8.406537, y: 7.898003, z: 6.4473495}
+  m_LocalPosition: {x: 8.0699, y: 2.2234, z: 0}
+  m_LocalScale: {x: 7.3061213, y: 7.164279, z: 6.4473495}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 665961568}
@@ -3689,7 +3689,7 @@ Transform:
   m_GameObject: {fileID: 533913158}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.6, y: 3.98, z: -1.3699999}
+  m_LocalPosition: {x: 8.0699, y: 3.9034, z: -1.3699999}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3759,7 +3759,7 @@ MonoBehaviour:
     CustomLookAtTarget: 0
   Lens:
     FieldOfView: 40
-    OrthographicSize: 10
+    OrthographicSize: 8
     NearClipPlane: 0.1
     FarClipPlane: 5000
     Dutch: 0
@@ -14366,7 +14366,7 @@ Transform:
   m_GameObject: {fileID: 1935990537}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.1703441, y: 8.46565, z: -1.3699999}
+  m_LocalPosition: {x: 7.977313, y: 6.77658, z: -1.3699999}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14491,7 +14491,7 @@ Camera:
   far clip plane: 5000
   field of view: 40
   orthographic: 1
-  orthographic size: 10
+  orthographic size: 8
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2

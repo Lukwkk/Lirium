@@ -30080,6 +30080,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1811955390}
   - component: {fileID: 1811955389}
+  - component: {fileID: 1811955394}
   - component: {fileID: 1811955393}
   - component: {fileID: 1811955391}
   - component: {fileID: 1811955392}
@@ -30237,7 +30238,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1811955386}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: df5d6c8219f36ed4ca0a9a1392ffb4d6, type: 3}
   m_Name: 
@@ -30249,6 +30250,23 @@ MonoBehaviour:
   exigeTecla: 1
   tagDoPlayer: Player
   cooldown: 0.5
+--- !u!114 &1811955394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1811955386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d08ec942b08100642bfbaf75f043b7bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PortaTrocaCena
+  cena: {fileID: 102900000, guid: 49d7c7cfc6a7b714288fbc9459863eab, type: 3}
+  nomeDaCena: Abbys
+  spriteRenderer: {fileID: 0}
+  framesDaPorta: []
+  tempoPorFrame: 0.1
 --- !u!1 &1819082866
 GameObject:
   m_ObjectHideFlags: 0
