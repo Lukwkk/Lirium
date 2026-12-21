@@ -1,11 +1,11 @@
 {
   "items":[
     {
-      "id": "key_rusty",
+      "id": "vegetation4-sand",
       "type": "item",
       "chapter": 1,
-      "name": "Chave Enferrujada",
-      "description": "Uma chave velha. Parece abrir algo próximo daqui."
+      "name": "Galho podre",
+      "description": "Uma galho podre que caio de uma arvore."
     }
   ],
   "documents":[

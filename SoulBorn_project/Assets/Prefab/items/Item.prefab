@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0.2717, y: -0.1887, z: 0}
-  m_LocalScale: {x: 2.4732287, y: 2.4223197, z: 1}
+  m_LocalScale: {x: 0.36366045, y: 0.35617486, z: 0.14703874}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -84,7 +84,7 @@ SpriteRenderer:
   m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5741757894831314124, guid: bae38f2571647284faaeab0ac48281a4, type: 3}
+  m_Sprite: {fileID: 9116864488172480792, guid: f6c7bd452e2967541be509cf4c1facc4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -148,7 +148,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.62, y: 0.62}
+    oldSize: {x: 1.6, y: 4.55}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0

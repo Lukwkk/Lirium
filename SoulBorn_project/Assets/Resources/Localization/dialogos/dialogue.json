@@ -1,4 +1,3 @@
-
 {
 "dialogue": {
     "prologo": {
@@ -16,7 +15,7 @@
             },
             "fala02":{
                 "speaker": "dym",
-                "portrait": "happy",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "dym",
                 "text":{
@@ -39,7 +38,7 @@
             },
             "fala04":{
                 "speaker": "alma",
-                "portrait": "confused",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "alma",
                 "text":{
@@ -50,8 +49,8 @@
             },
             "fala05":{
                 "speaker": "alma",
-                "portrait": "confused",
-                "prtnumber": "2",
+                "portrait": "default",
+                "prtnumber": "1",
                 "voice": "alma",
                 "text":{
                     "pt": "Por que ele fez isso?",
@@ -73,7 +72,7 @@
             "fala07":{
                 "speaker": "dym",
                 "portrait": "default",
-                "prtnumber": "2",
+                "prtnumber": "1",
                 "voice": "dym",
                 "text":{
                     "pt": "Eu almejava saber o que era essa corrente que corta o céu, então pedi a ela que entrasse, e acabou esbarrando-se contigo.",
@@ -83,7 +82,7 @@
             },
             "fala08":{
                 "speaker": "dym",
-                "portrait": "happy",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "dym",
                 "text":{
@@ -94,7 +93,7 @@
             },
             "fala09":{
                 "speaker": "dym",
-                "portrait": "confused",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "dym",
                 "text":{
@@ -105,8 +104,8 @@
             },
             "fala10":{
                 "speaker": "dym",
-                "portrait": "happy",
-                "prtnumber": "2",
+                "portrait": "default",
+                "prtnumber": "1",
                 "voice": "dym",
                 "text":{
                     "pt": "Seria uma grande descoberta para mim, há tempos que cobiço essa resposta.",
@@ -127,7 +126,7 @@
             },
             "fala12":{
                 "speaker": "alma",
-                "portrait": "confused",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "alma",
                 "text":{
@@ -139,7 +138,7 @@
             "fala13":{
                 "speaker": "alma",
                 "portrait": "default",
-                "prtnumber": "2",
+                "prtnumber": "1",
                 "voice": "alma",
                 "text":{
                     "pt": "E essa corrente é a porta da morte e da vida",
@@ -149,8 +148,8 @@
             },
             "fala14":{
                 "speaker": "alma",
-                "portrait": "confused",
-                "prtnumber": "2",
+                "portrait": "default",
+                "prtnumber": "1",
                 "voice": "alma",
                 "text":{
                     "pt": "(como eu sei disso?)",
@@ -171,7 +170,7 @@
             },
             "fala16":{
                 "speaker": "alma",
-                "portrait": "confused",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "alma",
                 "text":{
@@ -183,7 +182,7 @@
             "fala17":{
                 "speaker": "alma",
                 "portrait": "default",
-                "prtnumber": "2",
+                "prtnumber": "1",
                 "voice": "alma",
                 "text":{
                     "pt": "Sei lá, é que eu não lembro de nada, mas eu sei que aquilo é a corrente da vida",
@@ -193,7 +192,7 @@
             },
             "fala18":{
                 "speaker": "alma",
-                "portrait": "confused",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "alma",
                 "text":{
@@ -204,8 +203,8 @@
             },
             "fala19":{
                 "speaker": "alma",
-                "portrait": "happy",
-                "prtnumber": "2",
+                "portrait": "default",
+                "prtnumber": "1",
                 "voice": "alma",
                 "text":{
                     "pt": "Então...ehhh... obrigada pela conversa, mas melhor eu ir indo. Adeus, homem e baleia esquisita... (é literalmente uma baleia...)",
@@ -218,7 +217,7 @@
             "fala01":{
                 "speaker": "dym",
                 "portrait": "default",
-                "prtnumber": "2",
+                "prtnumber": "1",
                 "voice": "dym",
                 "text":{
                     "pt": "Espere um pouco mais, e esta sua cicatriz",
@@ -228,7 +227,7 @@
             },
             "fala02":{
                 "speaker": "dym",
-                "portrait": "happy",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "dym",
                 "text":{
@@ -239,7 +238,7 @@
             },
             "fala03":{
                 "speaker": "alma",
-                "portrait": "confused",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "alma",
                 "text":{
@@ -250,7 +249,7 @@
             },
             "fala04":{
                 "speaker": "alma",
-                "portrait": "sad",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "alma",
                 "text":{
@@ -261,8 +260,8 @@
             },
             "fala05":{
                 "speaker": "alma",
-                "portrait": "angry",
-                "prtnumber": "2",
+                "portrait": "default",
+                "prtnumber": "1",
                 "voice": "alma",
                 "text":{
                     "pt": "Ai...Só de pensar no passado já sinto uma pontada no peito.",
@@ -294,8 +293,8 @@
             },
             "fala08":{
                 "speaker": "alma",
-                "portrait": "happy",
-                "prtnumber": "2",
+                "portrait": "default",
+                "prtnumber": "1",
                 "voice": "alma",
                 "text":{
                     "pt": "Sim! Desejo muito isso,",
@@ -305,7 +304,7 @@
             },
             "fala09":{
                 "speaker": "alma",
-                "portrait": "happy",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "alma",
                 "text":{
@@ -328,7 +327,7 @@
             "fala11":{
                 "speaker": "dym",
                 "portrait": "default",
-                "prtnumber": "2",
+                "prtnumber": "1",
                 "voice": "dym",
                 "text":{
                     "pt": "E digo de passagem que a vida não se é um mar de rosas. Sou quase perito em vidas, e tenho certeza que você não irá gostar dela.",
@@ -349,8 +348,8 @@
             },
             "fala13":{
                 "speaker": "alma",
-                "portrait": "confused",
-                "prtnumber": "2",
+                "portrait": "default",
+                "prtnumber": "1",
                 "voice": "alma",
                 "text":{
                     "pt": "(Perito em vidas?? essa carcaça viva???)",
@@ -360,7 +359,7 @@
             },
             "fala14":{
                 "speaker": "alma",
-                "portrait": "confused",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "alma",
                 "text":{
@@ -371,7 +370,7 @@
             },
             "fala15":{
                 "speaker": "dym",
-                "portrait": "happy",
+                "portrait": "default",
                 "prtnumber": "1",
                 "voice": "dym",
                 "text":{
